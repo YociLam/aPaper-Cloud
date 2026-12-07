@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "policyId": "dogzee-managed-groups",
-  "revision": 7,
+  "revision": 8,
   "provider": "dogzee",
   "defaultLocale": "en",
   "complete": true,
@@ -35,6 +35,20 @@
         "ko": "GPT(프로)"
       },
       "canonicalKeyName": "aPaper · GPT (Pro)"
+    },
+    {
+      "id": "gpt-limited-fast",
+      "providerGroupName": "GPT 限时免费Fast",
+      "enabled": true,
+      "order": 25,
+      "displayNames": {
+        "zh-Hans": "GPT（限时Fast）",
+        "zh-Hant": "GPT（限時Fast）",
+        "en": "GPT (Limited-Time Fast)",
+        "ja": "GPT（期間限定Fast）",
+        "ko": "GPT(기간 한정 Fast)"
+      },
+      "canonicalKeyName": "aPaper · GPT (Limited-Time Fast)"
     },
     {
       "id": "claude",
