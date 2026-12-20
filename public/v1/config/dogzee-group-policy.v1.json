@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "policyId": "dogzee-managed-groups",
-  "revision": 8,
+  "revision": 9,
   "provider": "dogzee",
   "defaultLocale": "en",
   "complete": true,
@@ -35,20 +35,6 @@
         "ko": "GPT(프로)"
       },
       "canonicalKeyName": "aPaper · GPT (Pro)"
-    },
-    {
-      "id": "gpt-limited-fast",
-      "providerGroupName": "GPT 限时免费Fast",
-      "enabled": true,
-      "order": 25,
-      "displayNames": {
-        "zh-Hans": "GPT（限时Fast）",
-        "zh-Hant": "GPT（限時Fast）",
-        "en": "GPT (Limited-Time Fast)",
-        "ja": "GPT（期間限定Fast）",
-        "ko": "GPT(기간 한정 Fast)"
-      },
-      "canonicalKeyName": "aPaper · GPT (Limited-Time Fast)"
     },
     {
       "id": "claude",
@@ -98,11 +84,11 @@
       "enabled": true,
       "order": 60,
       "displayNames": {
-        "zh-Hans": "国产模型",
-        "zh-Hant": "國產模型",
-        "en": "Chinese Models",
-        "ja": "中国系モデル",
-        "ko": "중국 모델"
+        "zh-Hans": "国产模型（三折）",
+        "zh-Hant": "國產模型（三折）",
+        "en": "Chinese Models (70% Off)",
+        "ja": "中国系モデル（70%オフ）",
+        "ko": "중국 모델(70% 할인)"
       },
       "canonicalKeyName": "aPaper · Chinese Models"
     }
@@ -180,6 +166,7 @@
     "gpt-6.1-sol": "openai-thinking",
     "gpt-6.2-sol": "openai-thinking",
     "gpt-6.2-astra": "openai-thinking",
+    "gpt-6.3-astra": "openai-thinking",
     "gpt-6-sol": "openai-full",
     "gpt-6.1-terra": "openai-full",
     "gpt-5.6-terra": "openai-full",

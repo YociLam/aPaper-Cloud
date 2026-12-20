@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.1.4-2f6f62" alt="aPaper 0.1.4"></a>
   <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.16-2f6f62" alt="文献目录 0.16"></a>
-  <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-7-2f6f62" alt="Dogzee 模型策略修订 7"></a>
+  <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee 模型策略修订 9"></a>
 </p>
 
 <p align="center"><a href="https://cloud.apaper.ai">cloud.apaper.ai</a> · <a href="mailto:contact@apaper.ai">联系支持</a></p>
@@ -27,9 +27,9 @@
 | --- | --- | --- |
 | macOS App 更新 | [可用更新](https://cloud.apaper.ai/v1/app/macos/arm64/stable/appcast.xml) | 仅在更新归档发布并核验后提供可用更新。 |
 | 文献目录 | [版本记录](https://cloud.apaper.ai/v1/conferences/version.json) · [Manifest](https://cloud.apaper.ai/v1/conferences/manifest.json) | 列出可用的会议、期刊元数据包及其校验值。 |
-| Dogzee 模型分组 · 修订 7 | [策略 JSON](https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json) | 提供公开分组名称、模型推理选项与智能体默认配置。 |
+| Dogzee 模型分组 · 修订 9 | [策略 JSON](https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json) | 提供公开分组名称、模型推理选项与智能体默认配置。 |
 
-研究导师、研究助理和知识管家默认使用 Dogzee 时，策略为它们选择 GPT（专业）组的 **GPT-6.2 Sol · 中（`medium`）**。GPT-6.2 Sol 与 Astra 提供 `low`、`medium`、`high`、`xhigh` 和 `max`。在 App 的「设置 › 模型」中可以调整自己的选择。
+研究导师、研究助理和知识管家默认使用 Dogzee 时，策略为它们选择 GPT（专业）组的 **GPT-6.2 Sol · 中（`medium`）**。GPT-6.2 Sol、GPT-6.2 Astra 与 GPT-6.3 Astra 提供 `low`、`medium`、`high`、`xhigh` 和 `max`。在 App 的「设置 › 模型」中可以调整自己的选择。
 
 当前稳定发布： [0.1.4 (build 1010)](https://github.com/YociLam/aPaper/releases/tag/v0.1.4-b1010) · 2026-11-25T04:38:17Z · Apple Development / unnotarized / sparkle-eddsa.
 
