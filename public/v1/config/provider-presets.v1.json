@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-20T11:40:00Z",
+  "complete": true,
+  "defaultPlaceholder": {
+    "name": "Dogzee",
+    "endpoints": {
+      "openai_responses_v1": "https://api.ergouzi.life/v1",
+      "openai_chat_completions_v1": "https://api.ergouzi.life/v1",
+      "anthropic_messages_v1": "https://api.ergouzi.life",
+      "google_generative_ai_v1": "https://api.ergouzi.life"
+    }
+  },
+  "providers": [
+    {
+      "id": "dogzee",
+      "name": "Dogzee",
+      "aliases": ["dogzee", "ergouzi", "二狗子", "二狗子api", "dogzee api"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://api.ergouzi.life/v1",
+        "openai_chat_completions_v1": "https://api.ergouzi.life/v1",
+        "anthropic_messages_v1": "https://api.ergouzi.life",
+        "google_generative_ai_v1": "https://api.ergouzi.life"
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "aliases": ["openai", "chatgpt", "gpt"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://api.openai.com/v1",
+        "openai_chat_completions_v1": "https://api.openai.com/v1"
+      }
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "aliases": ["anthropic"],
+      "defaultProtocol": "anthropic_messages_v1",
+      "endpoints": {
+        "anthropic_messages_v1": "https://api.anthropic.com",
+        "openai_chat_completions_v1": "https://api.anthropic.com/v1"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "aliases": ["claude", "claude api"],
+      "defaultProtocol": "anthropic_messages_v1",
+      "endpoints": {
+        "anthropic_messages_v1": "https://api.anthropic.com",
+        "openai_chat_completions_v1": "https://api.anthropic.com/v1"
+      }
+    },
+    {
+      "id": "google",
+      "name": "Google AI",
+      "aliases": ["google ai", "google", "google studio", "ai studio"],
+      "defaultProtocol": "google_generative_ai_v1",
+      "endpoints": {
+        "google_generative_ai_v1": "https://generativelanguage.googleapis.com",
+        "openai_chat_completions_v1": "https://generativelanguage.googleapis.com/v1beta/openai"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "aliases": ["gemini", "google gemini"],
+      "defaultProtocol": "google_generative_ai_v1",
+      "endpoints": {
+        "google_generative_ai_v1": "https://generativelanguage.googleapis.com",
+        "openai_chat_completions_v1": "https://generativelanguage.googleapis.com/v1beta/openai"
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "aliases": ["deepseek", "深度求索", "深度求索人工智能"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.deepseek.com/v1",
+        "openai_responses_v1": "https://api.deepseek.com/v1",
+        "anthropic_messages_v1": "https://api.deepseek.com/anthropic"
+      }
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "aliases": ["openrouter", "open router"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://openrouter.ai/api/v1",
+        "openai_chat_completions_v1": "https://openrouter.ai/api/v1",
+        "anthropic_messages_v1": "https://openrouter.ai/api"
+      }
+    },
+    {
+      "id": "aihubmix",
+      "name": "AiHubMix",
+      "aliases": ["aihubmix", "ai hub mix"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://aihubmix.com/v1",
+        "openai_chat_completions_v1": "https://aihubmix.com/v1",
+        "anthropic_messages_v1": "https://aihubmix.com",
+        "google_generative_ai_v1": "https://aihubmix.com/gemini"
+      }
+    },
+    {
+      "id": "302ai",
+      "name": "302.AI",
+      "aliases": ["302ai", "302 ai", "302.ai"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://api.302.ai/v1",
+        "openai_chat_completions_v1": "https://api.302.ai/v1",
+        "anthropic_messages_v1": "https://api.302.ai",
+        "google_generative_ai_v1": "https://api.302.ai/google"
+      }
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "aliases": ["siliconflow", "silicon cloud", "硅基流动", "硅基流动科技", "硅基"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.siliconflow.cn/v1",
+        "openai_responses_v1": "https://api.siliconflow.cn/v1"
+      }
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "aliases": ["together", "together ai"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.together.xyz/v1",
+        "openai_responses_v1": "https://api.together.xyz/v1"
+      }
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "aliases": ["fireworks", "fireworks ai"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.fireworks.ai/inference/v1",
+        "openai_responses_v1": "https://api.fireworks.ai/inference/v1"
+      }
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "aliases": ["groq", "groq cloud"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.groq.com/openai/v1",
+        "openai_responses_v1": "https://api.groq.com/openai/v1"
+      }
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "aliases": ["cerebras"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.cerebras.ai/v1",
+        "openai_responses_v1": "https://api.cerebras.ai/v1"
+      }
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius",
+      "aliases": ["nebius", "nebius ai"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.studio.nebius.com/v1",
+        "openai_responses_v1": "https://api.studio.nebius.com/v1"
+      }
+    },
+    {
+      "id": "hyperbolic",
+      "name": "Hyperbolic",
+      "aliases": ["hyperbolic"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.hyperbolic.xyz/v1",
+        "openai_responses_v1": "https://api.hyperbolic.xyz/v1"
+      }
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "aliases": ["replicate"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.replicate.com/v1"
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "aliases": ["ollama"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "http://127.0.0.1:11434/v1",
+        "openai_responses_v1": "http://127.0.0.1:11434/v1",
+        "anthropic_messages_v1": "http://127.0.0.1:11434"
+      }
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "aliases": ["xai", "x ai"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://api.x.ai/v1",
+        "openai_chat_completions_v1": "https://api.x.ai/v1",
+        "anthropic_messages_v1": "https://api.x.ai"
+      }
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "aliases": ["grok"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://api.x.ai/v1",
+        "openai_chat_completions_v1": "https://api.x.ai/v1",
+        "anthropic_messages_v1": "https://api.x.ai"
+      }
+    },
+    {
+      "id": "zhipu",
+      "name": "智谱 AI",
+      "aliases": ["zhipu", "z ai", "智谱", "智谱ai", "智谱清言", "bigmodel", "glm"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://open.bigmodel.cn/api/paas/v4",
+        "openai_responses_v1": "https://open.bigmodel.cn/api/paas/v4",
+        "anthropic_messages_v1": "https://open.bigmodel.cn/api/anthropic"
+      }
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot",
+      "aliases": ["moonshot", "moonshot ai", "月之暗面", "月之暗面科技"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.moonshot.cn/v1",
+        "openai_responses_v1": "https://api.moonshot.cn/v1",
+        "anthropic_messages_v1": "https://api.moonshot.cn/anthropic"
+      }
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "aliases": ["kimi", "kimi智能助手", "kimi大模型"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.moonshot.cn/v1",
+        "openai_responses_v1": "https://api.moonshot.cn/v1",
+        "anthropic_messages_v1": "https://api.moonshot.cn/anthropic"
+      }
+    },
+    {
+      "id": "qwen",
+      "name": "通义千问",
+      "aliases": ["qwen", "通义千问", "通义大模型", "通义", "dashscope"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "openai_responses_v1": "https://dashscope.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1",
+        "anthropic_messages_v1": "https://dashscope.aliyuncs.com/apps/anthropic"
+      }
+    },
+    {
+      "id": "alibaba",
+      "name": "阿里云百炼",
+      "aliases": ["alibaba", "alibaba model studio", "阿里云百炼", "百炼大模型", "百炼", "阿里云", "阿里巴巴"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "openai_responses_v1": "https://dashscope.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1",
+        "anthropic_messages_v1": "https://dashscope.aliyuncs.com/apps/anthropic"
+      }
+    },
+    {
+      "id": "volcengine",
+      "name": "火山方舟",
+      "aliases": ["volcengine", "volcengine ark", "火山方舟", "火山引擎", "火山引擎方舟", "火山"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://ark.cn-beijing.volces.com/api/v3",
+        "openai_chat_completions_v1": "https://ark.cn-beijing.volces.com/api/v3",
+        "anthropic_messages_v1": "https://ark.cn-beijing.volces.com/api/compatible"
+      }
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "aliases": ["doubao", "豆包", "豆包大模型"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://ark.cn-beijing.volces.com/api/v3",
+        "openai_chat_completions_v1": "https://ark.cn-beijing.volces.com/api/v3",
+        "anthropic_messages_v1": "https://ark.cn-beijing.volces.com/api/compatible"
+      }
+    },
+    {
+      "id": "bytedance",
+      "name": "ByteDance",
+      "aliases": ["bytedance", "字节跳动", "字节"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://ark.cn-beijing.volces.com/api/v3",
+        "openai_chat_completions_v1": "https://ark.cn-beijing.volces.com/api/v3"
+      }
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "aliases": ["minimax", "稀宇科技", "稀宇", "海螺ai", "海螺"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.minimaxi.com/v1",
+        "openai_responses_v1": "https://api.minimaxi.com/v1",
+        "anthropic_messages_v1": "https://api.minimaxi.com/anthropic"
+      }
+    },
+    {
+      "id": "mimo",
+      "name": "Xiaomi MiMo",
+      "aliases": ["mimo", "xiaomi", "小米", "小米大模型"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.xiaomimimo.com/v1",
+        "openai_responses_v1": "https://api.xiaomimimo.com/v1",
+        "anthropic_messages_v1": "https://api.xiaomimimo.com/anthropic"
+      }
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "aliases": ["mistral", "mistral ai"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.mistral.ai/v1",
+        "openai_responses_v1": "https://api.mistral.ai/v1"
+      }
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "aliases": ["cohere"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.cohere.ai/compatibility/v1",
+        "openai_responses_v1": "https://api.cohere.ai/compatibility/v1"
+      }
+    },
+    {
+      "id": "meta",
+      "name": "Meta Llama",
+      "aliases": ["meta", "meta ai", "llama"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.llama.com/compat/v1",
+        "openai_responses_v1": "https://api.llama.com/compat/v1"
+      }
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "aliases": ["nvidia", "nvidia nim", "英伟达"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://integrate.api.nvidia.com/v1",
+        "openai_responses_v1": "https://integrate.api.nvidia.com/v1"
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "aliases": ["perplexity", "pplx"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.perplexity.ai",
+        "openai_responses_v1": "https://api.perplexity.ai"
+      }
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯云",
+      "aliases": ["tencent", "腾讯", "腾讯云"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.hunyuan.cloud.tencent.com/v1",
+        "openai_responses_v1": "https://api.hunyuan.cloud.tencent.com/v1"
+      }
+    },
+    {
+      "id": "hunyuan",
+      "name": "腾讯混元",
+      "aliases": ["hunyuan", "混元", "腾讯混元"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.hunyuan.cloud.tencent.com/v1",
+        "openai_responses_v1": "https://api.hunyuan.cloud.tencent.com/v1"
+      }
+    },
+    {
+      "id": "baidu",
+      "name": "百度千帆",
+      "aliases": ["baidu", "ernie", "文心", "文心一言", "百度", "百度智能云", "百度千帆", "千帆大模型", "千帆"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://qianfan.baidubce.com/v2",
+        "openai_responses_v1": "https://qianfan.baidubce.com/v2"
+      }
+    },
+    {
+      "id": "stepfun",
+      "name": "阶跃星辰",
+      "aliases": ["stepfun", "step", "阶跃星辰", "阶跃"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.stepfun.com/v1",
+        "openai_responses_v1": "https://api.stepfun.com/v1"
+      }
+    },
+    {
+      "id": "baichuan",
+      "name": "百川智能",
+      "aliases": ["baichuan", "百川", "百川智能"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.baichuan-ai.com/v1",
+        "openai_responses_v1": "https://api.baichuan-ai.com/v1"
+      }
+    },
+    {
+      "id": "spark",
+      "name": "讯飞星火",
+      "aliases": ["spark", "讯飞星火", "科大讯飞", "讯飞开放平台", "讯飞", "星火"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://spark-api-open.xf-yun.com/v1",
+        "openai_responses_v1": "https://spark-api-open.xf-yun.com/v1"
+      }
+    },
+    {
+      "id": "sensenova",
+      "name": "商汤日日新",
+      "aliases": ["sensenova", "sensechat", "商汤", "商汤科技", "日日新"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "endpoints": {
+        "openai_chat_completions_v1": "https://api.sensenova.cn/compatible-mode/v1",
+        "openai_responses_v1": "https://api.sensenova.cn/compatible-mode/v1"
+      }
+    },
+    {
+      "id": "azure",
+      "name": "Azure AI",
+      "aliases": ["azure", "azure openai", "azure ai", "microsoft foundry"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://models.inference.ai.azure.com",
+        "openai_chat_completions_v1": "https://models.inference.ai.azure.com"
+      }
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "aliases": ["microsoft", "微软"],
+      "defaultProtocol": "openai_responses_v1",
+      "endpoints": {
+        "openai_responses_v1": "https://models.inference.ai.azure.com",
+        "openai_chat_completions_v1": "https://models.inference.ai.azure.com"
+      }
+    },
+    {
+      "id": "bedrock",
+      "name": "Amazon Bedrock",
+      "aliases": ["bedrock", "aws bedrock", "amazon bedrock"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "placeholderOnly": true,
+      "endpoints": {
+        "openai_chat_completions_v1": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+        "anthropic_messages_v1": "https://bedrock-runtime.us-east-1.amazonaws.com"
+      }
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "aliases": ["aws", "amazon"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "placeholderOnly": true,
+      "endpoints": {
+        "openai_chat_completions_v1": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1"
+      }
+    },
+    {
+      "id": "vertexai",
+      "name": "Google Vertex AI",
+      "aliases": ["vertexai", "vertex ai", "google vertex"],
+      "defaultProtocol": "openai_chat_completions_v1",
+      "placeholderOnly": true,
+      "endpoints": {
+        "openai_chat_completions_v1": "https://us-central1-aiplatform.googleapis.com/v1/projects/PROJECT/locations/us-central1/endpoints/openapi",
+        "google_generative_ai_v1": "https://us-central1-aiplatform.googleapis.com"
+      }
+    }
+  ]
+}
