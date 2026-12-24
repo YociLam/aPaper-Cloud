@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-24T00:00:00Z",
+  "announcements": [
+    {
+      "id": "welcome-0-2-0-zh-Hans",
+      "category": "release",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "title": "欢迎使用全新 aPaper 0.2.0",
+      "summary": "我们重做了原生桌面端，打开论文更快，切换也更流畅。就从那篇一直想读的论文开始吧。",
+      "blocks": [
+        {
+          "type": "highlights",
+          "items": [
+            {
+              "icon": "apaper.inodive",
+              "title": "inoDive",
+              "detail": "跟着 ino 一起读，看它在原文上圈画、讲解重点。"
+            },
+            {
+              "icon": "apaper.ask",
+              "title": "论文导师",
+              "detail": "追问一个结论，沿着回答中的引用回到原文核对。"
+            },
+            {
+              "icon": "apaper.search",
+              "title": "深度文献检索",
+              "detail": "从一个问题出发，找到资料库之外的相关研究。"
+            },
+            {
+              "icon": "apaper.knowledge",
+              "title": "知识库与时间线",
+              "detail": "串起散落的笔记，沿时间线回看一个想法的演变。"
+            }
+          ]
+        }
+      ],
+      "dismissLabel": "稍后再看",
+      "actions": [
+        {
+          "type": "link",
+          "id": "open-library",
+          "title": "打开资料库",
+          "url": "apaper://library",
+          "style": "primary"
+        }
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "minAppVersion": "0.2.0",
+      "presentation": "modal"
+    },
+    {
+      "id": "welcome-0-2-0-zh-Hant",
+      "category": "release",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "title": "歡迎使用全新 aPaper 0.2.0",
+      "summary": "我們重新打造了原生桌面版，開啟論文更快，切換也更流暢。就從那篇一直想讀的論文開始吧。",
+      "blocks": [
+        {
+          "type": "highlights",
+          "items": [
+            {
+              "icon": "apaper.inodive",
+              "title": "inoDive",
+              "detail": "跟著 ino 一起讀，看它在原文上圈畫、講解重點。"
+            },
+            {
+              "icon": "apaper.ask",
+              "title": "論文導師",
+              "detail": "追問一個結論，沿著回答中的引用回到原文核對。"
+            },
+            {
+              "icon": "apaper.search",
+              "title": "深度文獻檢索",
+              "detail": "從一個問題出發，找到資料庫以外的相關研究。"
+            },
+            {
+              "icon": "apaper.knowledge",
+              "title": "知識庫與時間線",
+              "detail": "串起散落的筆記，沿著時間線回顧一個想法的演變。"
+            }
+          ]
+        }
+      ],
+      "dismissLabel": "稍後再看",
+      "actions": [
+        {
+          "type": "link",
+          "id": "open-library",
+          "title": "開啟資料庫",
+          "url": "apaper://library",
+          "style": "primary"
+        }
+      ],
+      "languages": [
+        "zh-Hant"
+      ],
+      "minAppVersion": "0.2.0",
+      "presentation": "modal"
+    },
+    {
+      "id": "welcome-0-2-0-en",
+      "category": "release",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "title": "Welcome to the new aPaper 0.2.0",
+      "summary": "We rebuilt the native desktop app so papers open faster and switching between them feels smoother. Start with a paper you’ve been meaning to read.",
+      "blocks": [
+        {
+          "type": "highlights",
+          "items": [
+            {
+              "icon": "apaper.inodive",
+              "title": "inoDive",
+              "detail": "Read along as ino marks key passages and explains them on the page."
+            },
+            {
+              "icon": "apaper.ask",
+              "title": "Paper Mentor",
+              "detail": "Ask about a result and follow the citations back to the evidence."
+            },
+            {
+              "icon": "apaper.search",
+              "title": "Deep Literature Search",
+              "detail": "Start with a question to find related work beyond your library."
+            },
+            {
+              "icon": "apaper.knowledge",
+              "title": "Knowledge Base & Timeline",
+              "detail": "Connect your notes and trace how an idea evolved over time."
+            }
+          ]
+        }
+      ],
+      "dismissLabel": "Later",
+      "actions": [
+        {
+          "type": "link",
+          "id": "open-library",
+          "title": "Open Library",
+          "url": "apaper://library",
+          "style": "primary"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "minAppVersion": "0.2.0",
+      "presentation": "modal"
+    }
+  ]
+}
