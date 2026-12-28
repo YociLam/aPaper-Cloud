@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "build": "1011",
+  "pubDate": "2026-12-28T15:15:00Z",
+  "notes": {
+    "en": "aPaper 0.2.0 is a major desktop rebuild connecting reading, search, knowledge building, and manuscript writing in one workspace.\nNew capabilities include inoDive guided on-page reading, native offline side-by-side translation with citation projection, Knowledge 2.0 with multi-domain knowledge graphs and interactive timelines, Paper Insight structured overviews, Deep Literature Search, Academic Roundtable multi-round discussions, and a Research Workbench with built-in LaTeX compilation.\nThis release ships as a full update package (no delta patches) with a significantly smaller download size. On macOS, the first launch of 0.2.0 automatically imports existing papers, folders, tags, and PDF attachments from Documents/aPaper once without modifying the original folder.",
+    "zh-Hans": "aPaper 0.2.0 是全面重构的原生桌面大版本，将文献阅读、检索、知识沉淀与论文写作融为一体。\n核心新增包括 inoDive 原文伴读、原生离线双栏译文与引文投影、知识库 2.0（全域知识图谱、跨领域双向关联与交互时间线）、论文洞察结构化速览、深度文献检索、学术圆桌多轮推演，以及内置 LaTeX 编译的科研工作台。\n本版本通过完整更新包升级（不提供差分补丁），且大幅缩减了安装包体积。在 macOS 上，0.2.0 首次启动会自动、静默、一次性导入原先「文稿/aPaper」中的文献、文件夹、标签与 PDF 附件，原目录保持不变。",
+    "zh-Hant": "aPaper 0.2.0 是全面重構的原生桌面大版本，將文獻閱讀、檢索、知識沉澱與論文寫作融為一體。\n核心新增包含 inoDive 原文伴讀、原生離線雙欄譯文與引文投影、知識庫 2.0（全域知識圖譜、跨領域雙向關聯與互動時間線）、論文洞察結構化速覽、深度文獻檢索、學術圓桌多輪推演，以及內建 LaTeX 編譯的科研工作台。\n本版本透過完整更新包升級（不提供差分補丁），並大幅縮減安裝包體積。在 macOS 上，0.2.0 首次啟動會自動、靜默、一次性匯入原先「文件/aPaper」中的文獻、資料夾、標籤與 PDF 附件，原目錄保持不變。",
+    "ja": "aPaper 0.2.0 は、論文の精読、検索、知識整理、執筆をひとつにつなぐ刷新版デスクトップリリースです。\ninoDive ガイド読書、引用投影を備えたネイティブ・オフライン対訳、複数領域をつなぐナレッジベース 2.0 とインタラクティブタイムライン、論文インサイト、ディープ文献検索、学術ラウンドテーブル、LaTeX コンパイル内蔵のリサーチワークベンチを搭載しました。\nこのメジャーバージョンは差分パッチなしの完全版パッケージで配信され、容量も大幅に軽量化されています。macOS では 0.2.0 初回起動時に「書類/aPaper」の既存ライブラリから論文・フォルダ・タグ・PDF を一度だけ自動移行します（元のフォルダは変更されません）。",
+    "ko": "aPaper 0.2.0은 문헌 읽기, 검색, 지식 정리와 논문 작성을 하나의 워크스페이스로 연결하는 전면 개편 데스크톱 버전입니다.\ninoDive 페이지 가이드 읽기, 인용 투영이 지원되는 오프라인 네이티브 병렬 번역, 다중 영역 지식 그래프와 인터랙티브 타임라인을 갖춘 지식 베이스 2.0, 논문 인사이트, 심층 문헌 검색, 학술 라운드테이블, LaTeX 컴파일이 내장된 연구 워크벤치를 제공합니다.\n이번 메이저 버전은 차등 패치 없이 전체 업데이트 패키지로 제공되며 용량도 크게 줄었습니다. macOS에서는 0.2.0 첫 실행 시 문서/aPaper 폴더의 기존 논문, 폴더, 태그 및 PDF 첨부 파일을 원본 변경 없이 한 번 자동으로 가져옵니다."
+  },
+  "full": {
+    "url": "https://github.com/YociLam/aPaper-Cloud/releases/download/apaper-macos-v0.2.0-b1011/aPaper-0.2.0-b1011-macos-arm64.zip",
+    "length": 214434125,
+    "sha256": "8301b6fc43871f53dbc0eae5906152e8588d4903dc12729cd75a90bc8714ff71",
+    "edSignature": "Y0E5rcylONHyJyh33lkr8wpuhj3dDOziQKuanA/89skpHklAzDKkl8i9AYaYb+fKADgT1zyQnx9dU3Aw63o8Cg=="
+  },
+  "deltas": []
+}

@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T15:47:00Z",
+  "updatedAt": "2026-12-27T16:00:00Z",
   "announcements": [
     {
       "id": "welcome-0-2-0-zh-Hans",
       "category": "release",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "title": "欢迎使用全新 aPaper 0.2.0",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "title": "欢迎来到全新 aPaper 0.2.0",
       "cover": {
         "url": "https://cloud.apaper.ai/v2/app/assets/apaper-welcome-cover.webp",
         "aspectRatio": 2.4,
         "alt": "画面中央的 aPaper 图标悬在翻开的书页上方，四周环绕着墨点和弧线。"
       },
-      "summary": "我们重做了原生桌面端，打开论文更快，切换也更流畅。就从那篇一直想读的论文开始吧。",
+      "summary": "让每一篇好论文，都长成彼此联通的研究体系。阅读、检索、沉淀与推演，现在起，一气呵成。",
       "blocks": [
         {
           "type": "highlights",
           "items": [
             {
               "icon": "apaper.inodive",
-              "title": "inoDive",
-              "detail": "跟着 ino 一起读，看它在原文上圈画、讲解重点。"
+              "title": "inoDive 与论文导师",
+              "detail": "原文圈画伴读，追问结论并直达原句核对。"
             },
             {
-              "icon": "apaper.ask",
-              "title": "论文导师",
-              "detail": "追问一个结论，沿着回答中的引用回到原文核对。"
-            },
-            {
-              "icon": "apaper.search",
-              "title": "深度文献检索",
-              "detail": "从一个问题出发，找到资料库之外的相关研究。"
+              "icon": "apaper.translate",
+              "title": "原生译文与智能投影",
+              "detail": "原生引擎离线直译对照，引文精准投影译文。"
             },
             {
               "icon": "apaper.knowledge",
-              "title": "知识库与时间线",
-              "detail": "串起散落的笔记，沿时间线回看一个想法的演变。"
+              "title": "知识库与全域联动",
+              "detail": "联动深度检索沉淀笔记，沿时间线看清脉络。"
+            },
+            {
+              "icon": "apaper.workbench",
+              "title": "科研工作台与圆桌",
+              "detail": "内置 LaTeX 编译，主持自主编排多轮推演。"
             }
           ]
         }
@@ -59,37 +59,37 @@
     {
       "id": "welcome-0-2-0-zh-Hant",
       "category": "release",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "title": "歡迎使用全新 aPaper 0.2.0",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "title": "歡迎來到全新 aPaper 0.2.0",
       "cover": {
         "url": "https://cloud.apaper.ai/v2/app/assets/apaper-welcome-cover.webp",
         "aspectRatio": 2.4,
-        "alt": "畫面中央的 aPaper 圖示懸在翻開的書頁上方，四周環繞著墨點和弧線。"
+        "alt": "畫面中央的 aPaper 圖示懸在翻開的書頁上方，四周環繞著墨點與弧線。"
       },
-      "summary": "我們重新打造了原生桌面版，開啟論文更快，切換也更流暢。就從那篇一直想讀的論文開始吧。",
+      "summary": "讓每一篇好論文，都長成彼此聯通的研究體系。閱讀、檢索、沉澱與推演，現在起，一氣呵成。",
       "blocks": [
         {
           "type": "highlights",
           "items": [
             {
               "icon": "apaper.inodive",
-              "title": "inoDive",
-              "detail": "跟著 ino 一起讀，看它在原文上圈畫、講解重點。"
+              "title": "inoDive 與論文導師",
+              "detail": "原文圈畫伴讀，追問結論並直達原句核對。"
             },
             {
-              "icon": "apaper.ask",
-              "title": "論文導師",
-              "detail": "追問一個結論，沿著回答中的引用回到原文核對。"
-            },
-            {
-              "icon": "apaper.search",
-              "title": "深度文獻檢索",
-              "detail": "從一個問題出發，找到資料庫以外的相關研究。"
+              "icon": "apaper.translate",
+              "title": "原生譯文與智慧投影",
+              "detail": "原生引擎離線直譯對照，引文精準投影譯文。"
             },
             {
               "icon": "apaper.knowledge",
-              "title": "知識庫與時間線",
-              "detail": "串起散落的筆記，沿著時間線回顧一個想法的演變。"
+              "title": "知識庫與全域聯動",
+              "detail": "聯動深度檢索沉澱筆記，沿時間線看清脈絡。"
+            },
+            {
+              "icon": "apaper.workbench",
+              "title": "科研工作台與圓桌",
+              "detail": "內建 LaTeX 編譯，主持自主編排多輪推演。"
             }
           ]
         }
@@ -113,37 +113,37 @@
     {
       "id": "welcome-0-2-0-en",
       "category": "release",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "title": "Welcome to the new aPaper 0.2.0",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "title": "Welcome to aPaper 0.2.0",
       "cover": {
         "url": "https://cloud.apaper.ai/v2/app/assets/apaper-welcome-cover.webp",
         "aspectRatio": 2.4,
         "alt": "Ink dots and arcs circle the aPaper icon centered above an open book."
       },
-      "summary": "We rebuilt the native desktop app so papers open faster and switching between them feels smoother. Start with a paper you’ve been meaning to read.",
+      "summary": "Turn every great paper into a connected research system. Read, search, synthesize, and write in one seamless flow.",
       "blocks": [
         {
           "type": "highlights",
           "items": [
             {
               "icon": "apaper.inodive",
-              "title": "inoDive",
-              "detail": "Read along as ino marks key passages and explains them on the page."
+              "title": "inoDive & Paper Mentor",
+              "detail": "Guided on-page highlights with citations back to the source."
             },
             {
-              "icon": "apaper.ask",
-              "title": "Paper Mentor",
-              "detail": "Ask about a result and follow the citations back to the evidence."
-            },
-            {
-              "icon": "apaper.search",
-              "title": "Deep Literature Search",
-              "detail": "Start with a question to find related work beyond your library."
+              "icon": "apaper.translate",
+              "title": "Native Translation & Smart Projection",
+              "detail": "Offline side-by-side translation with instant citation projection."
             },
             {
               "icon": "apaper.knowledge",
-              "title": "Knowledge Base & Timeline",
-              "detail": "Connect your notes and trace how an idea evolved over time."
+              "title": "Knowledge & Connected Search",
+              "detail": "Capture notes with Deep Search and trace ideas across timelines."
+            },
+            {
+              "icon": "apaper.workbench",
+              "title": "Research Workbench & Roundtable",
+              "detail": "Built-in LaTeX builds and dynamic multi-round research panels."
             }
           ]
         }

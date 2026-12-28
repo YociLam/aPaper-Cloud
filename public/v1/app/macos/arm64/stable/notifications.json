@@ -1,49 +1,264 @@
 {
-  "notifications" : [
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T15:15:00Z",
+  "notifications": [
     {
-      "actions" : [
-        {
-          "id" : "join-group",
-          "style" : "primary",
-          "title" : "加入交流群",
-          "type" : "link",
-          "url" : "https://qm.qq.com/q/plkL1IeDQs"
-        }
-      ],
-      "blocks" : [
-        {
-          "id" : "incentive",
-          "style" : "callout",
-          "type" : "text",
-          "value" : "**限时研究激励额度**\n加入群后联系群主，领取 aPaper 提供的限时研究激励额度。"
-        },
-        {
-          "alt" : "扫描二维码加入 aPaper QQ 群 413071710",
-          "assetName" : "APaperQQGroupQR",
-          "id" : "qr",
-          "type" : "image"
-        },
-        {
-          "id" : "group-number",
-          "style" : "notice",
-          "type" : "text",
-          "value" : "QQ 群号：413071710\n\n加入完全自愿。群聊用于 aPaper 产品交流与反馈，请勿在群内分享不适合公开的研究资料或个人信息。"
-        }
-      ],
-      "clients" : [
+      "id": "upgrade-0-2-0-legacy-zh-Hans",
+      "clients": [
         "macos"
       ],
-      "dismissLabel" : "关闭",
-      "eyebrow" : "aPaper 社区",
-      "id" : "qq-group-invite-2026-11-25-r2",
-      "languages" : [
+      "languages": [
+        "zh-Hans"
+      ],
+      "eyebrow": "重要版本更新",
+      "title": "全新 aPaper 0.2.0 现已发布",
+      "message": "aPaper 0.2.0 完成了全新桌面架构升级，带来 inoDive 伴读、原生离线双栏译文、知识库 2.0 与时间线、内置 LaTeX 科研工作台、学术圆桌与深度文献检索，并大幅缩减了安装包体积。",
+      "blocks": [
+        {
+          "id": "upgrade-method",
+          "type": "text",
+          "style": "callout",
+          "value": "**完整包升级说明**\n本次大版本不提供差分补丁。您可以直接点击下方按钮下载最新 DMG 安装包并替换「应用程序」中的旧版，或在应用内使用完整更新包升级。"
+        },
+        {
+          "id": "auto-migration",
+          "type": "text",
+          "style": "notice",
+          "value": "旧库自动迁移：macOS 版 0.2.0 首次启动时，若检测到您原先「文稿/aPaper」目录下的文献库，将静默、一次性自动导入文献、文件夹、标签与 PDF 附件，原目录不会被修改或删除。升级后如使用账号功能，请重新登录一次。"
+        }
+      ],
+      "actions": [
+        {
+          "id": "download-dmg-0-2-0",
+          "type": "link",
+          "style": "primary",
+          "title": "下载 aPaper 0.2.0 (DMG)",
+          "url": "https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg"
+        },
+        {
+          "id": "open-website-download",
+          "type": "link",
+          "style": "secondary",
+          "title": "前往官网下载",
+          "url": "https://apaper.ai/download"
+        }
+      ],
+      "dismissLabel": "稍后再看"
+    },
+    {
+      "id": "upgrade-0-2-0-legacy-zh-Hant",
+      "clients": [
+        "macos"
+      ],
+      "languages": [
+        "zh-Hant"
+      ],
+      "eyebrow": "重要版本更新",
+      "title": "全新 aPaper 0.2.0 現已發布",
+      "message": "aPaper 0.2.0 完成了全新桌面架構升級，帶來 inoDive 伴讀、原生離線雙欄譯文、知識庫 2.0 與時間線、內建 LaTeX 科研工作台、學術圓桌與深度文獻檢索，並大幅縮減了安裝包體積。",
+      "blocks": [
+        {
+          "id": "upgrade-method",
+          "type": "text",
+          "style": "callout",
+          "value": "**完整包升級說明**\n本次大版本不提供差分更新。您可以直接點擊下方按鈕下載最新 DMG 安裝包並取代「應用程式」中的舊版，或在應用內使用完整更新包升級。"
+        },
+        {
+          "id": "auto-migration",
+          "type": "text",
+          "style": "notice",
+          "value": "舊庫自動遷移：macOS 版 0.2.0 首次啟動時，若偵測到原先「文件/aPaper」目錄下的文獻庫，將靜默、一次性自動匯入文獻、資料夾、標籤與 PDF 附件，原目錄不會被修改或刪除。升級後如使用帳號功能，請重新登入一次。"
+        }
+      ],
+      "actions": [
+        {
+          "id": "download-dmg-0-2-0",
+          "type": "link",
+          "style": "primary",
+          "title": "下載 aPaper 0.2.0 (DMG)",
+          "url": "https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg"
+        },
+        {
+          "id": "open-website-download",
+          "type": "link",
+          "style": "secondary",
+          "title": "前往官網下載",
+          "url": "https://apaper.ai/download"
+        }
+      ],
+      "dismissLabel": "稍後再看"
+    },
+    {
+      "id": "upgrade-0-2-0-legacy-en",
+      "clients": [
+        "macos"
+      ],
+      "languages": [
+        "en"
+      ],
+      "eyebrow": "Major Update",
+      "title": "aPaper 0.2.0 is now available",
+      "message": "aPaper 0.2.0 introduces a rebuilt desktop architecture featuring inoDive guided reading, native offline side-by-side translation, Knowledge 2.0 and Timelines, a built-in LaTeX Research Workbench, Academic Roundtable, Deep Literature Search, and a much smaller installer.",
+      "blocks": [
+        {
+          "id": "upgrade-method",
+          "type": "text",
+          "style": "callout",
+          "value": "**Full-package upgrade**\nDelta patches are not offered for this major release. Download the latest DMG below and replace aPaper in Applications, or install the full update package in-app."
+        },
+        {
+          "id": "auto-migration",
+          "type": "text",
+          "style": "notice",
+          "value": "Automatic library migration: on first launch of aPaper 0.2.0 for macOS, if an existing library is found in Documents/aPaper, your papers, folders, tags, and PDF attachments are silently imported once without modifying or deleting the original folder. Please sign in again once after upgrading."
+        }
+      ],
+      "actions": [
+        {
+          "id": "download-dmg-0-2-0",
+          "type": "link",
+          "style": "primary",
+          "title": "Download aPaper 0.2.0 (DMG)",
+          "url": "https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg"
+        },
+        {
+          "id": "open-website-download",
+          "type": "link",
+          "style": "secondary",
+          "title": "Visit apaper.ai",
+          "url": "https://apaper.ai/download"
+        }
+      ],
+      "dismissLabel": "Later"
+    },
+    {
+      "id": "upgrade-0-2-0-legacy-ja",
+      "clients": [
+        "macos"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "eyebrow": "メジャーアップデート",
+      "title": "新しい aPaper 0.2.0 が公開されました",
+      "message": "aPaper 0.2.0 ではデスクトップ基盤を刷新し、inoDive ガイド読書、オフライン対訳、ナレッジベース 2.0 とタイムライン、LaTeX 内蔵リサーチワークベンチ、学術ラウンドテーブル、ディープ文献検索を搭載し、インストーラも大幅に軽量化しました。",
+      "blocks": [
+        {
+          "id": "upgrade-method",
+          "type": "text",
+          "style": "callout",
+          "value": "**完全版パッケージでの更新**\nこのメジャーバージョンでは差分パッチを提供しません。下のボタンから最新の DMG をダウンロードして「アプリケーション」内の旧版と置き換えるか、アプリ内の完全版アップデートから更新してください。"
+        },
+        {
+          "id": "auto-migration",
+          "type": "text",
+          "style": "notice",
+          "value": "ライブラリの自動移行：macOS 版 0.2.0 の初回起動時に「書類/aPaper」の既存ライブラリを検出すると、論文・フォルダ・タグ・PDF 添付ファイルを一度だけ自動で読み込みます。元のフォルダは変更・削除されません。更新後、アカウント機能をお使いの場合は再ログインしてください。"
+        }
+      ],
+      "actions": [
+        {
+          "id": "download-dmg-0-2-0",
+          "type": "link",
+          "style": "primary",
+          "title": "aPaper 0.2.0 (DMG) をダウンロード",
+          "url": "https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg"
+        },
+        {
+          "id": "open-website-download",
+          "type": "link",
+          "style": "secondary",
+          "title": "公式サイトへ",
+          "url": "https://apaper.ai/download"
+        }
+      ],
+      "dismissLabel": "あとで見る"
+    },
+    {
+      "id": "upgrade-0-2-0-legacy-ko",
+      "clients": [
+        "macos"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "eyebrow": "주요 업데이트",
+      "title": "새로운 aPaper 0.2.0이 출시되었습니다",
+      "message": "aPaper 0.2.0은 새롭게 설계된 데스크톱 아키텍처를 기반으로 inoDive 가이드 읽기, 오프라인 네이티브 병렬 번역, 지식 베이스 2.0 및 타임라인, 내장 LaTeX 연구 워크벤치, 학술 라운드테이블, 심층 문헌 검색을 제공하며 설치 파일 크기도 크게 줄였습니다.",
+      "blocks": [
+        {
+          "id": "upgrade-method",
+          "type": "text",
+          "style": "callout",
+          "value": "**전체 패키지 업그레이드 안내**\n이번 메이저 버전은 차등 패치를 제공하지 않습니다. 아래 버튼으로 최신 DMG를 다운로드해 응용 프로그램 폴더의 기존 앱을 교체하거나 앱 내 전체 업데이트 패키지로 업그레이드하세요."
+        },
+        {
+          "id": "auto-migration",
+          "type": "text",
+          "style": "notice",
+          "value": "기존 라이브러리 자동 마이그레이션: macOS용 0.2.0을 처음 실행할 때 문서/aPaper 폴더에 기존 라이브러리가 있으면 논문, 폴더, 태그 및 PDF 첨부 파일을 한 번 자동으로 가져옵니다. 원본 폴더는 수정되거나 삭제되지 않습니다. 업그레이드 후 계정 기능을 사용하신다면 다시 로그인해 주세요."
+        }
+      ],
+      "actions": [
+        {
+          "id": "download-dmg-0-2-0",
+          "type": "link",
+          "style": "primary",
+          "title": "aPaper 0.2.0 (DMG) 다운로드",
+          "url": "https://github.com/YociLam/aPaper/releases/download/v0.2.0-b1011/aPaper.dmg"
+        },
+        {
+          "id": "open-website-download",
+          "type": "link",
+          "style": "secondary",
+          "title": "공식 웹사이트에서 다운로드",
+          "url": "https://apaper.ai/download"
+        }
+      ],
+      "dismissLabel": "나중에 보기"
+    },
+    {
+      "actions": [
+        {
+          "id": "join-group",
+          "style": "primary",
+          "title": "加入交流群",
+          "type": "link",
+          "url": "https://qm.qq.com/q/plkL1IeDQs"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "incentive",
+          "style": "callout",
+          "type": "text",
+          "value": "**限时研究激励额度**\n加入群后联系群主，领取 aPaper 提供的限时研究激励额度。"
+        },
+        {
+          "alt": "扫描二维码加入 aPaper QQ 群 413071710",
+          "assetName": "APaperQQGroupQR",
+          "id": "qr",
+          "type": "image"
+        },
+        {
+          "id": "group-number",
+          "style": "notice",
+          "type": "text",
+          "value": "QQ 群号：413071710\n\n加入完全自愿。群聊用于 aPaper 产品交流与反馈，请勿在群内分享不适合公开的研究资料或个人信息。"
+        }
+      ],
+      "clients": [
+        "macos"
+      ],
+      "dismissLabel": "关闭",
+      "eyebrow": "aPaper 社区",
+      "id": "qq-group-invite-2026-11-25-r2",
+      "languages": [
         "zh-Hans",
         "zh-Hant"
       ],
-      "message" : "感谢您关注 aPaper！欢迎加入交流群，交流产品使用体验、获取产品动态，也欢迎分享您的想法与建议。",
-      "title" : "加入 aPaper 交流群"
+      "message": "感谢您关注 aPaper！欢迎加入交流群，交流产品使用体验、获取产品动态，也欢迎分享您的想法与建议。",
+      "title": "加入 aPaper 交流群"
     }
-  ],
-  "schemaVersion" : 1,
-  "updatedAt" : "2026-11-25T05:00:13Z"
+  ]
 }
