@@ -3,29 +3,52 @@
   <channel>
     <title>aPaper</title>
     <item>
-      <title>0.2.0</title>
-      <sparkle:version>0.2.0</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <apaper:build>1011</apaper:build>
-      <pubDate>Mon, 28 Dec 2026 15:15:00 +0000</pubDate>
-      <description xml:lang="en">aPaper 0.2.0 is a major desktop rebuild connecting reading, search, knowledge building, and manuscript writing in one workspace.
-New capabilities include inoDive guided on-page reading, native offline side-by-side translation with citation projection, Knowledge 2.0 with multi-domain knowledge graphs and interactive timelines, Paper Insight structured overviews, Deep Literature Search, Academic Roundtable multi-round discussions, and a Research Workbench with built-in LaTeX compilation.
-This release ships as a full update package (no delta patches) with a significantly smaller download size. On macOS, the first launch of 0.2.0 automatically imports existing papers, folders, tags, and PDF attachments from Documents/aPaper once without modifying the original folder.</description>
-      <description xml:lang="zh-Hans">aPaper 0.2.0 是全面重构的原生桌面大版本，将文献阅读、检索、知识沉淀与论文写作融为一体。
-核心新增包括 inoDive 原文伴读、原生离线双栏译文与引文投影、知识库 2.0（全域知识图谱、跨领域双向关联与交互时间线）、论文洞察结构化速览、深度文献检索、学术圆桌多轮推演，以及内置 LaTeX 编译的科研工作台。
-本版本通过完整更新包升级（不提供差分补丁），且大幅缩减了安装包体积。在 macOS 上，0.2.0 首次启动会自动、静默、一次性导入原先「文稿/aPaper」中的文献、文件夹、标签与 PDF 附件，原目录保持不变。</description>
-      <description xml:lang="zh-Hant">aPaper 0.2.0 是全面重構的原生桌面大版本，將文獻閱讀、檢索、知識沉澱與論文寫作融為一體。
-核心新增包含 inoDive 原文伴讀、原生離線雙欄譯文與引文投影、知識庫 2.0（全域知識圖譜、跨領域雙向關聯與互動時間線）、論文洞察結構化速覽、深度文獻檢索、學術圓桌多輪推演，以及內建 LaTeX 編譯的科研工作台。
-本版本透過完整更新包升級（不提供差分補丁），並大幅縮減安裝包體積。在 macOS 上，0.2.0 首次啟動會自動、靜默、一次性匯入原先「文件/aPaper」中的文獻、資料夾、標籤與 PDF 附件，原目錄保持不變。</description>
-      <description xml:lang="ja">aPaper 0.2.0 は、論文の精読、検索、知識整理、執筆をひとつにつなぐ刷新版デスクトップリリースです。
-inoDive ガイド読書、引用投影を備えたネイティブ・オフライン対訳、複数領域をつなぐナレッジベース 2.0 とインタラクティブタイムライン、論文インサイト、ディープ文献検索、学術ラウンドテーブル、LaTeX コンパイル内蔵のリサーチワークベンチを搭載しました。
-このメジャーバージョンは差分パッチなしの完全版パッケージで配信され、容量も大幅に軽量化されています。macOS では 0.2.0 初回起動時に「書類/aPaper」の既存ライブラリから論文・フォルダ・タグ・PDF を一度だけ自動移行します（元のフォルダは変更されません）。</description>
-      <description xml:lang="ko">aPaper 0.2.0은 문헌 읽기, 검색, 지식 정리와 논문 작성을 하나의 워크스페이스로 연결하는 전면 개편 데스크톱 버전입니다.
-inoDive 페이지 가이드 읽기, 인용 투영이 지원되는 오프라인 네이티브 병렬 번역, 다중 영역 지식 그래프와 인터랙티브 타임라인을 갖춘 지식 베이스 2.0, 논문 인사이트, 심층 문헌 검색, 학술 라운드테이블, LaTeX 컴파일이 내장된 연구 워크벤치를 제공합니다.
-이번 메이저 버전은 차등 패치 없이 전체 업데이트 패키지로 제공되며 용량도 크게 줄었습니다. macOS에서는 0.2.0 첫 실행 시 문서/aPaper 폴더의 기존 논문, 폴더, 태그 및 PDF 첨부 파일을 원본 변경 없이 한 번 자동으로 가져옵니다.</description>
-      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/YociLam/aPaper-Cloud/releases/download/apaper-macos-v0.2.0-b1011/aPaper-0.2.0-b1011-macos-arm64.zip" length="214434125" sparkle:edSignature="Y0E5rcylONHyJyh33lkr8wpuhj3dDOziQKuanA/89skpHklAzDKkl8i9AYaYb+fKADgT1zyQnx9dU3Aw63o8Cg==" apaper:sha256="8301b6fc43871f53dbc0eae5906152e8588d4903dc12729cd75a90bc8714ff71"/>
-      <apaper:releaseNotes>{&quot;en&quot;:&quot;aPaper 0.2.0 is a major desktop rebuild connecting reading, search, knowledge building, and manuscript writing in one workspace.\nNew capabilities include inoDive guided on-page reading, native offline side-by-side translation with citation projection, Knowledge 2.0 with multi-domain knowledge graphs and interactive timelines, Paper Insight structured overviews, Deep Literature Search, Academic Roundtable multi-round discussions, and a Research Workbench with built-in LaTeX compilation.\nThis release ships as a full update package (no delta patches) with a significantly smaller download size. On macOS, the first launch of 0.2.0 automatically imports existing papers, folders, tags, and PDF attachments from Documents/aPaper once without modifying the original folder.&quot;,&quot;zh-Hans&quot;:&quot;aPaper 0.2.0 是全面重构的原生桌面大版本，将文献阅读、检索、知识沉淀与论文写作融为一体。\n核心新增包括 inoDive 原文伴读、原生离线双栏译文与引文投影、知识库 2.0（全域知识图谱、跨领域双向关联与交互时间线）、论文洞察结构化速览、深度文献检索、学术圆桌多轮推演，以及内置 LaTeX 编译的科研工作台。\n本版本通过完整更新包升级（不提供差分补丁），且大幅缩减了安装包体积。在 macOS 上，0.2.0 首次启动会自动、静默、一次性导入原先「文稿/aPaper」中的文献、文件夹、标签与 PDF 附件，原目录保持不变。&quot;,&quot;zh-Hant&quot;:&quot;aPaper 0.2.0 是全面重構的原生桌面大版本，將文獻閱讀、檢索、知識沉澱與論文寫作融為一體。\n核心新增包含 inoDive 原文伴讀、原生離線雙欄譯文與引文投影、知識庫 2.0（全域知識圖譜、跨領域雙向關聯與互動時間線）、論文洞察結構化速覽、深度文獻檢索、學術圓桌多輪推演，以及內建 LaTeX 編譯的科研工作台。\n本版本透過完整更新包升級（不提供差分補丁），並大幅縮減安裝包體積。在 macOS 上，0.2.0 首次啟動會自動、靜默、一次性匯入原先「文件/aPaper」中的文獻、資料夾、標籤與 PDF 附件，原目錄保持不變。&quot;,&quot;ja&quot;:&quot;aPaper 0.2.0 は、論文の精読、検索、知識整理、執筆をひとつにつなぐ刷新版デスクトップリリースです。\ninoDive ガイド読書、引用投影を備えたネイティブ・オフライン対訳、複数領域をつなぐナレッジベース 2.0 とインタラクティブタイムライン、論文インサイト、ディープ文献検索、学術ラウンドテーブル、LaTeX コンパイル内蔵のリサーチワークベンチを搭載しました。\nこのメジャーバージョンは差分パッチなしの完全版パッケージで配信され、容量も大幅に軽量化されています。macOS では 0.2.0 初回起動時に「書類/aPaper」の既存ライブラリから論文・フォルダ・タグ・PDF を一度だけ自動移行します（元のフォルダは変更されません）。&quot;,&quot;ko&quot;:&quot;aPaper 0.2.0은 문헌 읽기, 검색, 지식 정리와 논문 작성을 하나의 워크스페이스로 연결하는 전면 개편 데스크톱 버전입니다.\ninoDive 페이지 가이드 읽기, 인용 투영이 지원되는 오프라인 네이티브 병렬 번역, 다중 영역 지식 그래프와 인터랙티브 타임라인을 갖춘 지식 베이스 2.0, 논문 인사이트, 심층 문헌 검색, 학술 라운드테이블, LaTeX 컴파일이 내장된 연구 워크벤치를 제공합니다.\n이번 메이저 버전은 차등 패치 없이 전체 업데이트 패키지로 제공되며 용량도 크게 줄었습니다. macOS에서는 0.2.0 첫 실행 시 문서/aPaper 폴더의 기존 논문, 폴더, 태그 및 PDF 첨부 파일을 원본 변경 없이 한 번 자동으로 가져옵니다.&quot;}</apaper:releaseNotes>
+      <title>0.2.1</title>
+      <sparkle:version>0.2.1</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <apaper:build>1012</apaper:build>
+      <pubDate>Tue, 29 Dec 2026 09:36:24 +0000</pubDate>
+      <description xml:lang="en">aPaper 0.2.1 fixes Windows PDF/book importing, model reasoning compatibility, and Windows 10/11 desktop polish.
+
+- Import from any location: copies readable PDFs and books from OneDrive/cloud folders, shortcuts (.lnk), symbolic links, network shares, mapped drives, and USB storage, while accepting publisher permission-locked PDFs and tolerating Windows Defender scan locks.
+- Reliable downloads: Daily Reading, online previews, and Deep Research now retry transient Windows Defender file locks and accept recoverable publisher PDFs.
+- Model compatibility &amp; clearer errors: fixed capability_mismatch with Zhipu, Claude, and Gemini reasoning effort settings, and Activity &amp; Notices now states why insights or translations did not finish (including quota exhaustion).
+- Guided tour &amp; Reader fixes: inoDive now creates the Research Workbench sample project automatically to keep the tour flowing, and opening a second paper stays on the new tab.
+- Windows installer &amp; desktop polish: NSIS installer now supports per-user or all-users elevation (for D:\ and custom drives) with system language matching, rounded corners and smooth dragging on Windows 10, left-click tray opens aPaper directly, and single reveal eye on password fields.</description>
+      <description xml:lang="zh-Hans">aPaper 0.2.1 重点修复 Windows 文献/文件导入、模型思考参数兼容与 Windows 10/11 桌面体验。
+
+- 任意路径导入文献与书籍：支持从 OneDrive/云盘目录、快捷方式（.lnk）、符号链接、网络共享、映射盘与移动存储直接复制入库，兼容出版商权限限制 PDF，并对 Windows Defender 实时扫描占用自动重试。
+- 下载更稳定：每日阅读、在线预览与深度检索保存文件时自动重试 Windows Defender 短暂占用，兼容浏览器伴侣下载的出版商 PDF。
+- 模型兼容与明确失败提示：修复智谱、Claude、Gemini 开启思考强度时的 capability_mismatch 报错；任务与通知明确显示研究洞察/翻译未完成原因（含额度耗尽），并支持一键直达模型设置。
+- 引导与阅读器修复：inoDive 科研工作台引导会自动创建示例项目不断流；已有标签页时再打开第二篇文献不再弹回旧标签。
+- Windows 安装与界面优化：安装包支持当前用户或所有用户提权安装（适配 D 盘等路径）并自动匹配系统语言；修复 Win10 圆角与拖动卡顿；托盘左键直接打开主窗口；消除密码框重复显示图标；优化验证码通过融合动画。</description>
+      <description xml:lang="zh-Hant">aPaper 0.2.1 重點修復 Windows 文獻/檔案匯入、模型思考參數相容性與 Windows 10/11 桌面體驗。
+
+- 任意路徑匯入文獻與書籍：支援從 OneDrive/雲端資料夾、捷徑（.lnk）、符號連結、網路共用、對應磁碟與外接儲存直接複製入庫，相容出版商權限限制 PDF，並對 Windows Defender 即時掃描鎖定自動重試。
+- 下載更穩定：每日閱讀、線上預覽與深度檢索儲存檔案時自動重試 Windows Defender 暫時鎖定，並相容瀏覽器伴侶下載的出版商 PDF。
+- 模型相容與明確失敗提示：修復智譜、Claude、Gemini 開啟思考強度時的 capability_mismatch 錯誤；任務與通知明確顯示研究洞察/翻譯未完成原因（含額度用盡），並可一鍵前往模型設定。
+- 引導與閱讀器修復：inoDive 科研工作台引導會自動建立範例專案不中斷；已有分頁時開啟第二篇文獻不再彈回舊分頁。
+- Windows 安裝與介面最佳化：安裝程式支援目前使用者或所有使用者提權安裝並自動符合系統語言；修復 Win10 圓角與拖曳卡頓；系統匣左鍵直接開啟主視窗；消除密碼欄重複顯示圖示；最佳化驗證碼通過融合動畫。</description>
+      <description xml:lang="ja">aPaper 0.2.1 は、Windows での文献・書籍インポート、モデル推論パラメータの互換性、Windows 10/11 のデスクトップ体験を修正・改善しました。
+
+- あらゆる場所からのインポート：OneDrive・クラウドフォルダ、ショートカット（.lnk）、シンボリックリンク、ネットワーク共有、外部ストレージから直接コピーして取り込み可能になり、出版社による権限制限付き PDF や Windows Defender の一時ロックにも対応しました。
+- ダウンロードの安定化：デイリーリーディング、オンラインプレビュー、ディープリサーチの保存時に Windows Defender の一時ロックを自動リトライします。
+- モデル互換性と原因表示の改善：Zhipu・Claude・Gemini の推論レベル指定時の capability_mismatch を修正し、研究インサイトや翻訳の未完了理由（クォータ超過など）を明確に表示します。
+- ガイドとリーダーの修正：inoDive のワークベンチ案内でサンプルプロジェクトを自動作成して継続でき、2 つ目の文献を開いた際に前のタブへ戻らなくなりました。
+- Windows インストーラーと UI の改善：ユーザー単位／全ユーザー昇格インストールとシステム言語自動対応、Windows 10 の角丸と滑らかなドラッグ、トレイ左クリックで直接開く動作、パスワード欄の重複アイコン解消を実装しました。</description>
+      <description xml:lang="ko">aPaper 0.2.1은 Windows 문헌/도서 가져오기, 모델 추론 파라미터 호환성 및 Windows 10/11 데스크톱 사용성을 개선했습니다.
+
+- 모든 위치에서 가져오기: OneDrive/클라우드 폴더, 바로 가기(.lnk), 심볼릭 링크, 네트워크 공유, 외장 저장소에서 바로 복사하여 가져올 수 있으며 출판사 권한 제한 PDF와 Windows Defender 일시 잠금에도 대응합니다.
+- 안정적인 다운로드: 데일리 리딩, 온라인 미리보기, 딥 리서치 저장 시 Windows Defender 파일 잠금을 자동 재시도합니다.
+- 모델 호환성 및 명확한 오류 안내: Zhipu, Claude, Gemini 추론 강도 설정 시 capability_mismatch 오류를 수정했으며, 활동 및 알림에서 연구 인사이트/번역 미완료 원인(할당량 소진 포함)을 명확히 안내합니다.
+- 가이드 및 리더 수정: inoDive 워크벤치 가이드가 샘플 프로젝트를 자동 생성해 끊김 없이 이어지며, 두 번째 문헌을 열 때 이전 탭으로 돌아가지 않습니다.
+- Windows 설치 및 UI 개선: 현재 사용자/모든 사용자 권한 상승 설치 및 시스템 언어 자동 일치, Windows 10 둥근 모서리와 부드러운 드래그, 트레이 왼쪽 클릭으로 바로 열기, 비밀번호 입력란 중복 아이콘 제거를 적용했습니다.</description>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/YociLam/aPaper-Cloud/releases/download/apaper-v0.2.1-b1012/aPaper-0.2.1-b1012-macos-arm64.zip" length="214704578" sparkle:edSignature="p1sqBhIPKk1nzzeF76nsjh6PNB7K+2wt3fpKiH1G19iB81sxyWK/myrlDkwJeVvAbC2IAx9kIjdun8xgbkOlCg==" apaper:sha256="adc54a450066fc5363d56230c1d8395b1ad457ea29d3736664ca96a2054e390c"/>
+      <sparkle:deltas>
+        <enclosure sparkle:deltaFrom="0.2.0" apaper:deltaFromBuild="1011" url="https://github.com/YociLam/aPaper-Cloud/releases/download/apaper-v0.2.1-b1012/aPaper-0.2.0-b1011-to-0.2.1-b1012-macos-arm64.delta" length="38164758" sparkle:edSignature="c6WLzDjFsmhRJEhKRxc+KtedUo7BQbc1vBJ+CfmlpwyeOQRr6esZHAqrj1N8rKqfO5SIi50FclP5lz5lD8YcCQ==" apaper:sha256="e172289c1525093eab34c2c7703b5611bfaf6760d3793dacaed4e9a240ca6b8a" apaper:deltaFormat="apaper-delta/v1"/>
+      </sparkle:deltas>
+      <apaper:releaseNotes>{&quot;en&quot;:&quot;aPaper 0.2.1 fixes Windows PDF/book importing, model reasoning compatibility, and Windows 10/11 desktop polish.\n\n- Import from any location: copies readable PDFs and books from OneDrive/cloud folders, shortcuts (.lnk), symbolic links, network shares, mapped drives, and USB storage, while accepting publisher permission-locked PDFs and tolerating Windows Defender scan locks.\n- Reliable downloads: Daily Reading, online previews, and Deep Research now retry transient Windows Defender file locks and accept recoverable publisher PDFs.\n- Model compatibility &amp; clearer errors: fixed capability_mismatch with Zhipu, Claude, and Gemini reasoning effort settings, and Activity &amp; Notices now states why insights or translations did not finish (including quota exhaustion).\n- Guided tour &amp; Reader fixes: inoDive now creates the Research Workbench sample project automatically to keep the tour flowing, and opening a second paper stays on the new tab.\n- Windows installer &amp; desktop polish: NSIS installer now supports per-user or all-users elevation (for D:\\ and custom drives) with system language matching, rounded corners and smooth dragging on Windows 10, left-click tray opens aPaper directly, and single reveal eye on password fields.&quot;,&quot;zh-Hans&quot;:&quot;aPaper 0.2.1 重点修复 Windows 文献/文件导入、模型思考参数兼容与 Windows 10/11 桌面体验。\n\n- 任意路径导入文献与书籍：支持从 OneDrive/云盘目录、快捷方式（.lnk）、符号链接、网络共享、映射盘与移动存储直接复制入库，兼容出版商权限限制 PDF，并对 Windows Defender 实时扫描占用自动重试。\n- 下载更稳定：每日阅读、在线预览与深度检索保存文件时自动重试 Windows Defender 短暂占用，兼容浏览器伴侣下载的出版商 PDF。\n- 模型兼容与明确失败提示：修复智谱、Claude、Gemini 开启思考强度时的 capability_mismatch 报错；任务与通知明确显示研究洞察/翻译未完成原因（含额度耗尽），并支持一键直达模型设置。\n- 引导与阅读器修复：inoDive 科研工作台引导会自动创建示例项目不断流；已有标签页时再打开第二篇文献不再弹回旧标签。\n- Windows 安装与界面优化：安装包支持当前用户或所有用户提权安装（适配 D 盘等路径）并自动匹配系统语言；修复 Win10 圆角与拖动卡顿；托盘左键直接打开主窗口；消除密码框重复显示图标；优化验证码通过融合动画。&quot;,&quot;zh-Hant&quot;:&quot;aPaper 0.2.1 重點修復 Windows 文獻/檔案匯入、模型思考參數相容性與 Windows 10/11 桌面體驗。\n\n- 任意路徑匯入文獻與書籍：支援從 OneDrive/雲端資料夾、捷徑（.lnk）、符號連結、網路共用、對應磁碟與外接儲存直接複製入庫，相容出版商權限限制 PDF，並對 Windows Defender 即時掃描鎖定自動重試。\n- 下載更穩定：每日閱讀、線上預覽與深度檢索儲存檔案時自動重試 Windows Defender 暫時鎖定，並相容瀏覽器伴侶下載的出版商 PDF。\n- 模型相容與明確失敗提示：修復智譜、Claude、Gemini 開啟思考強度時的 capability_mismatch 錯誤；任務與通知明確顯示研究洞察/翻譯未完成原因（含額度用盡），並可一鍵前往模型設定。\n- 引導與閱讀器修復：inoDive 科研工作台引導會自動建立範例專案不中斷；已有分頁時開啟第二篇文獻不再彈回舊分頁。\n- Windows 安裝與介面最佳化：安裝程式支援目前使用者或所有使用者提權安裝並自動符合系統語言；修復 Win10 圓角與拖曳卡頓；系統匣左鍵直接開啟主視窗；消除密碼欄重複顯示圖示；最佳化驗證碼通過融合動畫。&quot;,&quot;ja&quot;:&quot;aPaper 0.2.1 は、Windows での文献・書籍インポート、モデル推論パラメータの互換性、Windows 10/11 のデスクトップ体験を修正・改善しました。\n\n- あらゆる場所からのインポート：OneDrive・クラウドフォルダ、ショートカット（.lnk）、シンボリックリンク、ネットワーク共有、外部ストレージから直接コピーして取り込み可能になり、出版社による権限制限付き PDF や Windows Defender の一時ロックにも対応しました。\n- ダウンロードの安定化：デイリーリーディング、オンラインプレビュー、ディープリサーチの保存時に Windows Defender の一時ロックを自動リトライします。\n- モデル互換性と原因表示の改善：Zhipu・Claude・Gemini の推論レベル指定時の capability_mismatch を修正し、研究インサイトや翻訳の未完了理由（クォータ超過など）を明確に表示します。\n- ガイドとリーダーの修正：inoDive のワークベンチ案内でサンプルプロジェクトを自動作成して継続でき、2 つ目の文献を開いた際に前のタブへ戻らなくなりました。\n- Windows インストーラーと UI の改善：ユーザー単位／全ユーザー昇格インストールとシステム言語自動対応、Windows 10 の角丸と滑らかなドラッグ、トレイ左クリックで直接開く動作、パスワード欄の重複アイコン解消を実装しました。&quot;,&quot;ko&quot;:&quot;aPaper 0.2.1은 Windows 문헌/도서 가져오기, 모델 추론 파라미터 호환성 및 Windows 10/11 데스크톱 사용성을 개선했습니다.\n\n- 모든 위치에서 가져오기: OneDrive/클라우드 폴더, 바로 가기(.lnk), 심볼릭 링크, 네트워크 공유, 외장 저장소에서 바로 복사하여 가져올 수 있으며 출판사 권한 제한 PDF와 Windows Defender 일시 잠금에도 대응합니다.\n- 안정적인 다운로드: 데일리 리딩, 온라인 미리보기, 딥 리서치 저장 시 Windows Defender 파일 잠금을 자동 재시도합니다.\n- 모델 호환성 및 명확한 오류 안내: Zhipu, Claude, Gemini 추론 강도 설정 시 capability_mismatch 오류를 수정했으며, 활동 및 알림에서 연구 인사이트/번역 미완료 원인(할당량 소진 포함)을 명확히 안내합니다.\n- 가이드 및 리더 수정: inoDive 워크벤치 가이드가 샘플 프로젝트를 자동 생성해 끊김 없이 이어지며, 두 번째 문헌을 열 때 이전 탭으로 돌아가지 않습니다.\n- Windows 설치 및 UI 개선: 현재 사용자/모든 사용자 권한 상승 설치 및 시스템 언어 자동 일치, Windows 10 둥근 모서리와 부드러운 드래그, 트레이 왼쪽 클릭으로 바로 열기, 비밀번호 입력란 중복 아이콘 제거를 적용했습니다.&quot;}</apaper:releaseNotes>
     </item>
   </channel>
 </rss>
