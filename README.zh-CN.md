@@ -12,7 +12,7 @@
 <p align="center">集中提供经过核验的应用更新信息、研究目录与模型配置。</p>
 
 <p align="center">
-  <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.2-2f6f62" alt="aPaper 0.2.2"></a>
+  <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.3-2f6f62" alt="aPaper 0.2.3"></a>
   <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.16-2f6f62" alt="文献目录 0.16"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee 模型策略修订 9"></a>
 </p>
@@ -31,7 +31,7 @@
 
 研究导师、研究助理和知识管家默认使用 Dogzee 时，策略为它们选择 GPT（专业）组的 **GPT-6.2 Sol · 中（`medium`）**。GPT-6.2 Sol、GPT-6.2 Astra 与 GPT-6.3 Astra 提供 `low`、`medium`、`high`、`xhigh` 和 `max`。在 App 的「设置 › 模型」中可以调整自己的选择。
 
-当前稳定发布： [0.2.2 (build 1013)](https://github.com/YociLam/aPaper/releases/tag/v0.2.2-b1013) · 2026-12-29T16:14:21Z · Ad-hoc / unnotarized / sparkle-eddsa + v2-ed25519.
+当前稳定发布： [0.2.3 (build 1014)](https://github.com/YociLam/aPaper/releases/tag/v0.2.3-b1014) · 2026-12-30T08:03:34Z · Ad-hoc / unnotarized / sparkle-eddsa + v2-ed25519.
 
 App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases)。经过验证的更新归档在可用时发布到本仓库的 [Releases](https://github.com/YociLam/aPaper-Cloud/releases)。翻译器和运行环境包含在每个 App 归档中，随 App 更新，不单独作为 Cloud 下载资源发布。
 
