@@ -1,7 +1,147 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T16:00:00Z",
+  "updatedAt": "2026-12-30T14:55:00Z",
   "announcements": [
+    {
+      "id": "qq-group-invite-2026-12-30-zh-Hans",
+      "category": "community",
+      "priority": "pinned",
+      "presentation": "modal",
+      "languages": [
+        "zh-Hans"
+      ],
+      "minAppVersion": "0.2.0",
+      "publishedAt": "2026-12-30T14:55:00Z",
+      "eyebrow": "aPaper 社区",
+      "badge": "官方交流群",
+      "title": "加入 aPaper 官方交流群",
+      "summary": "与更多研究者交流文献精读与写作工作流，第一时间获取版本更新，也欢迎把你的想法与建议直接带给团队。",
+      "blocks": [
+        {
+          "type": "highlights",
+          "items": [
+            {
+              "icon": "apaper.community",
+              "title": "科研工作流交流",
+              "detail": "分享文献伴读、知识库沉淀与写作协作心得。"
+            },
+            {
+              "icon": "apaper.sync",
+              "title": "版本动态速递",
+              "detail": "抢先了解新功能预告与各平台更新说明。"
+            },
+            {
+              "icon": "apaper.knowledge",
+              "title": "提效技巧共创",
+              "detail": "交流模型配置、工作台与日常科研提效玩法。"
+            },
+            {
+              "icon": "apaper.info",
+              "title": "反馈直达团队",
+              "detail": "使用疑问或功能建议，群内直接讨论响应。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "style": "qr",
+          "assetName": "APaperQQGroupQR",
+          "alt": "扫描二维码加入 aPaper 官方 QQ 交流群 413071710",
+          "caption": "手机 QQ 扫码直接入群"
+        },
+        {
+          "type": "code",
+          "label": "QQ 群号",
+          "value": "413071710",
+          "copyable": true
+        },
+        {
+          "type": "text",
+          "style": "notice",
+          "value": "加入完全自愿。群聊仅用于 aPaper 产品交流与反馈，请勿在群内分享未公开的研究资料或个人隐私信息。"
+        }
+      ],
+      "actions": [
+        {
+          "type": "link",
+          "id": "join-qq-group",
+          "title": "加入交流群",
+          "url": "https://qm.qq.com/q/plkL1IeDQs",
+          "style": "primary"
+        }
+      ],
+      "dismissLabel": "稍后再看"
+    },
+    {
+      "id": "qq-group-invite-2026-12-30-zh-Hant",
+      "category": "community",
+      "priority": "pinned",
+      "presentation": "modal",
+      "languages": [
+        "zh-Hant"
+      ],
+      "minAppVersion": "0.2.0",
+      "publishedAt": "2026-12-30T14:55:00Z",
+      "eyebrow": "aPaper 社群",
+      "badge": "官方交流群",
+      "title": "加入 aPaper 官方交流群",
+      "summary": "與更多研究者交流文獻精讀與寫作工作流，第一時間掌握版本更新，也歡迎將您的想法與建議直接分享給團隊。",
+      "blocks": [
+        {
+          "type": "highlights",
+          "items": [
+            {
+              "icon": "apaper.community",
+              "title": "科研工作流交流",
+              "detail": "分享文獻伴讀、知識庫沉澱與寫作協作心得。"
+            },
+            {
+              "icon": "apaper.sync",
+              "title": "版本動態速遞",
+              "detail": "搶先了解新功能預告與各平台更新說明。"
+            },
+            {
+              "icon": "apaper.knowledge",
+              "title": "提效技巧共創",
+              "detail": "交流模型設定、工作台與日常科研提效玩法。"
+            },
+            {
+              "icon": "apaper.info",
+              "title": "回饋直達團隊",
+              "detail": "使用疑問或功能建議，群內直接討論回應。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "style": "qr",
+          "assetName": "APaperQQGroupQR",
+          "alt": "掃描二維碼加入 aPaper 官方 QQ 交流群 413071710",
+          "caption": "手機 QQ 掃碼直接入群"
+        },
+        {
+          "type": "code",
+          "label": "QQ 群號",
+          "value": "413071710",
+          "copyable": true
+        },
+        {
+          "type": "text",
+          "style": "notice",
+          "value": "加入完全自願。群聊僅用於 aPaper 產品交流與回饋，請勿在群內分享未公開的研究資料或個人隱私資訊。"
+        }
+      ],
+      "actions": [
+        {
+          "type": "link",
+          "id": "join-qq-group",
+          "title": "加入交流群",
+          "url": "https://qm.qq.com/q/plkL1IeDQs",
+          "style": "primary"
+        }
+      ],
+      "dismissLabel": "稍後再看"
+    },
     {
       "id": "welcome-0-2-0-zh-Hans",
       "category": "release",
