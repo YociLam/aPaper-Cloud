@@ -23,6 +23,11 @@ PUBLISHER_ARTICLE_TYPE={
     'olh': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
     'quantum': r'<article[^>]+class="[^"]*\btype-(paper)\b',
     'scholastica': None,
+    'ojs': None,
+    'cogitatio': None,
+    'sciltp': None,
+    'beilstein': None,
+    'mdpi': None,
     'econometric_society': None,
     'diamond_oa': None,
 }
@@ -67,14 +72,28 @@ def publisher_journal_fields(adapter,c,doi,landing,r,raw):
     if match and text(match[1]):
         native=text(match[1])
     publisher_abstract=text(parser.meta.get('citation_abstract') or parser.meta.get('dc.description',''))
-    if adapter=='scholastica':
+    if adapter in ('ojs','cogitatio','scholastica'):
         native=parser.meta.get('dc.type.articletype','')
-        if parser.meta.get('dc.rights'):
-            parser.licenses.append(parser.meta['dc.rights'])
+    if adapter=='ojs':
+        publisher_rights=parser.rights
+    else:
+        publisher_rights=parser.licenses
+    if adapter=='cogitatio':
+        notice=re.search(r'distributed under the terms of the Creative Commons[^<]+?\((https?://creativecommons[.]org/[^)]+)\)',page)
+        if notice:
+            parser.licenses.append(notice[1])
+    if adapter=='scholastica' and parser.meta.get('dc.rights'):
+        parser.licenses.append(parser.meta['dc.rights'])
     if adapter=='olh' and parser.meta.get('citation_xml_url'):
         native,xml_abstract,licenses=janeway_article_xml(parser,landing,doi,raw,c.get('excluded_sections',[]))
         publisher_abstract=xml_abstract or publisher_abstract
         parser.licenses.extend(licenses)
+    if adapter=='springeropen':
+        rights=re.search(r'<div[^>]+id="rightslink-content"[^>]*>(.*?)</section>',page,re.S)
+        if rights:
+            match=re.search(r'This article is licensed under a Creative Commons[^<]+.*?href="(https?://creativecommons[.]org/[^"<>]+)"',rights[1],re.S)
+            if match:
+                parser.licenses.append(match[1])
     if not publisher_abstract and adapter in ('nature','springeropen'):
         section=re.search(r'<div[^>]+id="(?:Abs1|abstract)-content"[^>]*>(.*?)</div>',page,re.S|re.I)
         if section:publisher_abstract=text(section[1])
@@ -90,9 +109,9 @@ def publisher_journal_fields(adapter,c,doi,landing,r,raw):
         if parsed.scheme=='https' and not parsed.username and not parsed.password and parsed.port is None and pattern and re.fullmatch(pattern,parsed.path):
             pdf=url
             break
-    article_date=parser.meta.get('citation_online_date') or parser.meta.get('dc.date.issued') or parser.meta.get('citation_publication_date','')
+    article_date=parser.meta.get('citation_online_date') or parser.meta.get('dc.date.issued') or parser.meta.get('citation_publication_date') or parser.meta.get('citation_date','')
     article_date=article_date.replace('/','-')
-    return native,pdf,publisher_abstract,parser.licenses,article_date
+    return native,pdf,publisher_abstract,publisher_rights,article_date
 
 
 def elife_journal_fields(doi,record,raw):
@@ -150,11 +169,14 @@ def scipost_publications(c,year,cutoff,raw):
     raise ValueError('SciPost publications pagination bound exceeded')
 
 class Metadata(HTMLParser):
-    def __init__(self): super().__init__(); self.meta={}; self.licenses=[]
+    def __init__(self): super().__init__(); self.meta={}; self.licenses=[]; self.rights=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='meta' and a.get('name') and a.get('content'):
-            self.meta.setdefault(a['name'].lower(),a['content'])
+            name=a['name'].lower()
+            self.meta.setdefault(name,a['content'])
+            if name=='dc.rights' and re.fullmatch(r'https?://creativecommons[.]org/[^\s]+',a['content']):
+                self.rights.append(a['content'])
         if tag in ('a','link') and 'license' in a.get('rel','').lower().split() and a.get('href'):
             self.licenses.append(a['href'])
 CONTACT='contact@apaper.ai'

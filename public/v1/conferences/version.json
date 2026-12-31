@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "apaper.conferences",
-  "manifest_version": "0.19",
+  "manifest_version": "0.20",
   "updated_at": "2026-12-31T12:00:00Z",
-  "manifest_sha256": "e5d5b775806045de84335e55b7fc4dfa3f13c9b670b4bc673ed5e9623f76084b"
+  "manifest_sha256": "13fbf4742c3f105492305e6a0aae9872532584cd1f532e54b95e25af69ad0d57"
 }

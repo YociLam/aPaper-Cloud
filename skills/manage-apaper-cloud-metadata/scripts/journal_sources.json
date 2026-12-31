@@ -1396,5 +1396,846 @@
       "oecd:ford:5.1"
     ],
     "slug": "mentalhealth"
+  },
+  "ms": {
+    "title": "Mechanical Sciences",
+    "short": "Mechanical Sciences",
+    "zh": "机械科学",
+    "issn": "2191-916X",
+    "disciplines": [
+      "oecd:ford:2.3"
+    ],
+    "adapter": "copernicus",
+    "slug": "ms.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "ms.copernicus.org"
+    ],
+    "pdf_paths": {
+      "ms.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/ms-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://ms.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Short communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Data paper",
+      "Research and development article"
+    ]
+  },
+  "jsss": {
+    "title": "Journal of Sensors and Sensor Systems",
+    "short": "Journal of Sensors and Sensor Systems",
+    "zh": "传感器与传感系统期刊",
+    "issn": "2194-878X",
+    "disciplines": [
+      "oecd:ford:2.2",
+      "oecd:ford:2.3"
+    ],
+    "adapter": "copernicus",
+    "slug": "jsss.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "jsss.copernicus.org"
+    ],
+    "pdf_paths": {
+      "jsss.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/jsss-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://jsss.copernicus.org/",
+    "types": [
+      "Regular research article",
+      "Feature article",
+      "Review article",
+      "Technical note",
+      "Brief communication"
+    ]
+  },
+  "aab": {
+    "title": "Archives Animal Breeding",
+    "short": "Archives Animal Breeding",
+    "zh": "动物育种档案",
+    "issn": "2363-9822",
+    "disciplines": [
+      "oecd:ford:4.2"
+    ],
+    "adapter": "copernicus",
+    "slug": "aab.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "aab.copernicus.org"
+    ],
+    "pdf_paths": {
+      "aab.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/aab-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://aab.copernicus.org/",
+    "types": [
+      "Original study",
+      "Review"
+    ]
+  },
+  "politics_and_governance": {
+    "title": "Politics and Governance",
+    "short": "Politics and Governance",
+    "zh": "政治与治理",
+    "issn": "2183-2463",
+    "disciplines": [
+      "oecd:ford:5.6"
+    ],
+    "adapter": "cogitatio",
+    "slug": "politicsandgovernance",
+    "publisher": "Cogitatio Press",
+    "article_hosts": [
+      "www.cogitatiopress.com"
+    ],
+    "pdf_paths": {
+      "www.cogitatiopress.com": "/politicsandgovernance/article/download/[0-9]+/[0-9]+"
+    },
+    "scope": "https://www.cogitatiopress.com/politicsandgovernance",
+    "types": [
+      "Article",
+      "Review",
+      "Review Article",
+      "Research Article",
+      "Research",
+      "Research Paper",
+      "Commentary",
+      "Short Communication"
+    ]
+  },
+  "media_and_communication": {
+    "title": "Media and Communication",
+    "short": "Media and Communication",
+    "zh": "媒体与传播",
+    "issn": "2183-2439",
+    "disciplines": [
+      "oecd:ford:5.8"
+    ],
+    "adapter": "cogitatio",
+    "slug": "mediaandcommunication",
+    "publisher": "Cogitatio Press",
+    "article_hosts": [
+      "www.cogitatiopress.com"
+    ],
+    "pdf_paths": {
+      "www.cogitatiopress.com": "/mediaandcommunication/article/download/[0-9]+/[0-9]+"
+    },
+    "scope": "https://www.cogitatiopress.com/mediaandcommunication",
+    "types": [
+      "Article",
+      "Review",
+      "Review Article",
+      "Research Article",
+      "Research",
+      "Research Paper",
+      "Commentary",
+      "Short Communication"
+    ]
+  },
+  "social_inclusion": {
+    "title": "Social Inclusion",
+    "short": "Social Inclusion",
+    "zh": "社会包容",
+    "issn": "2183-2803",
+    "disciplines": [
+      "oecd:ford:5.4",
+      "oecd:ford:5.6"
+    ],
+    "adapter": "cogitatio",
+    "slug": "socialinclusion",
+    "publisher": "Cogitatio Press",
+    "article_hosts": [
+      "www.cogitatiopress.com"
+    ],
+    "pdf_paths": {
+      "www.cogitatiopress.com": "/socialinclusion/article/download/[0-9]+/[0-9]+"
+    },
+    "scope": "https://www.cogitatiopress.com/socialinclusion",
+    "types": [
+      "Article",
+      "Review",
+      "Review Article",
+      "Research Article",
+      "Research",
+      "Research Paper",
+      "Commentary",
+      "Short Communication"
+    ]
+  },
+  "future_business_journal": {
+    "title": "Future Business Journal",
+    "short": "Future Business Journal",
+    "zh": "未来商业期刊",
+    "issn": "2314-7210",
+    "disciplines": [
+      "oecd:ford:5.2"
+    ],
+    "adapter": "springeropen",
+    "slug": "s43093",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s43093-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://fbj.springeropen.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "ijethe": {
+    "title": "International Journal of Educational Technology in Higher Education",
+    "short": "International Journal of Educational Technology in Higher Education",
+    "zh": "国际高等教育技术期刊",
+    "issn": "2365-9440",
+    "disciplines": [
+      "oecd:ford:5.3"
+    ],
+    "adapter": "springeropen",
+    "slug": "s41239",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s41239-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://educationaltechnologyjournal.springeropen.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "smart_learning_environments": {
+    "title": "Smart Learning Environments",
+    "short": "Smart Learning Environments",
+    "zh": "智慧学习环境",
+    "issn": "2196-7091",
+    "disciplines": [
+      "oecd:ford:5.3"
+    ],
+    "adapter": "springeropen",
+    "slug": "s40561",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s40561-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://slejournal.springeropen.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "jasb": {
+    "title": "Journal of Animal Science and Biotechnology",
+    "short": "Journal of Animal Science and Biotechnology",
+    "zh": "动物科学与生物技术期刊",
+    "issn": "2049-1891",
+    "disciplines": [
+      "oecd:ford:4.2"
+    ],
+    "adapter": "springeropen",
+    "slug": "s40104",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s40104-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://jasbsci.biomedcentral.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "acta_veterinaria_scandinavica": {
+    "title": "Acta Veterinaria Scandinavica",
+    "short": "Acta Veterinaria Scandinavica",
+    "zh": "斯堪的纳维亚兽医学报",
+    "issn": "1751-0147",
+    "disciplines": [
+      "oecd:ford:4.3"
+    ],
+    "adapter": "springeropen",
+    "slug": "s13028",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s13028-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://actavetscand.biomedcentral.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "veterinary_research": {
+    "title": "Veterinary Research",
+    "short": "Veterinary Research",
+    "zh": "兽医研究",
+    "issn": "1297-9716",
+    "disciplines": [
+      "oecd:ford:4.3"
+    ],
+    "adapter": "springeropen",
+    "slug": "s13567",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s13567-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://veterinaryresearch.biomedcentral.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "gc": {
+    "title": "Geoscience Communication",
+    "short": "Geoscience Communication",
+    "zh": "地球科学传播",
+    "issn": "2569-7110",
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:5.8"
+    ],
+    "adapter": "copernicus",
+    "slug": "gc.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "gc.copernicus.org"
+    ],
+    "pdf_paths": {
+      "gc.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/gc-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://gc.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Short communication",
+      "Perspective",
+      "Methods and protocols",
+      "Data paper",
+      "GC Insights"
+    ]
+  },
+  "cp": {
+    "title": "Climate of the Past",
+    "short": "Climate of the Past",
+    "zh": "古气候",
+    "issn": "1814-9332",
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "adapter": "copernicus",
+    "slug": "cp.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "cp.copernicus.org"
+    ],
+    "pdf_paths": {
+      "cp.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/cp-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://cp.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Rapid communication",
+      "Data paper",
+      "Methods and protocols"
+    ]
+  },
+  "angeo": {
+    "title": "Annales Geophysicae",
+    "short": "Annales Geophysicae",
+    "zh": "地球物理学年鉴",
+    "issn": "1432-0576",
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "adapter": "copernicus",
+    "slug": "angeo.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "angeo.copernicus.org"
+    ],
+    "pdf_paths": {
+      "angeo.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/angeo-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://angeo.copernicus.org/",
+    "types": [
+      "Regular paper",
+      "Regular article",
+      "Research article",
+      "Review article",
+      "Brief communication",
+      "Technical note",
+      "Review",
+      "Original article",
+      "Letter",
+      "Special issue article",
+      "ANGEO Communicates"
+    ]
+  },
+  "we": {
+    "title": "Web Ecology",
+    "short": "Web Ecology",
+    "zh": "网络生态学",
+    "issn": "1399-1183",
+    "disciplines": [
+      "oecd:ford:1.6"
+    ],
+    "adapter": "copernicus",
+    "slug": "we.copernicus.org",
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "we.copernicus.org"
+    ],
+    "pdf_paths": {
+      "we.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/we-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "scope": "https://we.copernicus.org/",
+    "types": [
+      "Standard article",
+      "Research article",
+      "Review article",
+      "AGORA: Ideas and Concepts"
+    ]
+  },
+  "fluids": {
+    "title": "Fluids",
+    "short": "Fluids",
+    "zh": "流体",
+    "issn": "2311-5521",
+    "disciplines": [
+      "oecd:ford:2.3"
+    ],
+    "adapter": "mdpi",
+    "slug": "fluids",
+    "publisher": "MDPI",
+    "article_hosts": [
+      "www.mdpi.com"
+    ],
+    "pdf_paths": {
+      "www.mdpi.com": "/2311-5521/[0-9]+/[0-9]+/[0-9]+/pdf"
+    },
+    "scope": "https://www.mdpi.com/journal/fluids",
+    "types": [
+      "Article",
+      "Review",
+      "Systematic Review",
+      "Communication",
+      "Brief Report",
+      "Case Report",
+      "Technical Note",
+      "Methods",
+      "Perspective",
+      "Opinion",
+      "Data Descriptor",
+      "Tutorial",
+      "Proceedings Paper",
+      "Essay",
+      "Concept Paper",
+      "Study Protocol",
+      "Hypothesis",
+      "Feature Paper",
+      "Short Note"
+    ]
+  },
+  "chemengineering": {
+    "title": "ChemEngineering",
+    "short": "ChemEngineering",
+    "zh": "化学工程",
+    "issn": "2305-7084",
+    "disciplines": [
+      "oecd:ford:2.4"
+    ],
+    "adapter": "mdpi",
+    "slug": "chemengineering",
+    "publisher": "MDPI",
+    "article_hosts": [
+      "www.mdpi.com"
+    ],
+    "pdf_paths": {
+      "www.mdpi.com": "/2305-7084/[0-9]+/[0-9]+/[0-9]+/pdf"
+    },
+    "scope": "https://www.mdpi.com/journal/chemengineering",
+    "types": [
+      "Article",
+      "Review",
+      "Systematic Review",
+      "Communication",
+      "Brief Report",
+      "Case Report",
+      "Technical Note",
+      "Methods",
+      "Perspective",
+      "Opinion",
+      "Data Descriptor",
+      "Tutorial",
+      "Proceedings Paper",
+      "Essay",
+      "Concept Paper",
+      "Study Protocol",
+      "Hypothesis",
+      "Feature Paper",
+      "Short Note"
+    ]
+  },
+  "bjoc": {
+    "title": "Beilstein Journal of Organic Chemistry",
+    "short": "Beilstein Journal of Organic Chemistry",
+    "zh": "拜尔斯坦有机化学期刊",
+    "issn": "1860-5397",
+    "disciplines": [
+      "oecd:ford:1.4"
+    ],
+    "adapter": "beilstein",
+    "slug": "bjoc",
+    "publisher": "Beilstein-Institut",
+    "article_hosts": [
+      "www.beilstein-journals.org"
+    ],
+    "pdf_paths": {
+      "www.beilstein-journals.org": "/bjoc/content/pdf/1860-5397-[0-9]+-[0-9]+[.]pdf"
+    },
+    "scope": "https://www.beilstein-journals.org/bjoc",
+    "types": [
+      "Full Research Paper",
+      "Review",
+      "Review Article",
+      "Letter",
+      "Perspective",
+      "Rapid Communication",
+      "Research Article"
+    ]
+  },
+  "bjnano": {
+    "title": "Beilstein Journal of Nanotechnology",
+    "short": "Beilstein Journal of Nanotechnology",
+    "zh": "拜尔斯坦纳米技术期刊",
+    "issn": "2190-4286",
+    "disciplines": [
+      "oecd:ford:2.10"
+    ],
+    "adapter": "beilstein",
+    "slug": "bjnano",
+    "publisher": "Beilstein-Institut",
+    "article_hosts": [
+      "www.beilstein-journals.org"
+    ],
+    "pdf_paths": {
+      "www.beilstein-journals.org": "/bjnano/content/pdf/2190-4286-[0-9]+-[0-9]+[.]pdf"
+    },
+    "scope": "https://www.beilstein-journals.org/bjnano",
+    "types": [
+      "Full Research Paper",
+      "Review",
+      "Review Article",
+      "Letter",
+      "Perspective",
+      "Rapid Communication",
+      "Research Article"
+    ]
+  },
+  "cybersecurity": {
+    "title": "Cybersecurity",
+    "short": "Cybersecurity",
+    "zh": "网络安全",
+    "issn": "2523-3246",
+    "disciplines": [
+      "oecd:ford:1.2"
+    ],
+    "adapter": "springeropen",
+    "slug": "s42400",
+    "publisher": "Springer Nature",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/s42400-[a-z0-9-]+[.]pdf"
+    },
+    "scope": "https://cybersecurity.springeropen.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached",
+      "Study protocol",
+      "Method",
+      "Database",
+      "Software",
+      "Systematic Review",
+      "Debate",
+      "Case Report",
+      "Registered Report",
+      "Brief Report",
+      "Matters Arising",
+      "Protocol",
+      "Original research article"
+    ]
+  },
+  "journal_civil_engineering_management": {
+    "title": "Journal of Civil Engineering and Management",
+    "short": "Journal of Civil Engineering and Management",
+    "zh": "土木工程与管理期刊",
+    "issn": "1822-3605",
+    "disciplines": [
+      "oecd:ford:2.1"
+    ],
+    "adapter": "ojs",
+    "slug": "JCEM",
+    "publisher": "Vilnius Gediminas Technical University",
+    "article_hosts": [
+      "journals.vilniustech.lt"
+    ],
+    "pdf_paths": {
+      "journals.vilniustech.lt": "/index[.]php/JCEM/article/download/[0-9]+/[0-9]+"
+    },
+    "scope": "https://journals.vilniustech.lt/index.php/JCEM",
+    "types": [
+      "Articles",
+      "Article",
+      "Research Article",
+      "Review Article",
+      "Review"
+    ]
+  },
+  "the_baltic_journal_road_bridge_engineering": {
+    "title": "The Baltic Journal of Road and Bridge Engineering",
+    "short": "The Baltic Journal of Road and Bridge Engineering",
+    "zh": "波罗的海道路与桥梁工程期刊",
+    "issn": "1822-4288",
+    "disciplines": [
+      "oecd:ford:2.1"
+    ],
+    "adapter": "ojs",
+    "slug": "BJRoBE",
+    "publisher": "Riga Technical University",
+    "article_hosts": [
+      "bjrbe-journals.rtu.lv"
+    ],
+    "pdf_paths": {
+      "bjrbe-journals.rtu.lv": "/bjrbe/article/download/bjrbe[.][0-9]{4}-[0-9]+[.][0-9]+/[0-9]+"
+    },
+    "scope": "https://bjrbe-journals.rtu.lv/bjrbe",
+    "types": [
+      "Articles",
+      "Article",
+      "Research Article",
+      "Review Articles",
+      "Review Article",
+      "Reviews",
+      "Review"
+    ]
+  },
+  "smart_chemical_engineering": {
+    "title": "Smart Chemical Engineering",
+    "short": "Smart Chemical Engineering",
+    "zh": "智能化学工程",
+    "issn": "3083-3906",
+    "disciplines": [
+      "oecd:ford:2.4"
+    ],
+    "adapter": "sciltp",
+    "slug": "sce",
+    "publisher": "Scilight Press",
+    "article_hosts": [
+      "www.sciltp.com"
+    ],
+    "pdf_paths": {
+      "media.sciltp.com": "/articles/[0-9]{10}/[0-9]{10}[.]pdf"
+    },
+    "scope": "https://www.sciltp.com/journals/sce",
+    "types": [
+      "Article",
+      "Review",
+      "Perspective",
+      "Communication",
+      "Research Article",
+      "Review Article",
+      "Short Communication",
+      "Editorial Article",
+      "Technical Note"
+    ]
   }
 }

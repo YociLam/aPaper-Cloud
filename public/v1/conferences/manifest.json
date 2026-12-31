@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "manifest_version": "0.19",
+  "manifest_version": "0.20",
   "dataset": "apaper.conferences",
   "generated_at": "2026-12-31T12:00:00Z",
   "canonical_origin": "https://cloud.apaper.ai",
@@ -2059,6 +2059,76 @@
         "zh-Hans": "社会学"
       },
       "display_order": 25
+    },
+    {
+      "id": "oecd:ford:2.1",
+      "code": "2.1",
+      "name": "Civil engineering",
+      "localized_names": {
+        "en": "Civil engineering",
+        "zh-Hans": "土木工程"
+      },
+      "display_order": 26
+    },
+    {
+      "id": "oecd:ford:2.4",
+      "code": "2.4",
+      "name": "Chemical engineering",
+      "localized_names": {
+        "en": "Chemical engineering",
+        "zh-Hans": "化学工程"
+      },
+      "display_order": 27
+    },
+    {
+      "id": "oecd:ford:4.2",
+      "code": "4.2",
+      "name": "Animal and dairy science",
+      "localized_names": {
+        "en": "Animal and dairy science",
+        "zh-Hans": "动物与乳品科学"
+      },
+      "display_order": 28
+    },
+    {
+      "id": "oecd:ford:4.3",
+      "code": "4.3",
+      "name": "Veterinary science",
+      "localized_names": {
+        "en": "Veterinary science",
+        "zh-Hans": "兽医学"
+      },
+      "display_order": 29
+    },
+    {
+      "id": "oecd:ford:5.3",
+      "code": "5.3",
+      "name": "Education",
+      "localized_names": {
+        "en": "Education",
+        "zh-Hans": "教育学"
+      },
+      "display_order": 30
+    },
+    {
+      "id": "oecd:ford:5.6",
+      "code": "5.6",
+      "name": "Political science",
+      "localized_names": {
+        "en": "Political science",
+        "zh-Hans": "政治学"
+      },
+      "display_order": 31
+    },
+    {
+      "id": "oecd:ford:5.8",
+      "code": "5.8",
+      "name": "Media and communications",
+      "localized_names": {
+        "en": "Media and communications",
+        "zh-Hans": "媒体与传播"
+      },
+      "display_order": 32
     }
   ],
   "journals": [
@@ -4854,6 +4924,1543 @@
             "duplicates": 265,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Mechanical Sciences",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2191-916X"
+        ]
+      },
+      "id": "ms",
+      "short_name": "Mechanical Sciences",
+      "name": "Mechanical Sciences",
+      "localized_names": {
+        "en": "Mechanical Sciences",
+        "zh-Hans": "机械科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.3"
+      ],
+      "editions": [
+        {
+          "id": "ms:2026",
+          "year": 2026,
+          "paper_count": 77,
+          "state": "published",
+          "pack": {
+            "path": "packs/ms/2026.jsonl.zst",
+            "sha256": "a9fe0c5e0ec3984b7a0c65451211bc66384bb0d1616d0f5bb4387da7c6e32d17",
+            "compressed_bytes": 45620,
+            "record_count": 77,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Short communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Data paper",
+              "Research and development article"
+            ],
+            "discovered": 77,
+            "admitted": 77,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 77,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Journal of Sensors and Sensor Systems",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2194-878X"
+        ]
+      },
+      "id": "jsss",
+      "short_name": "Journal of Sensors and Sensor Systems",
+      "name": "Journal of Sensors and Sensor Systems",
+      "localized_names": {
+        "en": "Journal of Sensors and Sensor Systems",
+        "zh-Hans": "传感器与传感系统期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.2",
+        "oecd:ford:2.3"
+      ],
+      "editions": [
+        {
+          "id": "jsss:2026",
+          "year": 2026,
+          "paper_count": 22,
+          "state": "published",
+          "pack": {
+            "path": "packs/jsss/2026.jsonl.zst",
+            "sha256": "b69eaea3f2c66c3509d1b346fff2d81543249a58f0a7308724d76dc2b92e4eeb",
+            "compressed_bytes": 14796,
+            "record_count": 22,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Regular research article",
+              "Feature article",
+              "Review article",
+              "Technical note",
+              "Brief communication"
+            ],
+            "discovered": 22,
+            "admitted": 22,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 22,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Archives Animal Breeding",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2363-9822"
+        ]
+      },
+      "id": "aab",
+      "short_name": "Archives Animal Breeding",
+      "name": "Archives Animal Breeding",
+      "localized_names": {
+        "en": "Archives Animal Breeding",
+        "zh-Hans": "动物育种档案"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:4.2"
+      ],
+      "editions": [
+        {
+          "id": "aab:2026",
+          "year": 2026,
+          "paper_count": 68,
+          "state": "published",
+          "pack": {
+            "path": "packs/aab/2026.jsonl.zst",
+            "sha256": "8ede5500761d6069f2b108b3e6ff16244a4e9ef93de98250bccd408e58894724",
+            "compressed_bytes": 52201,
+            "record_count": 68,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Original study",
+              "Review"
+            ],
+            "discovered": 69,
+            "admitted": 68,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 69,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Politics and Governance",
+        "publisher": "Cogitatio Press",
+        "issns": [
+          "2183-2463"
+        ]
+      },
+      "id": "politics_and_governance",
+      "short_name": "Politics and Governance",
+      "name": "Politics and Governance",
+      "localized_names": {
+        "en": "Politics and Governance",
+        "zh-Hans": "政治与治理"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.6"
+      ],
+      "editions": [
+        {
+          "id": "politics_and_governance:2026",
+          "year": 2026,
+          "paper_count": 150,
+          "state": "published",
+          "pack": {
+            "path": "packs/politics_and_governance/2026.jsonl.zst",
+            "sha256": "dd69149aae4931e76c8b2c1c0848bcee35f155c55d539a0e8c769c8704eee610",
+            "compressed_bytes": 86806,
+            "record_count": 150,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Review Article",
+              "Research Article",
+              "Research",
+              "Research Paper",
+              "Commentary",
+              "Short Communication"
+            ],
+            "discovered": 180,
+            "admitted": 150,
+            "excluded": 30,
+            "unresolved": 0,
+            "duplicates": 180,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Media and Communication",
+        "publisher": "Cogitatio Press",
+        "issns": [
+          "2183-2439"
+        ]
+      },
+      "id": "media_and_communication",
+      "short_name": "Media and Communication",
+      "name": "Media and Communication",
+      "localized_names": {
+        "en": "Media and Communication",
+        "zh-Hans": "媒体与传播"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.8"
+      ],
+      "editions": [
+        {
+          "id": "media_and_communication:2026",
+          "year": 2026,
+          "paper_count": 129,
+          "state": "published",
+          "pack": {
+            "path": "packs/media_and_communication/2026.jsonl.zst",
+            "sha256": "10163728b46e0d1e6005bc364bd5d573806c2c70eacca5c01e837dc10c9603c2",
+            "compressed_bytes": 78600,
+            "record_count": 129,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Review Article",
+              "Research Article",
+              "Research",
+              "Research Paper",
+              "Commentary",
+              "Short Communication"
+            ],
+            "discovered": 155,
+            "admitted": 129,
+            "excluded": 26,
+            "unresolved": 0,
+            "duplicates": 155,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Social Inclusion",
+        "publisher": "Cogitatio Press",
+        "issns": [
+          "2183-2803"
+        ]
+      },
+      "id": "social_inclusion",
+      "short_name": "Social Inclusion",
+      "name": "Social Inclusion",
+      "localized_names": {
+        "en": "Social Inclusion",
+        "zh-Hans": "社会包容"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.4",
+        "oecd:ford:5.6"
+      ],
+      "editions": [
+        {
+          "id": "social_inclusion:2026",
+          "year": 2026,
+          "paper_count": 151,
+          "state": "published",
+          "pack": {
+            "path": "packs/social_inclusion/2026.jsonl.zst",
+            "sha256": "4ea763e3d826595f7f8b65db70b1c9f8ec50dd10812fb148e2bf363ea12aa078",
+            "compressed_bytes": 89442,
+            "record_count": 151,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Review Article",
+              "Research Article",
+              "Research",
+              "Research Paper",
+              "Commentary",
+              "Short Communication"
+            ],
+            "discovered": 174,
+            "admitted": 151,
+            "excluded": 23,
+            "unresolved": 0,
+            "duplicates": 174,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Future Business Journal",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2314-7210"
+        ]
+      },
+      "id": "future_business_journal",
+      "short_name": "Future Business Journal",
+      "name": "Future Business Journal",
+      "localized_names": {
+        "en": "Future Business Journal",
+        "zh-Hans": "未来商业期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.2"
+      ],
+      "editions": [
+        {
+          "id": "future_business_journal:2026",
+          "year": 2026,
+          "paper_count": 346,
+          "state": "published",
+          "pack": {
+            "path": "packs/future_business_journal/2026.jsonl.zst",
+            "sha256": "b37e72391081741ca041519092d588eb214eeab85f0bb48deeb776b37d6b6510",
+            "compressed_bytes": 202585,
+            "record_count": 346,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 361,
+            "admitted": 346,
+            "excluded": 15,
+            "unresolved": 0,
+            "duplicates": 361,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "International Journal of Educational Technology in Higher Education",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2365-9440"
+        ]
+      },
+      "id": "ijethe",
+      "short_name": "International Journal of Educational Technology in Higher Education",
+      "name": "International Journal of Educational Technology in Higher Education",
+      "localized_names": {
+        "en": "International Journal of Educational Technology in Higher Education",
+        "zh-Hans": "国际高等教育技术期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.3"
+      ],
+      "editions": [
+        {
+          "id": "ijethe:2026",
+          "year": 2026,
+          "paper_count": 68,
+          "state": "published",
+          "pack": {
+            "path": "packs/ijethe/2026.jsonl.zst",
+            "sha256": "911118e422ac3f69a0dbbfc64e9f24276255f9ece093019a04d581c53ef295d7",
+            "compressed_bytes": 47086,
+            "record_count": 68,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 74,
+            "admitted": 68,
+            "excluded": 6,
+            "unresolved": 0,
+            "duplicates": 74,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Smart Learning Environments",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2196-7091"
+        ]
+      },
+      "id": "smart_learning_environments",
+      "short_name": "Smart Learning Environments",
+      "name": "Smart Learning Environments",
+      "localized_names": {
+        "en": "Smart Learning Environments",
+        "zh-Hans": "智慧学习环境"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.3"
+      ],
+      "editions": [
+        {
+          "id": "smart_learning_environments:2026",
+          "year": 2026,
+          "paper_count": 53,
+          "state": "published",
+          "pack": {
+            "path": "packs/smart_learning_environments/2026.jsonl.zst",
+            "sha256": "e7f8818e07c99835fe4dbbada14155cdc55ac0093e24a1f0bb2ccf4cc79d0979",
+            "compressed_bytes": 36024,
+            "record_count": 53,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 57,
+            "admitted": 53,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 57,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Journal of Animal Science and Biotechnology",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2049-1891"
+        ]
+      },
+      "id": "jasb",
+      "short_name": "Journal of Animal Science and Biotechnology",
+      "name": "Journal of Animal Science and Biotechnology",
+      "localized_names": {
+        "en": "Journal of Animal Science and Biotechnology",
+        "zh-Hans": "动物科学与生物技术期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:4.2"
+      ],
+      "editions": [
+        {
+          "id": "jasb:2026",
+          "year": 2026,
+          "paper_count": 207,
+          "state": "published",
+          "pack": {
+            "path": "packs/jasb/2026.jsonl.zst",
+            "sha256": "7abf0a7c8cc798d861bcae339b825afaa96f4b7ee125d833c2816bd7456db1ab",
+            "compressed_bytes": 154856,
+            "record_count": 207,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 210,
+            "admitted": 207,
+            "excluded": 3,
+            "unresolved": 0,
+            "duplicates": 210,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Acta Veterinaria Scandinavica",
+        "publisher": "Springer Nature",
+        "issns": [
+          "1751-0147"
+        ]
+      },
+      "id": "acta_veterinaria_scandinavica",
+      "short_name": "Acta Veterinaria Scandinavica",
+      "name": "Acta Veterinaria Scandinavica",
+      "localized_names": {
+        "en": "Acta Veterinaria Scandinavica",
+        "zh-Hans": "斯堪的纳维亚兽医学报"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:4.3"
+      ],
+      "editions": [
+        {
+          "id": "acta_veterinaria_scandinavica:2026",
+          "year": 2026,
+          "paper_count": 57,
+          "state": "published",
+          "pack": {
+            "path": "packs/acta_veterinaria_scandinavica/2026.jsonl.zst",
+            "sha256": "11295ea684df10c3b7b812573b15f7790a6c5c78b9aa7a0348eed87b0fe7314c",
+            "compressed_bytes": 47093,
+            "record_count": 57,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 61,
+            "admitted": 57,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 61,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Veterinary Research",
+        "publisher": "Springer Nature",
+        "issns": [
+          "1297-9716"
+        ]
+      },
+      "id": "veterinary_research",
+      "short_name": "Veterinary Research",
+      "name": "Veterinary Research",
+      "localized_names": {
+        "en": "Veterinary Research",
+        "zh-Hans": "兽医研究"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:4.3"
+      ],
+      "editions": [
+        {
+          "id": "veterinary_research:2026",
+          "year": 2026,
+          "paper_count": 211,
+          "state": "published",
+          "pack": {
+            "path": "packs/veterinary_research/2026.jsonl.zst",
+            "sha256": "4357e720655e670f2738c45b6d3fa6687464e2cd3f746ea9690c93970be4237b",
+            "compressed_bytes": 140576,
+            "record_count": 211,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 219,
+            "admitted": 211,
+            "excluded": 8,
+            "unresolved": 0,
+            "duplicates": 219,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Geoscience Communication",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2569-7110"
+        ]
+      },
+      "id": "gc",
+      "short_name": "Geoscience Communication",
+      "name": "Geoscience Communication",
+      "localized_names": {
+        "en": "Geoscience Communication",
+        "zh-Hans": "地球科学传播"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:5.8"
+      ],
+      "editions": [
+        {
+          "id": "gc:2026",
+          "year": 2026,
+          "paper_count": 34,
+          "state": "published",
+          "pack": {
+            "path": "packs/gc/2026.jsonl.zst",
+            "sha256": "3132440d479a20543040f228bf8ff4b6a7ba2f63a87948bac4de9d144f0d2333",
+            "compressed_bytes": 26659,
+            "record_count": 34,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Short communication",
+              "Perspective",
+              "Methods and protocols",
+              "Data paper",
+              "GC Insights"
+            ],
+            "discovered": 35,
+            "admitted": 34,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 35,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Climate of the Past",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1814-9332"
+        ]
+      },
+      "id": "cp",
+      "short_name": "Climate of the Past",
+      "name": "Climate of the Past",
+      "localized_names": {
+        "en": "Climate of the Past",
+        "zh-Hans": "古气候"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "cp:2026",
+          "year": 2026,
+          "paper_count": 106,
+          "state": "published",
+          "pack": {
+            "path": "packs/cp/2026.jsonl.zst",
+            "sha256": "ea0aac32f58dcd0d992ea95b24948cc40666ab94b7902ebb63f17ad8ea83673c",
+            "compressed_bytes": 81829,
+            "record_count": 106,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Rapid communication",
+              "Data paper",
+              "Methods and protocols"
+            ],
+            "discovered": 106,
+            "admitted": 106,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 106,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Annales Geophysicae",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1432-0576"
+        ]
+      },
+      "id": "angeo",
+      "short_name": "Annales Geophysicae",
+      "name": "Annales Geophysicae",
+      "localized_names": {
+        "en": "Annales Geophysicae",
+        "zh-Hans": "地球物理学年鉴"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "angeo:2026",
+          "year": 2026,
+          "paper_count": 83,
+          "state": "published",
+          "pack": {
+            "path": "packs/angeo/2026.jsonl.zst",
+            "sha256": "415ff35bc2c85307928b46164223eb20ac844161878ec04021dcca8fd3fdd7e5",
+            "compressed_bytes": 58528,
+            "record_count": 83,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Regular paper",
+              "Regular article",
+              "Research article",
+              "Review article",
+              "Brief communication",
+              "Technical note",
+              "Review",
+              "Original article",
+              "Letter",
+              "Special issue article",
+              "ANGEO Communicates"
+            ],
+            "discovered": 84,
+            "admitted": 83,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 84,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Web Ecology",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1399-1183"
+        ]
+      },
+      "id": "we",
+      "short_name": "Web Ecology",
+      "name": "Web Ecology",
+      "localized_names": {
+        "en": "Web Ecology",
+        "zh-Hans": "网络生态学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.6"
+      ],
+      "editions": [
+        {
+          "id": "we:2026",
+          "year": 2026,
+          "paper_count": 17,
+          "state": "published",
+          "pack": {
+            "path": "packs/we/2026.jsonl.zst",
+            "sha256": "12a9e9e64f1f47999141757b1230e583280053023e0fc0b5ed0d536d5498e3d2",
+            "compressed_bytes": 14578,
+            "record_count": 17,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Standard article",
+              "Research article",
+              "Review article",
+              "AGORA: Ideas and Concepts"
+            ],
+            "discovered": 18,
+            "admitted": 17,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 18,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Fluids",
+        "publisher": "MDPI",
+        "issns": [
+          "2311-5521"
+        ]
+      },
+      "id": "fluids",
+      "short_name": "Fluids",
+      "name": "Fluids",
+      "localized_names": {
+        "en": "Fluids",
+        "zh-Hans": "流体"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.3"
+      ],
+      "editions": [
+        {
+          "id": "fluids:2026",
+          "year": 2026,
+          "paper_count": 318,
+          "state": "published",
+          "pack": {
+            "path": "packs/fluids/2026.jsonl.zst",
+            "sha256": "4389fbb05fb3d72040fd8a581f4d2143f8b4e2cfd5f38b2360071721082fd3c6",
+            "compressed_bytes": 187182,
+            "record_count": 318,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Systematic Review",
+              "Communication",
+              "Brief Report",
+              "Case Report",
+              "Technical Note",
+              "Methods",
+              "Perspective",
+              "Opinion",
+              "Data Descriptor",
+              "Tutorial",
+              "Proceedings Paper",
+              "Essay",
+              "Concept Paper",
+              "Study Protocol",
+              "Hypothesis",
+              "Feature Paper",
+              "Short Note"
+            ],
+            "discovered": 331,
+            "admitted": 318,
+            "excluded": 13,
+            "unresolved": 0,
+            "duplicates": 331,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "ChemEngineering",
+        "publisher": "MDPI",
+        "issns": [
+          "2305-7084"
+        ]
+      },
+      "id": "chemengineering",
+      "short_name": "ChemEngineering",
+      "name": "ChemEngineering",
+      "localized_names": {
+        "en": "ChemEngineering",
+        "zh-Hans": "化学工程"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.4"
+      ],
+      "editions": [
+        {
+          "id": "chemengineering:2026",
+          "year": 2026,
+          "paper_count": 157,
+          "state": "published",
+          "pack": {
+            "path": "packs/chemengineering/2026.jsonl.zst",
+            "sha256": "01b466fdcd07dd69cf7e31cb21da3745ec350ce89c79543c14bc7ca69fd949e1",
+            "compressed_bytes": 106503,
+            "record_count": 157,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Systematic Review",
+              "Communication",
+              "Brief Report",
+              "Case Report",
+              "Technical Note",
+              "Methods",
+              "Perspective",
+              "Opinion",
+              "Data Descriptor",
+              "Tutorial",
+              "Proceedings Paper",
+              "Essay",
+              "Concept Paper",
+              "Study Protocol",
+              "Hypothesis",
+              "Feature Paper",
+              "Short Note"
+            ],
+            "discovered": 159,
+            "admitted": 157,
+            "excluded": 2,
+            "unresolved": 0,
+            "duplicates": 159,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Beilstein Journal of Organic Chemistry",
+        "publisher": "Beilstein-Institut",
+        "issns": [
+          "1860-5397"
+        ]
+      },
+      "id": "bjoc",
+      "short_name": "Beilstein Journal of Organic Chemistry",
+      "name": "Beilstein Journal of Organic Chemistry",
+      "localized_names": {
+        "en": "Beilstein Journal of Organic Chemistry",
+        "zh-Hans": "拜尔斯坦有机化学期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.4"
+      ],
+      "editions": [
+        {
+          "id": "bjoc:2026",
+          "year": 2026,
+          "paper_count": 155,
+          "state": "published",
+          "pack": {
+            "path": "packs/bjoc/2026.jsonl.zst",
+            "sha256": "ac347c7f9d63571fc1da91ec2afebf35ec1bab05f977a034d122826d527108db",
+            "compressed_bytes": 72165,
+            "record_count": 155,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Full Research Paper",
+              "Review",
+              "Review Article",
+              "Letter",
+              "Perspective",
+              "Rapid Communication",
+              "Research Article"
+            ],
+            "discovered": 162,
+            "admitted": 155,
+            "excluded": 7,
+            "unresolved": 0,
+            "duplicates": 162,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Beilstein Journal of Nanotechnology",
+        "publisher": "Beilstein-Institut",
+        "issns": [
+          "2190-4286"
+        ]
+      },
+      "id": "bjnano",
+      "short_name": "Beilstein Journal of Nanotechnology",
+      "name": "Beilstein Journal of Nanotechnology",
+      "localized_names": {
+        "en": "Beilstein Journal of Nanotechnology",
+        "zh-Hans": "拜尔斯坦纳米技术期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.10"
+      ],
+      "editions": [
+        {
+          "id": "bjnano:2026",
+          "year": 2026,
+          "paper_count": 118,
+          "state": "published",
+          "pack": {
+            "path": "packs/bjnano/2026.jsonl.zst",
+            "sha256": "45c74ec0aad42e6d244cc034ebf335b8c7e42856445e79539cd0bb93f2db8188",
+            "compressed_bytes": 75971,
+            "record_count": 118,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Full Research Paper",
+              "Review",
+              "Review Article",
+              "Letter",
+              "Perspective",
+              "Rapid Communication",
+              "Research Article"
+            ],
+            "discovered": 127,
+            "admitted": 118,
+            "excluded": 9,
+            "unresolved": 0,
+            "duplicates": 127,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Cybersecurity",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2523-3246"
+        ]
+      },
+      "id": "cybersecurity",
+      "short_name": "Cybersecurity",
+      "name": "Cybersecurity",
+      "localized_names": {
+        "en": "Cybersecurity",
+        "zh-Hans": "网络安全"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2"
+      ],
+      "editions": [
+        {
+          "id": "cybersecurity:2026",
+          "year": 2026,
+          "paper_count": 249,
+          "state": "published",
+          "pack": {
+            "path": "packs/cybersecurity/2026.jsonl.zst",
+            "sha256": "9d4a5537d23f2b5f9ac59bdb4892202f949d0aab3eb3f9cc87be8b81a14dce38",
+            "compressed_bytes": 145531,
+            "record_count": 249,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached",
+              "Study protocol",
+              "Method",
+              "Database",
+              "Software",
+              "Systematic Review",
+              "Debate",
+              "Case Report",
+              "Registered Report",
+              "Brief Report",
+              "Matters Arising",
+              "Protocol",
+              "Original research article"
+            ],
+            "discovered": 255,
+            "admitted": 249,
+            "excluded": 6,
+            "unresolved": 0,
+            "duplicates": 255,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Journal of Civil Engineering and Management",
+        "publisher": "Vilnius Gediminas Technical University",
+        "issns": [
+          "1822-3605"
+        ]
+      },
+      "id": "journal_civil_engineering_management",
+      "short_name": "Journal of Civil Engineering and Management",
+      "name": "Journal of Civil Engineering and Management",
+      "localized_names": {
+        "en": "Journal of Civil Engineering and Management",
+        "zh-Hans": "土木工程与管理期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.1"
+      ],
+      "editions": [
+        {
+          "id": "journal_civil_engineering_management:2026",
+          "year": 2026,
+          "paper_count": 62,
+          "state": "published",
+          "pack": {
+            "path": "packs/journal_civil_engineering_management/2026.jsonl.zst",
+            "sha256": "12ceaca86fa97cbeacbadd62b583ea31a2fdcee00cb7ab627928f124e2c0cfb6",
+            "compressed_bytes": 38241,
+            "record_count": 62,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Articles",
+              "Article",
+              "Research Article",
+              "Review Article",
+              "Review"
+            ],
+            "discovered": 62,
+            "admitted": 62,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 62,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "The Baltic Journal of Road and Bridge Engineering",
+        "publisher": "Riga Technical University",
+        "issns": [
+          "1822-4288"
+        ]
+      },
+      "id": "the_baltic_journal_road_bridge_engineering",
+      "short_name": "The Baltic Journal of Road and Bridge Engineering",
+      "name": "The Baltic Journal of Road and Bridge Engineering",
+      "localized_names": {
+        "en": "The Baltic Journal of Road and Bridge Engineering",
+        "zh-Hans": "波罗的海道路与桥梁工程期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.1"
+      ],
+      "editions": [
+        {
+          "id": "the_baltic_journal_road_bridge_engineering:2026",
+          "year": 2026,
+          "paper_count": 17,
+          "state": "published",
+          "pack": {
+            "path": "packs/the_baltic_journal_road_bridge_engineering/2026.jsonl.zst",
+            "sha256": "f65ae3e26dc95ef83a0c162f380c7be520fdae4c0e9293e5f22fd70562635664",
+            "compressed_bytes": 12522,
+            "record_count": 17,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Articles",
+              "Article",
+              "Research Article",
+              "Review Articles",
+              "Review Article",
+              "Reviews",
+              "Review"
+            ],
+            "discovered": 17,
+            "admitted": 17,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 17,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Smart Chemical Engineering",
+        "publisher": "Scilight Press",
+        "issns": [
+          "3083-3906"
+        ]
+      },
+      "id": "smart_chemical_engineering",
+      "short_name": "Smart Chemical Engineering",
+      "name": "Smart Chemical Engineering",
+      "localized_names": {
+        "en": "Smart Chemical Engineering",
+        "zh-Hans": "智能化学工程"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.4"
+      ],
+      "editions": [
+        {
+          "id": "smart_chemical_engineering:2026",
+          "year": 2026,
+          "paper_count": 14,
+          "state": "published",
+          "pack": {
+            "path": "packs/smart_chemical_engineering/2026.jsonl.zst",
+            "sha256": "5724e69c83cb8035a71b7f75ec5514b419c924bda8055c933fbcd397aee54185",
+            "compressed_bytes": 11721,
+            "record_count": 14,
+            "pack_version": "0.20"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Article",
+              "Review",
+              "Perspective",
+              "Communication",
+              "Research Article",
+              "Review Article",
+              "Short Communication",
+              "Editorial Article",
+              "Technical Note"
+            ],
+            "discovered": 14,
+            "admitted": 14,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 14,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
           }
         }
       ]

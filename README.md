@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.4-2f6f62" alt="aPaper 0.2.4"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.19-2f6f62" alt="Literature catalog 0.19"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.20-2f6f62" alt="Literature catalog 0.20"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee model policy revision 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App installers are published in [aPaper Releases](https://github.com/YociLam/aPa
 
 ## Literature packs
 
-Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
+Catalog version: **0.20** · Updated (UTC): **2026-12-31T12:00:00Z**
 
-82 sources: 37 conferences and 45 journals, with 132 packs across 139 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
+106 sources: 37 conferences and 69 journals, with 156 packs across 163 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
 
 <details>
 <summary><strong>Browse all sources and annual literature packs</strong></summary>
@@ -89,6 +89,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | PLOS Digital Health | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
 | Journal | Geoscientific Model Development | — | — | — | — | [491](https://cloud.apaper.ai/v1/conferences/packs/gmd/2026.jsonl.zst) |
 | Journal | PLOS Computational Biology | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
+| Journal | Cybersecurity | — | — | — | — | [249](https://cloud.apaper.ai/v1/conferences/packs/cybersecurity/2026.jsonl.zst) |
 
 ### Mathematics
 
@@ -111,6 +112,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | eLife | — | — | — | — | [987](https://cloud.apaper.ai/v1/conferences/packs/elife/2026.jsonl.zst) |
 | Journal | PLOS Computational Biology | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
 | Journal | PLOS Pathogens | — | — | — | — | [736](https://cloud.apaper.ai/v1/conferences/packs/plos_pathogens/2026.jsonl.zst) |
+| Journal | Web Ecology | — | — | — | — | [17](https://cloud.apaper.ai/v1/conferences/packs/we/2026.jsonl.zst) |
 
 ### Electrical engineering, electronic engineering, information engineering
 
@@ -124,6 +126,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | USENIX ATC | — | — | — | [100](https://cloud.apaper.ai/v1/conferences/packs/usenix_atc/2025.jsonl.zst) | — |
 | Journal | Wearable Technologies | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/wearable_technologies/2026.jsonl.zst) |
 | Journal | Atmospheric Measurement Techniques | — | — | — | — | [417](https://cloud.apaper.ai/v1/conferences/packs/amt/2026.jsonl.zst) |
+| Journal | Journal of Sensors and Sensor Systems | — | — | — | — | [22](https://cloud.apaper.ai/v1/conferences/packs/jsss/2026.jsonl.zst) |
 
 ### Medical engineering
 
@@ -166,6 +169,9 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | Solid Earth | — | — | — | — | [65](https://cloud.apaper.ai/v1/conferences/packs/se/2026.jsonl.zst) |
 | Journal | Natural Hazards and Earth System Sciences | — | — | — | — | [309](https://cloud.apaper.ai/v1/conferences/packs/nhess/2026.jsonl.zst) |
 | Journal | Progress in Earth and Planetary Science | — | — | — | — | [81](https://cloud.apaper.ai/v1/conferences/packs/progress_earth_planetary_science/2026.jsonl.zst) |
+| Journal | Geoscience Communication | — | — | — | — | [34](https://cloud.apaper.ai/v1/conferences/packs/gc/2026.jsonl.zst) |
+| Journal | Climate of the Past | — | — | — | — | [106](https://cloud.apaper.ai/v1/conferences/packs/cp/2026.jsonl.zst) |
+| Journal | Annales Geophysicae | — | — | — | — | [83](https://cloud.apaper.ai/v1/conferences/packs/angeo/2026.jsonl.zst) |
 
 ### Clinical medicine
 
@@ -221,6 +227,9 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+| Journal | Mechanical Sciences | — | — | — | — | [77](https://cloud.apaper.ai/v1/conferences/packs/ms/2026.jsonl.zst) |
+| Journal | Journal of Sensors and Sensor Systems | — | — | — | — | [22](https://cloud.apaper.ai/v1/conferences/packs/jsss/2026.jsonl.zst) |
+| Journal | Fluids | — | — | — | — | [318](https://cloud.apaper.ai/v1/conferences/packs/fluids/2026.jsonl.zst) |
 
 ### Agriculture, forestry, and fisheries
 
@@ -254,6 +263,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | Atmospheric Chemistry and Physics | — | — | — | — | [870](https://cloud.apaper.ai/v1/conferences/packs/acp/2026.jsonl.zst) |
+| Journal | Beilstein Journal of Organic Chemistry | — | — | — | — | [155](https://cloud.apaper.ai/v1/conferences/packs/bjoc/2026.jsonl.zst) |
 
 ### Materials engineering
 
@@ -278,6 +288,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | Nano-Micro Letters | — | — | — | — | [420](https://cloud.apaper.ai/v1/conferences/packs/nano_micro_letters/2026.jsonl.zst) |
+| Journal | Beilstein Journal of Nanotechnology | — | — | — | — | [118](https://cloud.apaper.ai/v1/conferences/packs/bjnano/2026.jsonl.zst) |
 
 ### Basic medicine
 
@@ -297,6 +308,7 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | International Labour Review | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
 | Journal | Review of the History of Economic Thought and Methodology | — | — | — | — | [16](https://cloud.apaper.ai/v1/conferences/packs/rhetm/2026.jsonl.zst) |
+| Journal | Future Business Journal | — | — | — | — | [346](https://cloud.apaper.ai/v1/conferences/packs/future_business_journal/2026.jsonl.zst) |
 
 ### Sociology
 
@@ -304,6 +316,56 @@ Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | International Labour Review | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
 | Journal | Sociological Science | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/sociological_science/2026.jsonl.zst) |
+| Journal | Social Inclusion | — | — | — | — | [151](https://cloud.apaper.ai/v1/conferences/packs/social_inclusion/2026.jsonl.zst) |
+
+### Civil engineering
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Journal of Civil Engineering and Management | — | — | — | — | [62](https://cloud.apaper.ai/v1/conferences/packs/journal_civil_engineering_management/2026.jsonl.zst) |
+| Journal | The Baltic Journal of Road and Bridge Engineering | — | — | — | — | [17](https://cloud.apaper.ai/v1/conferences/packs/the_baltic_journal_road_bridge_engineering/2026.jsonl.zst) |
+
+### Chemical engineering
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | ChemEngineering | — | — | — | — | [157](https://cloud.apaper.ai/v1/conferences/packs/chemengineering/2026.jsonl.zst) |
+| Journal | Smart Chemical Engineering | — | — | — | — | [14](https://cloud.apaper.ai/v1/conferences/packs/smart_chemical_engineering/2026.jsonl.zst) |
+
+### Animal and dairy science
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Archives Animal Breeding | — | — | — | — | [68](https://cloud.apaper.ai/v1/conferences/packs/aab/2026.jsonl.zst) |
+| Journal | Journal of Animal Science and Biotechnology | — | — | — | — | [207](https://cloud.apaper.ai/v1/conferences/packs/jasb/2026.jsonl.zst) |
+
+### Veterinary science
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Acta Veterinaria Scandinavica | — | — | — | — | [57](https://cloud.apaper.ai/v1/conferences/packs/acta_veterinaria_scandinavica/2026.jsonl.zst) |
+| Journal | Veterinary Research | — | — | — | — | [211](https://cloud.apaper.ai/v1/conferences/packs/veterinary_research/2026.jsonl.zst) |
+
+### Education
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | International Journal of Educational Technology in Higher Education | — | — | — | — | [68](https://cloud.apaper.ai/v1/conferences/packs/ijethe/2026.jsonl.zst) |
+| Journal | Smart Learning Environments | — | — | — | — | [53](https://cloud.apaper.ai/v1/conferences/packs/smart_learning_environments/2026.jsonl.zst) |
+
+### Political science
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Politics and Governance | — | — | — | — | [150](https://cloud.apaper.ai/v1/conferences/packs/politics_and_governance/2026.jsonl.zst) |
+| Journal | Social Inclusion | — | — | — | — | [151](https://cloud.apaper.ai/v1/conferences/packs/social_inclusion/2026.jsonl.zst) |
+
+### Media and communications
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Media and Communication | — | — | — | — | [129](https://cloud.apaper.ai/v1/conferences/packs/media_and_communication/2026.jsonl.zst) |
+| Journal | Geoscience Communication | — | — | — | — | [34](https://cloud.apaper.ai/v1/conferences/packs/gc/2026.jsonl.zst) |
 
 </details>
 

@@ -62,6 +62,42 @@ class JournalAdapterTests(unittest.TestCase):
         self.assertEqual((status,reason),('excluded','publisher_article_type: Accepted manuscript (unpublished)'))
         acquire.assert_called_once()
 
+    def test_ojs_license_comes_from_article_rights_metadata(self):
+        c,r=self.fixture()
+        landing='https://journal.test/article/view/1'
+        pdf='https://journal.test/article/download/1/2'
+        c.update(adapter='ojs',article_hosts=['journal.test'],pdf_paths={'journal.test':r'/article/download/[0-9]+/[0-9]+'},types=['Articles'])
+        r.update(URL=landing,license=[])
+        page=b'''<html><meta name="citation_doi" content="10.1/example">
+        <meta name="DC.Type.articleType" content="Articles">
+        <meta name="DC.Rights" content="Copyright (c) 2026 The Authors.">
+        <meta name="DC.Rights" content="https://creativecommons.org/licenses/by/4.0">
+        <meta name="citation_pdf_url" content="/article/download/1/2">
+        <footer><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Site license</a></footer></html>'''
+        with patch.object(j,'acquire',return_value=page):
+            record,status,_=j.normalize('10.1/example',r,None,c,'fixture',2026,'2026-12-31T12:00:00Z',Path('/tmp'))
+        self.assertEqual(status,'admitted')
+        self.assertEqual(record['pdf_url'],pdf)
+        self.assertEqual(record['journal']['license_url'],'https://creativecommons.org/licenses/by/4.0/')
+        restricted=page.replace(b'content="https://creativecommons.org/licenses/by/4.0"',b'content="https://creativecommons.org/licenses/by-nc/4.0"')
+        with patch.object(j,'acquire',return_value=restricted):
+            _,status,reason=j.normalize('10.1/example',r,None,c,'fixture',2026,'2026-12-31T12:00:00Z',Path('/tmp'))
+        self.assertEqual((status,reason),('excluded','non_cc_by_license_outside_redistribution_scope'))
+
+    def test_springer_uses_article_rights_when_vor_license_is_missing(self):
+        c,r=self.fixture()
+        landing='https://link.springer.com/article/10.1/example'
+        c.update(adapter='springeropen',article_hosts=['link.springer.com'],pdf_paths={},types=['Research'])
+        r.update(URL=landing,license=[{'URL':'https://creativecommons.org/licenses/by-nc/4.0','content-version':'am'}])
+        page=b'''<html><meta name="citation_doi" content="10.1/example">
+        <meta name="citation_article_type" content="Research">
+        <section><div id="rightslink-content"><p>This article is licensed under a Creative Commons Attribution 4.0 International License.
+        To view a copy of this licence, visit <a href="http://creativecommons.org/licenses/by/4.0/">the license</a>.</p></div></section></html>'''
+        with patch.object(j,'acquire',return_value=page):
+            record,status,_=j.normalize('10.1/example',r,None,c,'fixture',2026,'2026-12-31T12:00:00Z',Path('/tmp'))
+        self.assertEqual(status,'admitted')
+        self.assertEqual(record['journal']['license_url'],'https://creativecommons.org/licenses/by/4.0/')
+
     def test_elife_jats_requires_matching_identity_and_pdf_version(self):
         xml='https://cdn.elifesciences.org/articles/12345/elife-12345-v2.xml'
         pdf=xml.removesuffix('.xml')+'.pdf'
