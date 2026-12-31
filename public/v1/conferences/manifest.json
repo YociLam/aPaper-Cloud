@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "manifest_version": "0.16",
+  "manifest_version": "0.17",
   "dataset": "apaper.conferences",
-  "generated_at": "2026-10-14T16:12:47Z",
+  "generated_at": "2026-12-31T12:00:00Z",
   "canonical_origin": "https://cloud.apaper.ai",
   "maximum_selected_records": 100000,
   "venues": [
@@ -506,9 +506,15 @@
         {
           "id": "emnlp:2026",
           "year": 2026,
-          "paper_count": 0,
-          "state": "announced",
-          "pack": null
+          "paper_count": 5540,
+          "state": "published",
+          "pack": {
+            "path": "packs/emnlp/2026.jsonl.zst",
+            "sha256": "5728191389033fb911dbbb4d50ed26a130f44b030b4b7013d7c58f77aa019445",
+            "compressed_bytes": 2561067,
+            "record_count": 5540,
+            "pack_version": "0.17"
+          }
         },
         {
           "id": "emnlp:2025",
@@ -800,6 +806,19 @@
       "cadence": "annual",
       "editions": [
         {
+          "id": "corl:2024",
+          "year": 2024,
+          "paper_count": 264,
+          "state": "partial",
+          "pack": {
+            "path": "packs/corl/2024.jsonl.zst",
+            "sha256": "8d065ae36d8983fae02ffed1859bad63b3ccc3e72f568b1c051e02d1da617758",
+            "compressed_bytes": 119068,
+            "record_count": 264,
+            "pack_version": "0.13"
+          }
+        },
+        {
           "id": "corl:2025",
           "year": 2025,
           "paper_count": 263,
@@ -813,17 +832,11 @@
           }
         },
         {
-          "id": "corl:2024",
-          "year": 2024,
-          "paper_count": 264,
-          "state": "partial",
-          "pack": {
-            "path": "packs/corl/2024.jsonl.zst",
-            "sha256": "8d065ae36d8983fae02ffed1859bad63b3ccc3e72f568b1c051e02d1da617758",
-            "compressed_bytes": 119068,
-            "record_count": 264,
-            "pack_version": "0.13"
-          }
+          "id": "corl:2026",
+          "year": 2026,
+          "paper_count": 0,
+          "state": "announced",
+          "pack": null
         }
       ],
       "discipline_ids": [
@@ -960,15 +973,15 @@
       "cadence": "annual",
       "editions": [
         {
-          "id": "sosp:2025",
-          "year": 2025,
-          "paper_count": 65,
+          "id": "sosp:2023",
+          "year": 2023,
+          "paper_count": 9,
           "state": "partial",
           "pack": {
-            "path": "packs/sosp/2025.jsonl.zst",
-            "sha256": "c533ae77983e0c937c31ff15305ec159b32827e4b657c1a4052cdfab338e2f88",
-            "compressed_bytes": 37009,
-            "record_count": 65,
+            "path": "packs/sosp/2023.jsonl.zst",
+            "sha256": "840004a134efa7a1869b5edb9bee8473501ddfa7a4867077282733279345d461",
+            "compressed_bytes": 6380,
+            "record_count": 9,
             "pack_version": "0.13"
           }
         },
@@ -986,17 +999,24 @@
           }
         },
         {
-          "id": "sosp:2023",
-          "year": 2023,
-          "paper_count": 9,
+          "id": "sosp:2025",
+          "year": 2025,
+          "paper_count": 65,
           "state": "partial",
           "pack": {
-            "path": "packs/sosp/2023.jsonl.zst",
-            "sha256": "840004a134efa7a1869b5edb9bee8473501ddfa7a4867077282733279345d461",
-            "compressed_bytes": 6380,
-            "record_count": 9,
+            "path": "packs/sosp/2025.jsonl.zst",
+            "sha256": "c533ae77983e0c937c31ff15305ec159b32827e4b657c1a4052cdfab338e2f88",
+            "compressed_bytes": 37009,
+            "record_count": 65,
             "pack_version": "0.13"
           }
+        },
+        {
+          "id": "sosp:2026",
+          "year": 2026,
+          "paper_count": 0,
+          "state": "cataloged",
+          "pack": null
         }
       ],
       "localized_names": {
@@ -1140,6 +1160,19 @@
       "cadence": "biennial",
       "editions": [
         {
+          "id": "accv:2022",
+          "year": 2022,
+          "paper_count": 277,
+          "state": "published",
+          "pack": {
+            "path": "packs/accv/2022.jsonl.zst",
+            "sha256": "bafb72e3ac70dad8f84e73475ed0ed43e30bdb2cd9e010a0c6f2aeb0407af560",
+            "compressed_bytes": 130843,
+            "record_count": 277,
+            "pack_version": "0.13"
+          }
+        },
+        {
           "id": "accv:2024",
           "year": 2024,
           "paper_count": 269,
@@ -1153,17 +1186,11 @@
           }
         },
         {
-          "id": "accv:2022",
-          "year": 2022,
-          "paper_count": 277,
-          "state": "published",
-          "pack": {
-            "path": "packs/accv/2022.jsonl.zst",
-            "sha256": "bafb72e3ac70dad8f84e73475ed0ed43e30bdb2cd9e010a0c6f2aeb0407af560",
-            "compressed_bytes": 130843,
-            "record_count": 277,
-            "pack_version": "0.13"
-          }
+          "id": "accv:2026",
+          "year": 2026,
+          "paper_count": 0,
+          "state": "cataloged",
+          "pack": null
         }
       ],
       "discipline_ids": [
@@ -1314,6 +1341,456 @@
           }
         }
       ]
+    },
+    {
+      "id": "aacl",
+      "short_name": "AACL",
+      "name": "Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics",
+      "localized_names": {
+        "en": "Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics",
+        "zh-Hans": "计算语言学协会亚太分会会议"
+      },
+      "cadence": "biennial",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "aacl:2026",
+          "year": 2026,
+          "paper_count": 644,
+          "state": "published",
+          "pack": {
+            "path": "packs/aacl/2026.jsonl.zst",
+            "sha256": "a1df4186eaa2cdcd5bc8f5759a118c8c0beee9474f9488c79fa7556a3f6ac111",
+            "compressed_bytes": 309653,
+            "record_count": 644,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acml",
+      "short_name": "ACML",
+      "name": "Asian Conference on Machine Learning",
+      "localized_names": {
+        "en": "Asian Conference on Machine Learning",
+        "zh-Hans": "亚洲机器学习会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2"
+      ],
+      "editions": [
+        {
+          "id": "acml:2025",
+          "year": 2025,
+          "paper_count": 79,
+          "state": "published",
+          "pack": {
+            "path": "packs/acml/2025.jsonl.zst",
+            "sha256": "7370643c13104fd901bad459751100e1aaac04793ab8ad6569d9c52c53e4ac78",
+            "compressed_bytes": 41335,
+            "record_count": 79,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alt",
+      "short_name": "ALT",
+      "name": "International Conference on Algorithmic Learning Theory",
+      "localized_names": {
+        "en": "International Conference on Algorithmic Learning Theory",
+        "zh-Hans": "算法学习理论国际会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.1",
+        "oecd:ford:1.2"
+      ],
+      "editions": [
+        {
+          "id": "alt:2025",
+          "year": 2025,
+          "paper_count": 51,
+          "state": "published",
+          "pack": {
+            "path": "packs/alt/2025.jsonl.zst",
+            "sha256": "8d677ef06b9f0dd5513fb20f91b2eb89ce13baddbdf29d2c99364e308e503b21",
+            "compressed_bytes": 25586,
+            "record_count": 51,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "alt:2026",
+          "year": 2026,
+          "paper_count": 69,
+          "state": "published",
+          "pack": {
+            "path": "packs/alt/2026.jsonl.zst",
+            "sha256": "b1b3ae243bb8000584e8240bedbda0f09d3d85f0c8ac8df0cbf1a99ed1e10b33",
+            "compressed_bytes": 34356,
+            "record_count": 69,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "short_name": "CLeaR",
+      "name": "Conference on Causal Learning and Reasoning",
+      "localized_names": {
+        "en": "Conference on Causal Learning and Reasoning",
+        "zh-Hans": "因果学习与推理会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.1",
+        "oecd:ford:1.2"
+      ],
+      "editions": [
+        {
+          "id": "clear:2025",
+          "year": 2025,
+          "paper_count": 58,
+          "state": "published",
+          "pack": {
+            "path": "packs/clear/2025.jsonl.zst",
+            "sha256": "0814968c860b4949d5fd48803ea70acd6d761e22a8811b423a1f7661846ce209",
+            "compressed_bytes": 28382,
+            "record_count": 58,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "clear:2026",
+          "year": 2026,
+          "paper_count": 53,
+          "state": "published",
+          "pack": {
+            "path": "packs/clear/2026.jsonl.zst",
+            "sha256": "fbdaa02d93661a620fca3b3aaba8c5e4a5871680cfdb9d866bb1d852fb7d8ddc",
+            "compressed_bytes": 27503,
+            "record_count": 53,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conll",
+      "short_name": "CoNLL",
+      "name": "Conference on Computational Natural Language Learning",
+      "localized_names": {
+        "en": "Conference on Computational Natural Language Learning",
+        "zh-Hans": "计算自然语言学习会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "conll:2025",
+          "year": 2025,
+          "paper_count": 40,
+          "state": "published",
+          "pack": {
+            "path": "packs/conll/2025.jsonl.zst",
+            "sha256": "ef1534a8dd50a9d84ee0e2d03dd3fcabe49a17e2a702d6c535ab94500cd96f18",
+            "compressed_bytes": 19087,
+            "record_count": 40,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "conll:2026",
+          "year": 2026,
+          "paper_count": 46,
+          "state": "partial",
+          "pack": {
+            "path": "packs/conll/2026.jsonl.zst",
+            "sha256": "5281f692b1cecebacd65d6633436b29cf2c8304ea75e5292ab3ca9bef46713e4",
+            "compressed_bytes": 23767,
+            "record_count": 46,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eacl",
+      "short_name": "EACL",
+      "name": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "localized_names": {
+        "en": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "zh-Hans": "计算语言学协会欧洲分会会议"
+      },
+      "cadence": "biennial",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "eacl:2024",
+          "year": 2024,
+          "paper_count": 435,
+          "state": "partial",
+          "pack": {
+            "path": "packs/eacl/2024.jsonl.zst",
+            "sha256": "c25b2fb3927c871aa0b515642fc159c32b4ea714e459416fd0bbc0d0b8b4214e",
+            "compressed_bytes": 180034,
+            "record_count": 435,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "eacl:2026",
+          "year": 2026,
+          "paper_count": 979,
+          "state": "partial",
+          "pack": {
+            "path": "packs/eacl/2026.jsonl.zst",
+            "sha256": "55f9bb0fe40c5ee025bcac3034f9733fd656b1afc74009380d2f8737ae661a11",
+            "compressed_bytes": 425681,
+            "record_count": 979,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "short_name": "FAST",
+      "name": "USENIX Conference on File and Storage Technologies",
+      "localized_names": {
+        "en": "USENIX Conference on File and Storage Technologies",
+        "zh-Hans": "USENIX 文件与存储技术会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:2.2"
+      ],
+      "editions": [
+        {
+          "id": "fast:2025",
+          "year": 2025,
+          "paper_count": 36,
+          "state": "published",
+          "pack": {
+            "path": "packs/fast/2025.jsonl.zst",
+            "sha256": "1fee826147f5a45c531ac55580e3d81be43dc5c256091468ea26a8910b596954",
+            "compressed_bytes": 20081,
+            "record_count": 36,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "fast:2026",
+          "year": 2026,
+          "paper_count": 44,
+          "state": "published",
+          "pack": {
+            "path": "packs/fast/2026.jsonl.zst",
+            "sha256": "23c2b5572716825152977045fdc486a8b2746b8ed441a5efb0dfc1955625d47c",
+            "compressed_bytes": 24658,
+            "record_count": 44,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "naacl",
+      "short_name": "NAACL",
+      "name": "Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+      "localized_names": {
+        "en": "Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+        "zh-Hans": "计算语言学协会北美分会年会"
+      },
+      "cadence": "irregular",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "naacl:2025",
+          "year": 2025,
+          "paper_count": 1337,
+          "state": "partial",
+          "pack": {
+            "path": "packs/naacl/2025.jsonl.zst",
+            "sha256": "09562d627443de90ae1ce5b920d9f68ba74b9ddb70ab3c1de03dc3cdc2617bcc",
+            "compressed_bytes": 548902,
+            "record_count": 1337,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nsdi",
+      "short_name": "NSDI",
+      "name": "USENIX Symposium on Networked Systems Design and Implementation",
+      "localized_names": {
+        "en": "USENIX Symposium on Networked Systems Design and Implementation",
+        "zh-Hans": "USENIX 网络系统设计与实现研讨会"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:2.2"
+      ],
+      "editions": [
+        {
+          "id": "nsdi:2025",
+          "year": 2025,
+          "paper_count": 82,
+          "state": "partial",
+          "pack": {
+            "path": "packs/nsdi/2025.jsonl.zst",
+            "sha256": "40622f4839a3770fa36063173988b36e43dc70d95834fece228527dda4ea0617",
+            "compressed_bytes": 45390,
+            "record_count": 82,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "nsdi:2026",
+          "year": 2026,
+          "paper_count": 150,
+          "state": "published",
+          "pack": {
+            "path": "packs/nsdi/2026.jsonl.zst",
+            "sha256": "f2e9467541b6937ea5a751330904ab37546699aeddbb6340c8a934579ff51c02",
+            "compressed_bytes": 82582,
+            "record_count": 150,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uai",
+      "short_name": "UAI",
+      "name": "Conference on Uncertainty in Artificial Intelligence",
+      "localized_names": {
+        "en": "Conference on Uncertainty in Artificial Intelligence",
+        "zh-Hans": "人工智能不确定性会议"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:1.1"
+      ],
+      "editions": [
+        {
+          "id": "uai:2025",
+          "year": 2025,
+          "paper_count": 229,
+          "state": "published",
+          "pack": {
+            "path": "packs/uai/2025.jsonl.zst",
+            "sha256": "b26394f3c6010a09a47670cbecebf4713489dbb3b2bd9236e2b0c1b96dc9d76e",
+            "compressed_bytes": 100922,
+            "record_count": 229,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "uai:2026",
+          "year": 2026,
+          "paper_count": 329,
+          "state": "partial",
+          "pack": {
+            "path": "packs/uai/2026.jsonl.zst",
+            "sha256": "a51304a2aa48ee8c535d8db951d56aff9a469ad21c848cc599ae1fae4291dfc0",
+            "compressed_bytes": 148278,
+            "record_count": 329,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "usenix_atc",
+      "short_name": "USENIX ATC",
+      "name": "USENIX Annual Technical Conference",
+      "localized_names": {
+        "en": "USENIX Annual Technical Conference",
+        "zh-Hans": "USENIX 年度技术会议"
+      },
+      "cadence": "discontinued",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:2.2"
+      ],
+      "editions": [
+        {
+          "id": "usenix_atc:2025",
+          "year": 2025,
+          "paper_count": 100,
+          "state": "published",
+          "pack": {
+            "path": "packs/usenix_atc/2025.jsonl.zst",
+            "sha256": "1ab338135d14fc343ebf0a708a0965f6a4d798d513c5ec41e2df0957a1391c46",
+            "compressed_bytes": 55554,
+            "record_count": 100,
+            "pack_version": "0.17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "usenix_security",
+      "short_name": "USENIX Security",
+      "name": "USENIX Security Symposium",
+      "localized_names": {
+        "en": "USENIX Security Symposium",
+        "zh-Hans": "USENIX 安全研讨会"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2"
+      ],
+      "editions": [
+        {
+          "id": "usenix_security:2025",
+          "year": 2025,
+          "paper_count": 435,
+          "state": "partial",
+          "pack": {
+            "path": "packs/usenix_security/2025.jsonl.zst",
+            "sha256": "3cb60557eb62076f0f5969231d53670444b23ebb87d537417fbd643e5598c7d7",
+            "compressed_bytes": 236407,
+            "record_count": 435,
+            "pack_version": "0.17"
+          }
+        },
+        {
+          "id": "usenix_security:2026",
+          "year": 2026,
+          "paper_count": 356,
+          "state": "partial",
+          "pack": {
+            "path": "packs/usenix_security/2026.jsonl.zst",
+            "sha256": "459c5d907bc609d8a57e657df955a8cef09923972bbfbf126b086c069051c317",
+            "compressed_bytes": 204529,
+            "record_count": 356,
+            "pack_version": "0.17"
+          }
+        }
+      ]
     }
   ],
   "discipline_taxonomy": {
@@ -1412,6 +1889,36 @@
         "zh-Hans": "法学"
       },
       "display_order": 8
+    },
+    {
+      "id": "oecd:ford:2.7",
+      "code": "2.7",
+      "name": "Environmental engineering",
+      "localized_names": {
+        "en": "Environmental engineering",
+        "zh-Hans": "环境工程"
+      },
+      "display_order": 9
+    },
+    {
+      "id": "oecd:ford:6.2",
+      "code": "6.2",
+      "name": "Languages and literature",
+      "localized_names": {
+        "en": "Languages and literature",
+        "zh-Hans": "语言与文学"
+      },
+      "display_order": 10
+    },
+    {
+      "id": "oecd:ford:1.3",
+      "code": "1.3",
+      "name": "Physical sciences",
+      "localized_names": {
+        "en": "Physical sciences",
+        "zh-Hans": "物理科学"
+      },
+      "display_order": 11
     }
   ],
   "journals": [
@@ -1440,29 +1947,29 @@
         {
           "id": "glj:2026",
           "year": 2026,
-          "paper_count": 57,
+          "paper_count": 66,
           "state": "published",
+          "pack": {
+            "path": "packs/glj/2026.jsonl.zst",
+            "sha256": "2b1c6a53477a2834dae4aa8c0ac3e0151a1c2e63899361fab6cdb301ffc63904",
+            "compressed_bytes": 42516,
+            "record_count": 66,
+            "pack_version": "0.17"
+          },
           "coverage": {
             "period_start": "2026-01-01",
-            "period_end": "2026-10-14",
-            "cutoff": "2026-10-14T15:44:19Z",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
             "included_article_types": [
               "Article"
             ],
-            "discovered": 66,
-            "admitted": 57,
-            "excluded": 9,
+            "discovered": 77,
+            "admitted": 66,
+            "excluded": 11,
             "unresolved": 0,
-            "duplicates": 37,
+            "duplicates": 48,
             "completeness": "snapshot_complete",
             "identity_basis": "publisher-deposited Crossref online/issued works"
-          },
-          "pack": {
-            "path": "packs/glj/2026.jsonl.zst",
-            "pack_version": "0.16",
-            "sha256": "89df58b760d6d085c57d1d9dbd12839da8ebe458e7c58cd8427463ed617511ca",
-            "compressed_bytes": 37412,
-            "record_count": 57
           }
         }
       ]
@@ -1493,12 +2000,19 @@
         {
           "id": "plos_medicine:2026",
           "year": 2026,
-          "paper_count": 175,
+          "paper_count": 223,
           "state": "published",
+          "pack": {
+            "path": "packs/plos_medicine/2026.jsonl.zst",
+            "sha256": "430bf8d5e0d51a45de1276d3ddd64d5d150d5aaaacd491d665b64d08cb2e9b5a",
+            "compressed_bytes": 216671,
+            "record_count": 223,
+            "pack_version": "0.17"
+          },
           "coverage": {
             "period_start": "2026-01-01",
-            "period_end": "2026-10-14",
-            "cutoff": "2026-10-14T15:44:19Z",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
             "included_article_types": [
               "Research Article",
               "Review",
@@ -1507,20 +2021,13 @@
               "Essay",
               "Clinical Trial"
             ],
-            "discovered": 248,
-            "admitted": 175,
-            "excluded": 73,
+            "discovered": 314,
+            "admitted": 223,
+            "excluded": 91,
             "unresolved": 0,
-            "duplicates": 238,
+            "duplicates": 302,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
-          },
-          "pack": {
-            "path": "packs/plos_medicine/2026.jsonl.zst",
-            "pack_version": "0.16",
-            "sha256": "a3592c940f14cad27c88e9926ae41b600026cde0f03de1a93c9a3a5061612333",
-            "compressed_bytes": 168735,
-            "record_count": 175
           }
         }
       ]
@@ -1602,31 +2109,31 @@
         {
           "id": "plos_global_public_health:2026",
           "year": 2026,
-          "paper_count": 817,
+          "paper_count": 1014,
           "state": "published",
+          "pack": {
+            "path": "packs/plos_global_public_health/2026.jsonl.zst",
+            "sha256": "dbcc292e512af5faa28c063a027a917487d12e84b272a4c40b0815f20d194644",
+            "compressed_bytes": 760708,
+            "record_count": 1014,
+            "pack_version": "0.17"
+          },
           "coverage": {
             "period_start": "2026-01-01",
-            "period_end": "2026-10-14",
-            "cutoff": "2026-10-14T15:44:19Z",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
             "included_article_types": [
               "Research Article",
               "Review",
               "Systematic Review"
             ],
-            "discovered": 911,
-            "admitted": 817,
-            "excluded": 94,
+            "discovered": 1136,
+            "admitted": 1014,
+            "excluded": 122,
             "unresolved": 0,
-            "duplicates": 911,
+            "duplicates": 1136,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
-          },
-          "pack": {
-            "path": "packs/plos_global_public_health/2026.jsonl.zst",
-            "pack_version": "0.16",
-            "sha256": "1f09cd8acf38d6a6e49ac8f5340fd1ec2f76b70985f1ee32fe28254e18dcda73",
-            "compressed_bytes": 612023,
-            "record_count": 817
           }
         }
       ]
@@ -1656,12 +2163,19 @@
         {
           "id": "plos_biology:2026",
           "year": 2026,
-          "paper_count": 365,
+          "paper_count": 457,
           "state": "published",
+          "pack": {
+            "path": "packs/plos_biology/2026.jsonl.zst",
+            "sha256": "232e901850fb266fa24f523e184781d35b0ff60dadc740273781286a6565c14e",
+            "compressed_bytes": 301054,
+            "record_count": 457,
+            "pack_version": "0.17"
+          },
           "coverage": {
             "period_start": "2026-01-01",
-            "period_end": "2026-10-14",
-            "cutoff": "2026-10-14T15:44:19Z",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
             "included_article_types": [
               "Research Article",
               "Methods and Resources",
@@ -1671,20 +2185,13 @@
               "Perspective",
               "Community Page"
             ],
-            "discovered": 455,
-            "admitted": 365,
-            "excluded": 90,
+            "discovered": 578,
+            "admitted": 457,
+            "excluded": 121,
             "unresolved": 0,
-            "duplicates": 446,
+            "duplicates": 566,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
-          },
-          "pack": {
-            "path": "packs/plos_biology/2026.jsonl.zst",
-            "pack_version": "0.16",
-            "sha256": "99393a6ac83a47c294fec8c6eb780f3c1b577aa1f7ec6f94540ba62ed6734742",
-            "compressed_bytes": 241356,
-            "record_count": 365
           }
         }
       ]
@@ -1714,31 +2221,505 @@
         {
           "id": "plos_climate:2026",
           "year": 2026,
-          "paper_count": 128,
+          "paper_count": 161,
           "state": "published",
+          "pack": {
+            "path": "packs/plos_climate/2026.jsonl.zst",
+            "sha256": "a70261b800d3cce7a2d597aa7670c17faf98331430929bac6a91ee8bf5f22e38",
+            "compressed_bytes": 116057,
+            "record_count": 161,
+            "pack_version": "0.17"
+          },
           "coverage": {
             "period_start": "2026-01-01",
-            "period_end": "2026-10-14",
-            "cutoff": "2026-10-14T15:44:19Z",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
             "included_article_types": [
               "Research Article",
               "Review",
               "Systematic Review"
             ],
-            "discovered": 192,
-            "admitted": 128,
-            "excluded": 64,
+            "discovered": 237,
+            "admitted": 161,
+            "excluded": 76,
             "unresolved": 0,
-            "duplicates": 192,
+            "duplicates": 237,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
-          },
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Water",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "2767-3219"
+        ]
+      },
+      "id": "plos_water",
+      "short_name": "PLOS Water",
+      "name": "PLOS Water",
+      "localized_names": {
+        "en": "PLOS Water",
+        "zh-Hans": "PLOS 水科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:2.7"
+      ],
+      "editions": [
+        {
+          "id": "plos_water:2026",
+          "year": 2026,
+          "paper_count": 107,
+          "state": "published",
           "pack": {
-            "path": "packs/plos_climate/2026.jsonl.zst",
-            "pack_version": "0.16",
-            "sha256": "cac91cc4f42384404635923a3407bc27a141cae6db3bc4d401e35cf1b53639e6",
-            "compressed_bytes": 92032,
-            "record_count": 128
+            "path": "packs/plos_water/2026.jsonl.zst",
+            "sha256": "254253606a7f01b47a9cb8890547c0dbe08b8a6a36d0d7c6bcaed843d453e4e6",
+            "compressed_bytes": 85191,
+            "record_count": 107,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol"
+            ],
+            "discovered": 152,
+            "admitted": 107,
+            "excluded": 45,
+            "unresolved": 0,
+            "duplicates": 152,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Sustainability and Transformation",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "2767-3197"
+        ]
+      },
+      "id": "plos_sustainability",
+      "short_name": "PLOS Sustainability and Transformation",
+      "name": "PLOS Sustainability and Transformation",
+      "localized_names": {
+        "en": "PLOS Sustainability and Transformation",
+        "zh-Hans": "PLOS 可持续发展与转型"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:2.7"
+      ],
+      "editions": [
+        {
+          "id": "plos_sustainability:2026",
+          "year": 2026,
+          "paper_count": 46,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_sustainability/2026.jsonl.zst",
+            "sha256": "cb5ca56077c1390ded3c505c3b480405e4870f86b3be52d9a29b09c73771cf23",
+            "compressed_bytes": 50493,
+            "record_count": 46,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol"
+            ],
+            "discovered": 61,
+            "admitted": 46,
+            "excluded": 15,
+            "unresolved": 0,
+            "duplicates": 57,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Wearable Technologies",
+        "publisher": "Cambridge University Press",
+        "issns": [
+          "2631-7176"
+        ]
+      },
+      "id": "wearable_technologies",
+      "short_name": "Wearable Technologies",
+      "name": "Wearable Technologies",
+      "localized_names": {
+        "en": "Wearable Technologies",
+        "zh-Hans": "可穿戴技术"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.2",
+        "oecd:ford:2.6"
+      ],
+      "editions": [
+        {
+          "id": "wearable_technologies:2026",
+          "year": 2026,
+          "paper_count": 18,
+          "state": "published",
+          "pack": {
+            "path": "packs/wearable_technologies/2026.jsonl.zst",
+            "sha256": "6d8765a67b2ed62db7b96d76cf81f9dd7d8523e8ee1361de74cba4432bd91c5a",
+            "compressed_bytes": 14233,
+            "record_count": 18,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Article",
+              "Original Article",
+              "Research Paper",
+              "Rapids",
+              "Research Reports",
+              "Review Article",
+              "Review",
+              "Research",
+              "Original Research",
+              "Original Research Article",
+              "Perspective",
+              "Tutorial",
+              "Application Paper",
+              "Translational Article",
+              "Methods Paper",
+              "Other Article",
+              "Reports",
+              "Theoretical Article",
+              "Registered Report",
+              "Teaching and Learning",
+              "Forum",
+              "Discussion",
+              "Introductory Essay",
+              "Practitioner Paper",
+              "Industry Paper",
+              "Research Overview",
+              "Survey",
+              "Position Paper",
+              "Target Article",
+              "Regular Article",
+              "Brief Report",
+              "Short Communication",
+              "Short Report",
+              "Research Note",
+              "Technical Note",
+              "Computational Article",
+              "Methods Article",
+              "Systematic Review",
+              "Clinical Trial",
+              "Critical Review",
+              "Case Study",
+              "Implementation Report",
+              "Case Report",
+              "Research Synthesis",
+              "Protocol",
+              "Learning and Teaching",
+              "Brief Communication",
+              "Letter"
+            ],
+            "discovered": 18,
+            "admitted": 18,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 18,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Complex Systems",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "2837-8830"
+        ]
+      },
+      "id": "plos_complex_systems",
+      "short_name": "PLOS Complex Systems",
+      "name": "PLOS Complex Systems",
+      "localized_names": {
+        "en": "PLOS Complex Systems",
+        "zh-Hans": "PLOS 复杂系统"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:1.3"
+      ],
+      "editions": [
+        {
+          "id": "plos_complex_systems:2026",
+          "year": 2026,
+          "paper_count": 45,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_complex_systems/2026.jsonl.zst",
+            "sha256": "e48abe426c5798598fd82439ccd031be3ce7250e0d3d3b8d90bf9b3ce4bd98a5",
+            "compressed_bytes": 46734,
+            "record_count": 45,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol"
+            ],
+            "discovered": 49,
+            "admitted": 45,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 49,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Genetics",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "1553-7404"
+        ]
+      },
+      "id": "plos_genetics",
+      "short_name": "PLOS Genetics",
+      "name": "PLOS Genetics",
+      "localized_names": {
+        "en": "PLOS Genetics",
+        "zh-Hans": "PLOS 遗传学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.6"
+      ],
+      "editions": [
+        {
+          "id": "plos_genetics:2026",
+          "year": 2026,
+          "paper_count": 299,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_genetics/2026.jsonl.zst",
+            "sha256": "7b6880a1ee05e2926a6c1506558166d4d16835aecaba5f8e5f4197d6867655e3",
+            "compressed_bytes": 286569,
+            "record_count": 299,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 332,
+            "admitted": 299,
+            "excluded": 33,
+            "unresolved": 0,
+            "duplicates": 323,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Neglected Tropical Diseases",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "1935-2735"
+        ]
+      },
+      "id": "plos_ntds",
+      "short_name": "PLOS Neglected Tropical Diseases",
+      "name": "PLOS Neglected Tropical Diseases",
+      "localized_names": {
+        "en": "PLOS Neglected Tropical Diseases",
+        "zh-Hans": "PLOS 被忽视的热带病"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:3.2",
+        "oecd:ford:3.3"
+      ],
+      "editions": [
+        {
+          "id": "plos_ntds:2026",
+          "year": 2026,
+          "paper_count": 884,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_ntds/2026.jsonl.zst",
+            "sha256": "150047f63b331e2d6afd0c6bfe303d4535cb9eb9c826bd162174612998a63ec4",
+            "compressed_bytes": 936738,
+            "record_count": 884,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 982,
+            "admitted": 884,
+            "excluded": 98,
+            "unresolved": 0,
+            "duplicates": 970,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Digital Health",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "2767-3170"
+        ]
+      },
+      "id": "plos_digital_health",
+      "short_name": "PLOS Digital Health",
+      "name": "PLOS Digital Health",
+      "localized_names": {
+        "en": "PLOS Digital Health",
+        "zh-Hans": "PLOS 数字健康"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:3.3"
+      ],
+      "editions": [
+        {
+          "id": "plos_digital_health:2026",
+          "year": 2026,
+          "paper_count": 494,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_digital_health/2026.jsonl.zst",
+            "sha256": "5654cc7326881c84eaa01245573d12853da2891ca2becae32cbea971f667cd46",
+            "compressed_bytes": 506071,
+            "record_count": 494,
+            "pack_version": "0.17"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 544,
+            "admitted": 494,
+            "excluded": 50,
+            "unresolved": 0,
+            "duplicates": 531,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
           }
         }
       ]

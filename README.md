@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.4-2f6f62" alt="aPaper 0.2.4"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.16-2f6f62" alt="Literature catalog 0.16"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.17-2f6f62" alt="Literature catalog 0.17"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee model policy revision 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App installers are published in [aPaper Releases](https://github.com/YociLam/aPa
 
 ## Literature packs
 
-Catalog version: **0.16** · Updated (UTC): **2026-10-14T16:12:47Z**
+Catalog version: **0.17** · Updated (UTC): **2026-12-31T12:00:00Z**
 
-31 sources: 25 conferences and 6 journals, with 72 packs across 77 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
+50 sources: 37 conferences and 13 journals, with 100 packs across 107 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
 
 <details>
 <summary><strong>Browse all sources and annual literature packs</strong></summary>
@@ -55,24 +55,38 @@ Catalog version: **0.16** · Updated (UTC): **2026-10-14T16:12:47Z**
 | Conference | ACL | — | [2,150](https://cloud.apaper.ai/v1/conferences/packs/acl/2023.jsonl.zst) | [1,982](https://cloud.apaper.ai/v1/conferences/packs/acl/2024.jsonl.zst) | [3,353](https://cloud.apaper.ai/v1/conferences/packs/acl/2025.jsonl.zst) | [4,806](https://cloud.apaper.ai/v1/conferences/packs/acl/2026.jsonl.zst) (partial) |
 | Conference | AAAI | — | [1,578](https://cloud.apaper.ai/v1/conferences/packs/aaai/2023.jsonl.zst) | [2,331](https://cloud.apaper.ai/v1/conferences/packs/aaai/2024.jsonl.zst) | [3,028](https://cloud.apaper.ai/v1/conferences/packs/aaai/2025.jsonl.zst) | [4,149](https://cloud.apaper.ai/v1/conferences/packs/aaai/2026.jsonl.zst) |
 | Conference | IJCAI | — | [850](https://cloud.apaper.ai/v1/conferences/packs/ijcai/2023.jsonl.zst) | [1,047](https://cloud.apaper.ai/v1/conferences/packs/ijcai/2024.jsonl.zst) | [1,279](https://cloud.apaper.ai/v1/conferences/packs/ijcai/2025.jsonl.zst) | [972](https://cloud.apaper.ai/v1/conferences/packs/ijcai/2026.jsonl.zst) |
-| Conference | EMNLP | — | [2,241](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2023.jsonl.zst) | [2,388](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2024.jsonl.zst) | [3,488](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2025.jsonl.zst) | announced |
+| Conference | EMNLP | — | [2,241](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2023.jsonl.zst) | [2,388](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2024.jsonl.zst) | [3,488](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2025.jsonl.zst) | [5,540](https://cloud.apaper.ai/v1/conferences/packs/emnlp/2026.jsonl.zst) |
 | Conference | ICCV | — | [2,156](https://cloud.apaper.ai/v1/conferences/packs/iccv/2023.jsonl.zst) | — | [2,701](https://cloud.apaper.ai/v1/conferences/packs/iccv/2025.jsonl.zst) | — |
 | Conference | ECCV | [1,645](https://cloud.apaper.ai/v1/conferences/packs/eccv/2022.jsonl.zst) | — | [2,387](https://cloud.apaper.ai/v1/conferences/packs/eccv/2024.jsonl.zst) | — | announced |
 | Conference | AISTATS | — | — | [547](https://cloud.apaper.ai/v1/conferences/packs/aistats/2024.jsonl.zst) | [583](https://cloud.apaper.ai/v1/conferences/packs/aistats/2025.jsonl.zst) | [588](https://cloud.apaper.ai/v1/conferences/packs/aistats/2026.jsonl.zst) |
 | Conference | COLT | — | — | — | [181](https://cloud.apaper.ai/v1/conferences/packs/colt/2025.jsonl.zst) | [196](https://cloud.apaper.ai/v1/conferences/packs/colt/2026.jsonl.zst) |
 | Conference | AAMAS | — | — | — | [479](https://cloud.apaper.ai/v1/conferences/packs/aamas/2025.jsonl.zst) | [640](https://cloud.apaper.ai/v1/conferences/packs/aamas/2026.jsonl.zst) (partial) |
-| Conference | CoRL | — | — | [264](https://cloud.apaper.ai/v1/conferences/packs/corl/2024.jsonl.zst) (partial) | [263](https://cloud.apaper.ai/v1/conferences/packs/corl/2025.jsonl.zst) | — |
+| Conference | CoRL | — | — | [264](https://cloud.apaper.ai/v1/conferences/packs/corl/2024.jsonl.zst) (partial) | [263](https://cloud.apaper.ai/v1/conferences/packs/corl/2025.jsonl.zst) | announced |
 | Conference | RSS | — | — | [134](https://cloud.apaper.ai/v1/conferences/packs/rss/2024.jsonl.zst) | [163](https://cloud.apaper.ai/v1/conferences/packs/rss/2025.jsonl.zst) | [210](https://cloud.apaper.ai/v1/conferences/packs/rss/2026.jsonl.zst) |
 | Conference | OSDI | — | [55](https://cloud.apaper.ai/v1/conferences/packs/osdi/2023.jsonl.zst) | [53](https://cloud.apaper.ai/v1/conferences/packs/osdi/2024.jsonl.zst) | [53](https://cloud.apaper.ai/v1/conferences/packs/osdi/2025.jsonl.zst) | [136](https://cloud.apaper.ai/v1/conferences/packs/osdi/2026.jsonl.zst) |
-| Conference | SOSP | — | [9](https://cloud.apaper.ai/v1/conferences/packs/sosp/2023.jsonl.zst) (partial) | [43](https://cloud.apaper.ai/v1/conferences/packs/sosp/2024.jsonl.zst) (partial) | [65](https://cloud.apaper.ai/v1/conferences/packs/sosp/2025.jsonl.zst) (partial) | — |
+| Conference | SOSP | — | [9](https://cloud.apaper.ai/v1/conferences/packs/sosp/2023.jsonl.zst) (partial) | [43](https://cloud.apaper.ai/v1/conferences/packs/sosp/2024.jsonl.zst) (partial) | [65](https://cloud.apaper.ai/v1/conferences/packs/sosp/2025.jsonl.zst) (partial) | cataloged |
 | Conference | IEEE S&P | — | cataloged | [261](https://cloud.apaper.ai/v1/conferences/packs/ieee_sp/2024.jsonl.zst) | [65](https://cloud.apaper.ai/v1/conferences/packs/ieee_sp/2025.jsonl.zst) | 254 (partial; no pack) |
 | Conference | NDSS | — | [94](https://cloud.apaper.ai/v1/conferences/packs/ndss/2023.jsonl.zst) | [140](https://cloud.apaper.ai/v1/conferences/packs/ndss/2024.jsonl.zst) | [211](https://cloud.apaper.ai/v1/conferences/packs/ndss/2025.jsonl.zst) | [265](https://cloud.apaper.ai/v1/conferences/packs/ndss/2026.jsonl.zst) |
-| Conference | ACCV | [277](https://cloud.apaper.ai/v1/conferences/packs/accv/2022.jsonl.zst) | — | [269](https://cloud.apaper.ai/v1/conferences/packs/accv/2024.jsonl.zst) | — | — |
+| Conference | ACCV | [277](https://cloud.apaper.ai/v1/conferences/packs/accv/2022.jsonl.zst) | — | [269](https://cloud.apaper.ai/v1/conferences/packs/accv/2024.jsonl.zst) | — | cataloged |
 | Conference | MIDL | — | — | — | — | [221](https://cloud.apaper.ai/v1/conferences/packs/midl/2026.jsonl.zst) |
 | Conference | MLHC | — | — | — | — | [74](https://cloud.apaper.ai/v1/conferences/packs/mlhc/2026.jsonl.zst) |
 | Conference | CHIL | — | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/chil/2026.jsonl.zst) |
 | Conference | MLCB | — | — | — | [23](https://cloud.apaper.ai/v1/conferences/packs/mlcb/2025.jsonl.zst) | — |
 | Conference | L4DC | — | — | — | — | [106](https://cloud.apaper.ai/v1/conferences/packs/l4dc/2026.jsonl.zst) |
+| Conference | AACL | — | — | — | — | [644](https://cloud.apaper.ai/v1/conferences/packs/aacl/2026.jsonl.zst) |
+| Conference | ACML | — | — | — | [79](https://cloud.apaper.ai/v1/conferences/packs/acml/2025.jsonl.zst) | — |
+| Conference | ALT | — | — | — | [51](https://cloud.apaper.ai/v1/conferences/packs/alt/2025.jsonl.zst) | [69](https://cloud.apaper.ai/v1/conferences/packs/alt/2026.jsonl.zst) |
+| Conference | CLeaR | — | — | — | [58](https://cloud.apaper.ai/v1/conferences/packs/clear/2025.jsonl.zst) | [53](https://cloud.apaper.ai/v1/conferences/packs/clear/2026.jsonl.zst) |
+| Conference | CoNLL | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/conll/2025.jsonl.zst) | [46](https://cloud.apaper.ai/v1/conferences/packs/conll/2026.jsonl.zst) (partial) |
+| Conference | EACL | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/eacl/2024.jsonl.zst) (partial) | — | [979](https://cloud.apaper.ai/v1/conferences/packs/eacl/2026.jsonl.zst) (partial) |
+| Conference | FAST | — | — | — | [36](https://cloud.apaper.ai/v1/conferences/packs/fast/2025.jsonl.zst) | [44](https://cloud.apaper.ai/v1/conferences/packs/fast/2026.jsonl.zst) |
+| Conference | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (partial) | — |
+| Conference | NSDI | — | — | — | [82](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2025.jsonl.zst) (partial) | [150](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2026.jsonl.zst) |
+| Conference | UAI | — | — | — | [229](https://cloud.apaper.ai/v1/conferences/packs/uai/2025.jsonl.zst) | [329](https://cloud.apaper.ai/v1/conferences/packs/uai/2026.jsonl.zst) (partial) |
+| Conference | USENIX ATC | — | — | — | [100](https://cloud.apaper.ai/v1/conferences/packs/usenix_atc/2025.jsonl.zst) | — |
+| Conference | USENIX Security | — | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2025.jsonl.zst) (partial) | [356](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2026.jsonl.zst) (partial) |
+| Journal | PLOS Complex Systems | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
+| Journal | PLOS Digital Health | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
 
 ### Mathematics
 
@@ -80,27 +94,36 @@ Catalog version: **0.16** · Updated (UTC): **2026-10-14T16:12:47Z**
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Conference | AISTATS | — | — | [547](https://cloud.apaper.ai/v1/conferences/packs/aistats/2024.jsonl.zst) | [583](https://cloud.apaper.ai/v1/conferences/packs/aistats/2025.jsonl.zst) | [588](https://cloud.apaper.ai/v1/conferences/packs/aistats/2026.jsonl.zst) |
 | Conference | COLT | — | — | — | [181](https://cloud.apaper.ai/v1/conferences/packs/colt/2025.jsonl.zst) | [196](https://cloud.apaper.ai/v1/conferences/packs/colt/2026.jsonl.zst) |
+| Conference | ALT | — | — | — | [51](https://cloud.apaper.ai/v1/conferences/packs/alt/2025.jsonl.zst) | [69](https://cloud.apaper.ai/v1/conferences/packs/alt/2026.jsonl.zst) |
+| Conference | CLeaR | — | — | — | [58](https://cloud.apaper.ai/v1/conferences/packs/clear/2025.jsonl.zst) | [53](https://cloud.apaper.ai/v1/conferences/packs/clear/2026.jsonl.zst) |
+| Conference | UAI | — | — | — | [229](https://cloud.apaper.ai/v1/conferences/packs/uai/2025.jsonl.zst) | [329](https://cloud.apaper.ai/v1/conferences/packs/uai/2026.jsonl.zst) (partial) |
 
 ### Biological sciences
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Conference | MLCB | — | — | — | [23](https://cloud.apaper.ai/v1/conferences/packs/mlcb/2025.jsonl.zst) | — |
-| Journal | PLOS Biology | — | — | — | — | [365](https://cloud.apaper.ai/v1/conferences/packs/plos_biology/2026.jsonl.zst) |
+| Journal | PLOS Biol | — | — | — | — | [457](https://cloud.apaper.ai/v1/conferences/packs/plos_biology/2026.jsonl.zst) |
+| Journal | PLOS Genetics | — | — | — | — | [299](https://cloud.apaper.ai/v1/conferences/packs/plos_genetics/2026.jsonl.zst) |
 
 ### Electrical engineering, electronic engineering, information engineering
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Conference | CoRL | — | — | [264](https://cloud.apaper.ai/v1/conferences/packs/corl/2024.jsonl.zst) (partial) | [263](https://cloud.apaper.ai/v1/conferences/packs/corl/2025.jsonl.zst) | — |
+| Conference | CoRL | — | — | [264](https://cloud.apaper.ai/v1/conferences/packs/corl/2024.jsonl.zst) (partial) | [263](https://cloud.apaper.ai/v1/conferences/packs/corl/2025.jsonl.zst) | announced |
 | Conference | RSS | — | — | [134](https://cloud.apaper.ai/v1/conferences/packs/rss/2024.jsonl.zst) | [163](https://cloud.apaper.ai/v1/conferences/packs/rss/2025.jsonl.zst) | [210](https://cloud.apaper.ai/v1/conferences/packs/rss/2026.jsonl.zst) |
 | Conference | L4DC | — | — | — | — | [106](https://cloud.apaper.ai/v1/conferences/packs/l4dc/2026.jsonl.zst) |
+| Conference | FAST | — | — | — | [36](https://cloud.apaper.ai/v1/conferences/packs/fast/2025.jsonl.zst) | [44](https://cloud.apaper.ai/v1/conferences/packs/fast/2026.jsonl.zst) |
+| Conference | NSDI | — | — | — | [82](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2025.jsonl.zst) (partial) | [150](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2026.jsonl.zst) |
+| Conference | USENIX ATC | — | — | — | [100](https://cloud.apaper.ai/v1/conferences/packs/usenix_atc/2025.jsonl.zst) | — |
+| Journal | Wearable Technologies | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/wearable_technologies/2026.jsonl.zst) |
 
 ### Medical engineering
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Conference | MIDL | — | — | — | — | [221](https://cloud.apaper.ai/v1/conferences/packs/midl/2026.jsonl.zst) |
+| Journal | Wearable Technologies | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/wearable_technologies/2026.jsonl.zst) |
 
 ### Health sciences
 
@@ -108,29 +131,54 @@ Catalog version: **0.16** · Updated (UTC): **2026-10-14T16:12:47Z**
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Conference | MLHC | — | — | — | — | [74](https://cloud.apaper.ai/v1/conferences/packs/mlhc/2026.jsonl.zst) |
 | Conference | CHIL | — | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/chil/2026.jsonl.zst) |
-| Journal | PLOS Medicine | — | — | — | — | [175](https://cloud.apaper.ai/v1/conferences/packs/plos_medicine/2026.jsonl.zst) |
-| Journal | PLOS Global Public Health | — | — | — | — | [817](https://cloud.apaper.ai/v1/conferences/packs/plos_global_public_health/2026.jsonl.zst) |
+| Journal | PLOS Med | — | — | — | — | [223](https://cloud.apaper.ai/v1/conferences/packs/plos_medicine/2026.jsonl.zst) |
+| Journal | PLOS GPH | — | — | — | — | [1,014](https://cloud.apaper.ai/v1/conferences/packs/plos_global_public_health/2026.jsonl.zst) |
+| Journal | PLOS Neglected Tropical Diseases | — | — | — | — | [884](https://cloud.apaper.ai/v1/conferences/packs/plos_ntds/2026.jsonl.zst) |
+| Journal | PLOS Digital Health | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
 
 ### Earth and related environmental sciences
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Journal | PLOS Climate | — | — | — | — | [128](https://cloud.apaper.ai/v1/conferences/packs/plos_climate/2026.jsonl.zst) |
+| Journal | PLOS Clim | — | — | — | — | [161](https://cloud.apaper.ai/v1/conferences/packs/plos_climate/2026.jsonl.zst) |
+| Journal | PLOS Water | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
+| Journal | PLOS Sustainability and Transformation | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
 
 ### Clinical medicine
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Journal | PLOS Medicine | — | — | — | — | [175](https://cloud.apaper.ai/v1/conferences/packs/plos_medicine/2026.jsonl.zst) |
+| Journal | PLOS Med | — | — | — | — | [223](https://cloud.apaper.ai/v1/conferences/packs/plos_medicine/2026.jsonl.zst) |
+| Journal | PLOS Neglected Tropical Diseases | — | — | — | — | [884](https://cloud.apaper.ai/v1/conferences/packs/plos_ntds/2026.jsonl.zst) |
 
 ### Law
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Journal | German Law Journal | — | — | — | — | [57](https://cloud.apaper.ai/v1/conferences/packs/glj/2026.jsonl.zst) |
-| Journal | Journal of Law and the Biosciences | — | — | — | — | [10](https://cloud.apaper.ai/v1/conferences/packs/jlb/2026.jsonl.zst) (partial) |
+| Journal | GLJ | — | — | — | — | [66](https://cloud.apaper.ai/v1/conferences/packs/glj/2026.jsonl.zst) |
+| Journal | JLB | — | — | — | — | [10](https://cloud.apaper.ai/v1/conferences/packs/jlb/2026.jsonl.zst) (partial) |
 
-Linked counts download a pack. “Partial” marks incomplete coverage; “cataloged” and “announced” have no pack; “—” means the Manifest has no entry for that year. Journal data for 2026 is a snapshot from January 1 through October 14, not full-year coverage. The Manifest is authoritative for counts, status, and availability.
+### Environmental engineering
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | PLOS Water | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
+| Journal | PLOS Sustainability and Transformation | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
+
+### Languages and literature
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Conference | AACL | — | — | — | — | [644](https://cloud.apaper.ai/v1/conferences/packs/aacl/2026.jsonl.zst) |
+| Conference | CoNLL | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/conll/2025.jsonl.zst) | [46](https://cloud.apaper.ai/v1/conferences/packs/conll/2026.jsonl.zst) (partial) |
+| Conference | EACL | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/eacl/2024.jsonl.zst) (partial) | — | [979](https://cloud.apaper.ai/v1/conferences/packs/eacl/2026.jsonl.zst) (partial) |
+| Conference | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (partial) | — |
+
+### Physical sciences
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | PLOS Complex Systems | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
 
 </details>
 

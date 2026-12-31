@@ -475,7 +475,11 @@ fn acl_paper_record(
 ) -> Result<Option<ConferencePaperRecord>, String> {
     let title = normalize_title_markup(&child_markup_text(paper, "title"));
     let abstract_text = child_markup_text(paper, "abstract");
-    let mut anthology_id = child_markup_text(paper, "url");
+    let mut anthology_id = paper
+        .children()
+        .find(|node| node.has_tag_name("url") && node.attribute("type").is_none())
+        .map(markup_text)
+        .unwrap_or_default();
     if anthology_id.is_empty() {
         // Current publisher XML encodes identity in collection/volume/paper IDs.
         if let (Some(id), Some(volume), Some(collection)) = (
@@ -718,6 +722,14 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         *index += 1;
     }
     let command = characters[start..*index].iter().collect::<String>();
+    if let Some(bracket) = match command.as_str() {
+        "textlangle" => Some('⟨'),
+        "textrangle" => Some('⟩'),
+        _ => None,
+    } {
+        output.push(bracket);
+        return;
+    }
     let formatting = [
         "boldsymbol",
         "underline",
@@ -725,6 +737,7 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         "mathbf",
         "mathrm",
         "mathtt",
+        "mathit",
         "mathbb",
         "textrm",
         "texttt",
@@ -737,6 +750,7 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         "rm",
         "it",
         "bf",
+        "tt",
     ];
     if let Some(prefix) = formatting
         .iter()
@@ -784,6 +798,7 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
     let symbols = [
         ("varepsilon", "ε"),
         ("nrightarrow", "↛"),
+        ("rightarrow", "→"),
         ("Rightarrow", "⇒"),
         ("boldsymbol", ""),
         ("natural", "♮"),
@@ -819,6 +834,7 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         ("pi", "π"),
         ("chi", "χ"),
         ("log", "log"),
+        ("ln", "ln"),
     ];
     if let Some((prefix, replacement)) = symbols
         .iter()
@@ -1424,7 +1440,7 @@ mod tests {
             ("2026.acl", "long", "2026.acl-long.1"),
             ("2026.findings", "acl", "2026.findings-acl.1"),
         ] {
-            let xml = format!("<collection id='{collection}'><volume id='{volume}'><paper id='1'><title>Publisher paper</title><abstract>Publisher abstract.</abstract><author><first>Ada</first><last>Researcher</last></author></paper></volume></collection>");
+            let xml = format!("<collection id='{collection}'><volume id='{volume}'><paper id='1'><title>Publisher paper</title><abstract>Publisher abstract.</abstract><author><first>Ada</first><last>Researcher</last></author><url type='resource'>https://example.org/project</url></paper></volume></collection>");
             let document = Document::parse(&xml).unwrap();
             let paper = document
                 .descendants()
@@ -1460,6 +1476,9 @@ mod tests {
 
     #[test]
     fn conference_titles_render_math_and_escaped_characters_as_plain_unicode() {
+        assert_eq!(normalize_title_markup(r"NL\rightarrowFOL"), "NL→FOL");
+        assert_eq!(normalize_title_markup(r"\textlangle \tt /think \textrangle"), "⟨ /think ⟩");
+        assert_eq!(normalize_title_markup(r"\mathit{not}"), "not");
         assert_eq!(normalize_title_markup(r"$\\beta$-VAE"), "β-VAE");
         assert_eq!(
             normalize_title_markup(r"Memorization \neq Understanding"),

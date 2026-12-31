@@ -11,7 +11,8 @@
     "scope": "https://www.cambridge.org/core/journals/german-law-journal/information/about-this-journal",
     "types": [
       "Article"
-    ]
+    ],
+    "adapter": "cambridge"
   },
   "jlb": {
     "title": "Journal of Law and the Biosciences",
@@ -25,7 +26,8 @@
     "scope": "https://academic.oup.com/jlb/pages/About",
     "types": [
       "journal-article"
-    ]
+    ],
+    "adapter": "oup"
   },
   "plos_medicine": {
     "title": "PLOS Medicine",
@@ -46,8 +48,8 @@
       "Essay",
       "Clinical Trial"
     ],
-    "plos": "PLoSMedicine",
-    "slug": "plosmedicine"
+    "slug": "plosmedicine",
+    "adapter": "plos"
   },
   "plos_global_public_health": {
     "title": "PLOS Global Public Health",
@@ -64,8 +66,8 @@
       "Review",
       "Systematic Review"
     ],
-    "plos": "PLoSGlobalPublicHealth",
-    "slug": "globalpublichealth"
+    "slug": "globalpublichealth",
+    "adapter": "plos"
   },
   "plos_biology": {
     "title": "PLOS Biology",
@@ -86,8 +88,8 @@
       "Perspective",
       "Community Page"
     ],
-    "plos": "PLoSBiology",
-    "slug": "plosbiology"
+    "slug": "plosbiology",
+    "adapter": "plos"
   },
   "plos_climate": {
     "title": "PLOS Climate",
@@ -104,7 +106,236 @@
       "Review",
       "Systematic Review"
     ],
-    "plos": "PLoSClimate",
-    "slug": "climate"
+    "slug": "climate",
+    "adapter": "plos"
+  },
+  "plos_water": {
+    "adapter": "plos",
+    "title": "PLOS Water",
+    "short": "PLOS Water",
+    "zh": "PLOS 水科学",
+    "issn": "2767-3219",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/water/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:2.7"
+    ],
+    "slug": "water"
+  },
+  "plos_sustainability": {
+    "adapter": "plos",
+    "title": "PLOS Sustainability and Transformation",
+    "short": "PLOS Sustainability and Transformation",
+    "zh": "PLOS 可持续发展与转型",
+    "issn": "2767-3197",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/sustainabilitytransformation/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:2.7"
+    ],
+    "slug": "sustainabilitytransformation"
+  },
+  "wearable_technologies": {
+    "adapter": "cambridge",
+    "title": "Wearable Technologies",
+    "short": "Wearable Technologies",
+    "zh": "可穿戴技术",
+    "issn": "2631-7176",
+    "publisher": "Cambridge University Press",
+    "scope": "https://www.cambridge.org/core/journals/wearable-technologies/information/about-this-journal",
+    "types": [
+      "Research Article",
+      "Article",
+      "Original Article",
+      "Research Paper",
+      "Rapids",
+      "Research Reports",
+      "Review Article",
+      "Review",
+      "Research",
+      "Original Research",
+      "Original Research Article",
+      "Perspective",
+      "Tutorial",
+      "Application Paper",
+      "Translational Article",
+      "Methods Paper",
+      "Other Article",
+      "Reports",
+      "Theoretical Article",
+      "Registered Report",
+      "Teaching and Learning",
+      "Forum",
+      "Discussion",
+      "Introductory Essay",
+      "Practitioner Paper",
+      "Industry Paper",
+      "Research Overview",
+      "Survey",
+      "Position Paper",
+      "Target Article",
+      "Regular Article",
+      "Brief Report",
+      "Short Communication",
+      "Short Report",
+      "Research Note",
+      "Technical Note",
+      "Computational Article",
+      "Methods Article",
+      "Systematic Review",
+      "Clinical Trial",
+      "Critical Review",
+      "Case Study",
+      "Implementation Report",
+      "Case Report",
+      "Research Synthesis",
+      "Protocol",
+      "Learning and Teaching",
+      "Brief Communication",
+      "Letter"
+    ],
+    "disciplines": [
+      "oecd:ford:2.2",
+      "oecd:ford:2.6"
+    ],
+    "slug": "wearable-technologies"
+  },
+  "plos_complex_systems": {
+    "adapter": "plos",
+    "title": "PLOS Complex Systems",
+    "short": "PLOS Complex Systems",
+    "zh": "PLOS 复杂系统",
+    "issn": "2837-8830",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/complexsystems/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol"
+    ],
+    "disciplines": [
+      "oecd:ford:1.2",
+      "oecd:ford:1.3"
+    ],
+    "slug": "complexsystems"
+  },
+  "plos_genetics": {
+    "adapter": "plos",
+    "title": "PLOS Genetics",
+    "short": "PLOS Genetics",
+    "zh": "PLOS 遗传学",
+    "issn": "1553-7404",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/plosgenetics/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:1.6"
+    ],
+    "slug": "plosgenetics"
+  },
+  "plos_ntds": {
+    "adapter": "plos",
+    "title": "PLOS Neglected Tropical Diseases",
+    "short": "PLOS Neglected Tropical Diseases",
+    "zh": "PLOS 被忽视的热带病",
+    "issn": "1935-2735",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/plosntds/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:3.2",
+      "oecd:ford:3.3"
+    ],
+    "slug": "plosntds"
+  },
+  "plos_digital_health": {
+    "adapter": "plos",
+    "title": "PLOS Digital Health",
+    "short": "PLOS Digital Health",
+    "zh": "PLOS 数字健康",
+    "issn": "2767-3170",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/digitalhealth/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:1.2",
+      "oecd:ford:3.3"
+    ],
+    "slug": "digitalhealth"
   }
 }

@@ -140,7 +140,7 @@ def parse_record(
     published = iso_date(scalar(lines, "date"), year)
     if expected_title_fragment.casefold() not in container_title.casefold():
         raise ValueError(f"unexpected container title for {paper_id}: {container_title}")
-    if section.casefold() == "preface":
+    if section.casefold() == "preface" or title.casefold().endswith(": preface"):
         return None
     if not all((paper_id, title, abstract, paper_authors, pdf_url)):
         raise ValueError(f"incomplete PMLR record {paper_id or '<unknown>'}")
