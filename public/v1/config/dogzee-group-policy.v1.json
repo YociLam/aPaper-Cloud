@@ -1,27 +1,13 @@
 {
   "schemaVersion": 2,
   "policyId": "dogzee-managed-groups",
-  "revision": 9,
+  "revision": 10,
   "provider": "dogzee",
   "defaultLocale": "en",
   "complete": true,
   "allowEmptyRetirement": false,
   "keyNameTemplate": "aPaper · {canonicalName}",
   "groups": [
-    {
-      "id": "gpt-budget",
-      "providerGroupName": "限时优惠组",
-      "enabled": true,
-      "order": 10,
-      "displayNames": {
-        "zh-Hans": "GPT（优惠）",
-        "zh-Hant": "GPT（優惠）",
-        "en": "GPT (Value)",
-        "ja": "GPT（お得）",
-        "ko": "GPT(알뜰)"
-      },
-      "canonicalKeyName": "aPaper · GPT (Value)"
-    },
     {
       "id": "gpt-professional",
       "providerGroupName": "企业专用组",
