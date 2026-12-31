@@ -487,5 +487,914 @@
     "pdf_paths": {
       "soil.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/soil-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
     }
+  },
+  "hess": {
+    "adapter": "copernicus",
+    "title": "Hydrology and Earth System Sciences",
+    "short": "Hydrology and Earth System Sciences",
+    "zh": "水文学与地球系统科学",
+    "issn": "1607-7938",
+    "publisher": "Copernicus Publications",
+    "scope": "https://hess.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Opinion article",
+      "Education and communication"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:2.7"
+    ],
+    "slug": "hess.copernicus.org",
+    "article_hosts": [
+      "hess.copernicus.org"
+    ],
+    "pdf_paths": {
+      "hess.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/hess-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "ocean_science": {
+    "adapter": "copernicus",
+    "title": "Ocean Science",
+    "short": "Ocean Science",
+    "zh": "海洋科学",
+    "issn": "1812-0792",
+    "publisher": "Copernicus Publications",
+    "scope": "https://os.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "slug": "os.copernicus.org",
+    "article_hosts": [
+      "os.copernicus.org"
+    ],
+    "pdf_paths": {
+      "os.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/os-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "acp": {
+    "adapter": "copernicus",
+    "title": "Atmospheric Chemistry and Physics",
+    "short": "Atmospheric Chemistry and Physics",
+    "zh": "大气化学与物理",
+    "issn": "1680-7324",
+    "publisher": "Copernicus Publications",
+    "scope": "https://acp.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Measurement report",
+      "ACP Letters",
+      "Opinion article"
+    ],
+    "disciplines": [
+      "oecd:ford:1.4",
+      "oecd:ford:1.5"
+    ],
+    "slug": "acp.copernicus.org",
+    "article_hosts": [
+      "acp.copernicus.org"
+    ],
+    "pdf_paths": {
+      "acp.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/acp-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "bg": {
+    "adapter": "copernicus",
+    "title": "Biogeosciences",
+    "short": "Biogeosciences",
+    "zh": "生物地球科学",
+    "issn": "1726-4189",
+    "publisher": "Copernicus Publications",
+    "scope": "https://bg.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Ideas and perspectives",
+      "Reviews and syntheses",
+      "BG Letters"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:1.6"
+    ],
+    "slug": "bg.copernicus.org",
+    "article_hosts": [
+      "bg.copernicus.org"
+    ],
+    "pdf_paths": {
+      "bg.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/bg-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "gmd": {
+    "adapter": "copernicus",
+    "title": "Geoscientific Model Development",
+    "short": "Geoscientific Model Development",
+    "zh": "地球科学模型开发",
+    "issn": "1991-9603",
+    "publisher": "Copernicus Publications",
+    "scope": "https://gmd.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Methods for assessment of models",
+      "Review and perspective paper"
+    ],
+    "disciplines": [
+      "oecd:ford:1.2",
+      "oecd:ford:1.5"
+    ],
+    "slug": "gmd.copernicus.org",
+    "article_hosts": [
+      "gmd.copernicus.org"
+    ],
+    "pdf_paths": {
+      "gmd.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/gmd-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "cryosphere": {
+    "adapter": "copernicus",
+    "title": "The Cryosphere",
+    "short": "The Cryosphere",
+    "zh": "冰冻圈",
+    "issn": "1994-0424",
+    "publisher": "Copernicus Publications",
+    "scope": "https://tc.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "slug": "tc.copernicus.org",
+    "article_hosts": [
+      "tc.copernicus.org"
+    ],
+    "pdf_paths": {
+      "tc.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/tc-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "wcd": {
+    "adapter": "copernicus",
+    "slug": "wcd.copernicus.org",
+    "title": "Weather and Climate Dynamics",
+    "short": "Weather and Climate Dynamics",
+    "zh": "天气与气候动力学",
+    "issn": "2698-4016",
+    "scope": "https://wcd.copernicus.org/",
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "wcd.copernicus.org"
+    ],
+    "pdf_paths": {
+      "wcd.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/wcd-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "WCD Ideas"
+    ]
+  },
+  "amt": {
+    "adapter": "copernicus",
+    "slug": "amt.copernicus.org",
+    "title": "Atmospheric Measurement Techniques",
+    "short": "Atmospheric Measurement Techniques",
+    "zh": "大气测量技术",
+    "issn": "1867-8548",
+    "scope": "https://amt.copernicus.org/",
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:2.2"
+    ],
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "amt.copernicus.org"
+    ],
+    "pdf_paths": {
+      "amt.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/amt-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article"
+    ]
+  },
+  "se": {
+    "adapter": "copernicus",
+    "slug": "se.copernicus.org",
+    "title": "Solid Earth",
+    "short": "Solid Earth",
+    "zh": "固体地球",
+    "issn": "1869-9529",
+    "scope": "https://se.copernicus.org/",
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "se.copernicus.org"
+    ],
+    "pdf_paths": {
+      "se.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/se-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Method article",
+      "Short communication"
+    ]
+  },
+  "nhess": {
+    "adapter": "copernicus",
+    "slug": "nhess.copernicus.org",
+    "title": "Natural Hazards and Earth System Sciences",
+    "short": "Natural Hazards and Earth System Sciences",
+    "zh": "自然灾害与地球系统科学",
+    "issn": "1684-9981",
+    "scope": "https://nhess.copernicus.org/",
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:2.7"
+    ],
+    "publisher": "Copernicus Publications",
+    "article_hosts": [
+      "nhess.copernicus.org"
+    ],
+    "pdf_paths": {
+      "nhess.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/nhess-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    },
+    "types": [
+      "Research article",
+      "Review article",
+      "Technical note",
+      "Brief communication",
+      "Opinion",
+      "Perspective",
+      "Methods and protocols",
+      "Model description paper",
+      "Model evaluation paper",
+      "Development and technical paper",
+      "Model experiment description paper",
+      "Model assessment methods",
+      "Data paper",
+      "Research and development article",
+      "Debate",
+      "HESS Opinion",
+      "HESS Hydrology Letters",
+      "Special issue article",
+      "Invited perspectives"
+    ]
+  },
+  "international_labour_review": {
+    "title": "International Labour Review",
+    "short": "International Labour Review",
+    "zh": "国际劳工评论",
+    "issn": "1564-913X",
+    "disciplines": [
+      "oecd:ford:5.2",
+      "oecd:ford:5.4"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "ilr-rit.org",
+    "scope": "https://en.ilr-rit.org/",
+    "article_hosts": [
+      "en.ilr-rit.org"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "en.ilr-rit.org": "/article/id/[0-9]+/download/pdf/"
+    },
+    "excluded_sections": [
+      "Perspective"
+    ]
+  },
+  "rhetm": {
+    "title": "Review of the History of Economic Thought and Methodology",
+    "short": "Review of the History of Economic Thought and Methodology",
+    "zh": "经济思想史与方法论评论",
+    "issn": "3049-9542",
+    "disciplines": [
+      "oecd:ford:5.2",
+      "oecd:ford:6.1"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "rhetm.org",
+    "scope": "https://rhetm.org/",
+    "article_hosts": [
+      "rhetm.org"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "rhetm.org": "/article/id/[0-9]+/download/pdf/"
+    },
+    "excluded_sections": [
+      "Symposium Introduction"
+    ]
+  },
+  "sociological_science": {
+    "adapter": "scholastica",
+    "title": "Sociological Science",
+    "short": "Sociological Science",
+    "zh": "社会学科学",
+    "issn": "2330-6696",
+    "publisher": "Society for Sociological Science",
+    "scope": "https://sociologicalscience.com/",
+    "types": [
+      "research-article",
+      "review-article"
+    ],
+    "disciplines": [
+      "oecd:ford:5.4"
+    ],
+    "slug": "sociologicalscience.com",
+    "article_hosts": [
+      "sociologicalscience.com"
+    ],
+    "pdf_paths": {
+      "sociologicalscience.com": "/article/[0-9]+[.]pdf"
+    }
+  },
+  "nineteen": {
+    "title": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+    "short": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+    "zh": "19：漫长十九世纪跨学科研究",
+    "issn": "1755-1560",
+    "disciplines": [
+      "oecd:ford:6.1",
+      "oecd:ford:6.2"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "19.bbk.ac.uk",
+    "scope": "https://19.bbk.ac.uk/",
+    "article_hosts": [
+      "19.bbk.ac.uk"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "19.bbk.ac.uk": "/article/id/[0-9]+/download/pdf/"
+    }
+  },
+  "orbit": {
+    "title": "Orbit: A Journal of American Literature",
+    "short": "Orbit: A Journal of American Literature",
+    "zh": "轨道：美国文学期刊",
+    "issn": "2398-6786",
+    "disciplines": [
+      "oecd:ford:6.2"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "orbit.openlibhums.org",
+    "scope": "https://orbit.openlibhums.org/",
+    "article_hosts": [
+      "orbit.openlibhums.org"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "orbit.openlibhums.org": "/article/id/[0-9]+/download/pdf/"
+    }
+  },
+  "c21_literature": {
+    "title": "C21 Literature: Journal of 21st-Century Writings",
+    "short": "C21 Literature: Journal of 21st-Century Writings",
+    "zh": "C21 文学：二十一世纪写作期刊",
+    "issn": "2045-5224",
+    "disciplines": [
+      "oecd:ford:6.2"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "c21.openlibhums.org",
+    "scope": "https://c21.openlibhums.org/",
+    "article_hosts": [
+      "c21.openlibhums.org"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "c21.openlibhums.org": "/article/id/[0-9]+/download/pdf/"
+    },
+    "excluded_sections": [
+      "Review"
+    ]
+  },
+  "comics_grid": {
+    "title": "The Comics Grid: Journal of Comics Scholarship",
+    "short": "The Comics Grid: Journal of Comics Scholarship",
+    "zh": "漫画网格：漫画研究期刊",
+    "issn": "2048-0792",
+    "disciplines": [
+      "oecd:ford:6.2",
+      "oecd:ford:6.4"
+    ],
+    "adapter": "olh",
+    "publisher": "Open Library of Humanities",
+    "slug": "www.comicsgrid.com",
+    "scope": "https://www.comicsgrid.com/",
+    "article_hosts": [
+      "www.comicsgrid.com"
+    ],
+    "types": [
+      "Research Article",
+      "Original Research",
+      "Article",
+      "Review Article",
+      "Research",
+      "Interview",
+      "Research Paper",
+      "research-article",
+      "review-article",
+      "research",
+      "article",
+      "data-paper",
+      "review-essay"
+    ],
+    "pdf_paths": {
+      "www.comicsgrid.com": "/article/id/[0-9]+/download/pdf/"
+    }
+  },
+  "quantum": {
+    "adapter": "quantum",
+    "title": "Quantum",
+    "short": "Quantum",
+    "zh": "量子",
+    "issn": "2521-327X",
+    "publisher": "Verein zur Förderung des Open Access Publizierens in den Quantenwissenschaften",
+    "scope": "https://quantum-journal.org/",
+    "types": [
+      "paper"
+    ],
+    "disciplines": [
+      "oecd:ford:1.3"
+    ],
+    "slug": "quantum-journal.org",
+    "article_hosts": [
+      "quantum-journal.org"
+    ],
+    "pdf_paths": {
+      "quantum-journal.org": "/papers/q-[0-9-]+/pdf/"
+    }
+  },
+  "scipost_physics_proc": {
+    "title": "SciPost Physics Proceedings",
+    "short": "SciPost Physics Proceedings",
+    "zh": "SciPost 物理学会议论文集",
+    "issn": "2666-4003",
+    "disciplines": [
+      "oecd:ford:1.3"
+    ],
+    "adapter": "scipost",
+    "publisher": "SciPost",
+    "slug": "SciPostPhysProc",
+    "scope": "https://scipost.org/SciPostPhysProc",
+    "article_hosts": [
+      "scipost.org"
+    ],
+    "types": [
+      "Proceedings article"
+    ],
+    "pdf_paths": {
+      "scipost.org": "/(?:10[.]21468/)?SciPostPhysProc(?:[.][0-9]+){2,3}/pdf"
+    }
+  },
+  "nano_micro_letters": {
+    "adapter": "springeropen",
+    "title": "Nano-Micro Letters",
+    "short": "Nano-Micro Letters",
+    "zh": "纳微快报",
+    "issn": "2150-5551",
+    "publisher": "Springer Nature",
+    "scope": "https://link.springer.com/",
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "Research Article",
+      "Review Article",
+      "Article",
+      "Review",
+      "Research"
+    ],
+    "disciplines": [
+      "oecd:ford:2.5",
+      "oecd:ford:2.10"
+    ],
+    "slug": "link.springer.com",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.]1007/s40820-[a-z0-9-]+[.]pdf"
+    }
+  },
+  "progress_earth_planetary_science": {
+    "title": "Progress in Earth and Planetary Science",
+    "short": "Progress in Earth and Planetary Science",
+    "zh": "地球与行星科学进展",
+    "issn": "2197-4284",
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "adapter": "springeropen",
+    "publisher": "Springer Nature",
+    "slug": "link.springer.com",
+    "scope": "https://link.springer.com/",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Methodology",
+      "Paper with full data attached"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/[a-z0-9-]+[.]pdf"
+    }
+  },
+  "bioresources_bioprocessing": {
+    "title": "Bioresources and Bioprocessing",
+    "short": "Bioresources and Bioprocessing",
+    "zh": "生物资源与生物加工",
+    "issn": "2197-4365",
+    "disciplines": [
+      "oecd:ford:2.8",
+      "oecd:ford:2.9"
+    ],
+    "adapter": "springeropen",
+    "publisher": "Springer Nature",
+    "slug": "link.springer.com",
+    "scope": "https://link.springer.com/",
+    "article_hosts": [
+      "link.springer.com"
+    ],
+    "types": [
+      "OriginalPaper",
+      "ReviewPaper",
+      "BriefCommunication",
+      "Research Article",
+      "Research",
+      "Original Research",
+      "Original Article",
+      "Article",
+      "Review",
+      "Review Article",
+      "Short Communication",
+      "Technical Report",
+      "Letter",
+      "Short report"
+    ],
+    "pdf_paths": {
+      "link.springer.com": "/content/pdf/10[.](?:1186|1007)/[a-z0-9-]+[.]pdf"
+    }
+  },
+  "elife": {
+    "adapter": "elife",
+    "title": "eLife",
+    "short": "eLife",
+    "zh": "eLife 生命科学",
+    "issn": "2050-084X",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "scope": "https://elifesciences.org/",
+    "types": [
+      "research-article",
+      "review-article",
+      "brief-report",
+      "methods-article"
+    ],
+    "disciplines": [
+      "oecd:ford:1.6",
+      "oecd:ford:3.1"
+    ],
+    "slug": "elifesciences.org",
+    "article_hosts": [
+      "elifesciences.org"
+    ],
+    "pdf_paths": {
+      "elifesciences.org": "/articles/[0-9]+[.]pdf",
+      "cdn.elifesciences.org": "/articles/[0-9]+/elife-[0-9]+-v[0-9]+[.]pdf"
+    }
+  },
+  "plos_comp_biology": {
+    "adapter": "plos",
+    "title": "PLOS Computational Biology",
+    "short": "PLOS Computational Biology",
+    "zh": "PLOS 计算生物学",
+    "issn": "1553-7358",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/ploscompbiol/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:1.2",
+      "oecd:ford:1.6"
+    ],
+    "slug": "ploscompbiol"
+  },
+  "plos_pathogens": {
+    "adapter": "plos",
+    "title": "PLOS Pathogens",
+    "short": "PLOS Pathogens",
+    "zh": "PLOS 病原体",
+    "issn": "1553-7374",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/plospathogens/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:1.6",
+      "oecd:ford:3.3"
+    ],
+    "slug": "plospathogens"
+  },
+  "plos_mental_health": {
+    "adapter": "plos",
+    "title": "PLOS Mental Health",
+    "short": "PLOS Mental Health",
+    "zh": "PLOS 心理健康",
+    "issn": "2837-8156",
+    "publisher": "Public Library of Science",
+    "scope": "https://journals.plos.org/mentalhealth/s/journal-information",
+    "types": [
+      "Research Article",
+      "Review",
+      "Systematic Review",
+      "Methods and Resources",
+      "Short Reports",
+      "Short Report",
+      "Clinical Trial",
+      "Registered Report",
+      "Study Protocol",
+      "Lab Protocol",
+      "Methods",
+      "Software",
+      "Research Methodology"
+    ],
+    "disciplines": [
+      "oecd:ford:3.3",
+      "oecd:ford:5.1"
+    ],
+    "slug": "mentalhealth"
   }
 }

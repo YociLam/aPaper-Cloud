@@ -50,4 +50,33 @@ class JournalAdapterTests(unittest.TestCase):
                 path.write_bytes(b'')
                 with self.assertRaisesRegex(ValueError,'empty'):j.acquire(url,raw)
 
+    def test_janeway_preassigned_doi_is_excluded_before_xml_acquisition(self):
+        c,r=self.fixture()
+        c.update(adapter='olh', article_hosts=['example.org'], pdf_paths={})
+        r['URL']='https://example.org/article/id/42/'
+        page=b'''<html><meta name="citation_doi" content="10.1/example">
+        <meta name="dc.description" content="This is an accepted article with a DOI pre-assigned that is not yet published. Pending abstract.">
+        <meta name="citation_xml_url" content="https://example.org/article/id/42/download/xml/"></html>'''
+        with patch.object(j,'acquire',return_value=page) as acquire:
+            _,status,reason=j.normalize('10.1/example',r,None,c,'fixture',2026,'2026-12-31T12:00:00Z',Path('/tmp'))
+        self.assertEqual((status,reason),('excluded','publisher_article_type: Accepted manuscript (unpublished)'))
+        acquire.assert_called_once()
+
+    def test_elife_jats_requires_matching_identity_and_pdf_version(self):
+        xml='https://cdn.elifesciences.org/articles/12345/elife-12345-v2.xml'
+        pdf=xml.removesuffix('.xml')+'.pdf'
+        r={'link':[{'URL':xml,'content-version':'vor'},{'URL':pdf,'content-version':'vor'}]}
+        document=b'''<article article-type="research-article" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <front><article-meta><article-id pub-id-type="doi">10.7554/eLife.12345</article-id>
+        <abstract><p>Verified abstract.</p></abstract><permissions><license xlink:href="https://creativecommons.org/licenses/by/4.0/"/>
+        </permissions></article-meta></front></article>'''
+        with patch.object(j,'acquire',return_value=document):
+            self.assertEqual(j.elife_journal_fields('10.7554/elife.12345',r,Path('/tmp')),
+                             ('research-article',pdf,'Verified abstract.',['https://creativecommons.org/licenses/by/4.0/'],xml))
+            r['link'][1]['URL']=pdf.replace('-v2','-v1')
+            self.assertIsNone(j.elife_journal_fields('10.7554/elife.12345',r,Path('/tmp'))[1])
+        with patch.object(j,'acquire',return_value=document.replace(b'eLife.12345',b'eLife.12346')):
+            with self.assertRaisesRegex(ValueError,'DOI mismatch'):
+                j.elife_journal_fields('10.7554/elife.12345',r,Path('/tmp'))
+
 if __name__=='__main__':unittest.main()

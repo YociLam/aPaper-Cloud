@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.4-2f6f62" alt="aPaper 0.2.4"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.18-2f6f62" alt="Literature catalog 0.18"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.19-2f6f62" alt="Literature catalog 0.19"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee model policy revision 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App installers are published in [aPaper Releases](https://github.com/YociLam/aPa
 
 ## Literature packs
 
-Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
+Catalog version: **0.19** · Updated (UTC): **2026-12-31T12:00:00Z**
 
-56 sources: 37 conferences and 19 journals, with 106 packs across 113 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
+82 sources: 37 conferences and 45 journals, with 132 packs across 139 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
 
 <details>
 <summary><strong>Browse all sources and annual literature packs</strong></summary>
@@ -87,6 +87,8 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | USENIX Security | — | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2025.jsonl.zst) (partial) | [356](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2026.jsonl.zst) (partial) |
 | Journal | PLOS Complex Systems | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
 | Journal | PLOS Digital Health | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
+| Journal | Geoscientific Model Development | — | — | — | — | [491](https://cloud.apaper.ai/v1/conferences/packs/gmd/2026.jsonl.zst) |
+| Journal | PLOS Computational Biology | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
 
 ### Mathematics
 
@@ -105,6 +107,10 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | MLCB | — | — | — | [23](https://cloud.apaper.ai/v1/conferences/packs/mlcb/2025.jsonl.zst) | — |
 | Journal | PLOS Biol | — | — | — | — | [457](https://cloud.apaper.ai/v1/conferences/packs/plos_biology/2026.jsonl.zst) |
 | Journal | PLOS Genetics | — | — | — | — | [299](https://cloud.apaper.ai/v1/conferences/packs/plos_genetics/2026.jsonl.zst) |
+| Journal | Biogeosciences | — | — | — | — | [439](https://cloud.apaper.ai/v1/conferences/packs/bg/2026.jsonl.zst) |
+| Journal | eLife | — | — | — | — | [987](https://cloud.apaper.ai/v1/conferences/packs/elife/2026.jsonl.zst) |
+| Journal | PLOS Computational Biology | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
+| Journal | PLOS Pathogens | — | — | — | — | [736](https://cloud.apaper.ai/v1/conferences/packs/plos_pathogens/2026.jsonl.zst) |
 
 ### Electrical engineering, electronic engineering, information engineering
 
@@ -117,6 +123,7 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | NSDI | — | — | — | [82](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2025.jsonl.zst) (partial) | [150](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2026.jsonl.zst) |
 | Conference | USENIX ATC | — | — | — | [100](https://cloud.apaper.ai/v1/conferences/packs/usenix_atc/2025.jsonl.zst) | — |
 | Journal | Wearable Technologies | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/wearable_technologies/2026.jsonl.zst) |
+| Journal | Atmospheric Measurement Techniques | — | — | — | — | [417](https://cloud.apaper.ai/v1/conferences/packs/amt/2026.jsonl.zst) |
 
 ### Medical engineering
 
@@ -135,6 +142,8 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | PLOS GPH | — | — | — | — | [1,014](https://cloud.apaper.ai/v1/conferences/packs/plos_global_public_health/2026.jsonl.zst) |
 | Journal | PLOS Neglected Tropical Diseases | — | — | — | — | [884](https://cloud.apaper.ai/v1/conferences/packs/plos_ntds/2026.jsonl.zst) |
 | Journal | PLOS Digital Health | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
+| Journal | PLOS Pathogens | — | — | — | — | [736](https://cloud.apaper.ai/v1/conferences/packs/plos_pathogens/2026.jsonl.zst) |
+| Journal | PLOS Mental Health | — | — | — | — | [219](https://cloud.apaper.ai/v1/conferences/packs/plos_mental_health/2026.jsonl.zst) |
 
 ### Earth and related environmental sciences
 
@@ -146,6 +155,17 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | Earth System Dynamics | — | — | — | — | [94](https://cloud.apaper.ai/v1/conferences/packs/esd/2026.jsonl.zst) |
 | Journal | Nonlinear Processes in Geophysics | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
 | Journal | SOIL | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
+| Journal | Hydrology and Earth System Sciences | — | — | — | — | [357](https://cloud.apaper.ai/v1/conferences/packs/hess/2026.jsonl.zst) |
+| Journal | Ocean Science | — | — | — | — | [184](https://cloud.apaper.ai/v1/conferences/packs/ocean_science/2026.jsonl.zst) |
+| Journal | Atmospheric Chemistry and Physics | — | — | — | — | [870](https://cloud.apaper.ai/v1/conferences/packs/acp/2026.jsonl.zst) |
+| Journal | Biogeosciences | — | — | — | — | [439](https://cloud.apaper.ai/v1/conferences/packs/bg/2026.jsonl.zst) |
+| Journal | Geoscientific Model Development | — | — | — | — | [491](https://cloud.apaper.ai/v1/conferences/packs/gmd/2026.jsonl.zst) |
+| Journal | The Cryosphere | — | — | — | — | [356](https://cloud.apaper.ai/v1/conferences/packs/cryosphere/2026.jsonl.zst) |
+| Journal | Weather and Climate Dynamics | — | — | — | — | [123](https://cloud.apaper.ai/v1/conferences/packs/wcd/2026.jsonl.zst) |
+| Journal | Atmospheric Measurement Techniques | — | — | — | — | [417](https://cloud.apaper.ai/v1/conferences/packs/amt/2026.jsonl.zst) |
+| Journal | Solid Earth | — | — | — | — | [65](https://cloud.apaper.ai/v1/conferences/packs/se/2026.jsonl.zst) |
+| Journal | Natural Hazards and Earth System Sciences | — | — | — | — | [309](https://cloud.apaper.ai/v1/conferences/packs/nhess/2026.jsonl.zst) |
+| Journal | Progress in Earth and Planetary Science | — | — | — | — | [81](https://cloud.apaper.ai/v1/conferences/packs/progress_earth_planetary_science/2026.jsonl.zst) |
 
 ### Clinical medicine
 
@@ -168,6 +188,8 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | PLOS Water | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | Journal | PLOS Sustainability and Transformation | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
 | Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+| Journal | Hydrology and Earth System Sciences | — | — | — | — | [357](https://cloud.apaper.ai/v1/conferences/packs/hess/2026.jsonl.zst) |
+| Journal | Natural Hazards and Earth System Sciences | — | — | — | — | [309](https://cloud.apaper.ai/v1/conferences/packs/nhess/2026.jsonl.zst) |
 
 ### Languages and literature
 
@@ -179,6 +201,10 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (partial) | — |
 | Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
 | Journal | Glossa: a journal of general linguistics | — | — | — | — | [87](https://cloud.apaper.ai/v1/conferences/packs/glossa/2026.jsonl.zst) |
+| Journal | 19: Interdisciplinary Studies in the Long Nineteenth Century | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/nineteen/2026.jsonl.zst) |
+| Journal | Orbit: A Journal of American Literature | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/orbit/2026.jsonl.zst) |
+| Journal | C21 Literature: Journal of 21st-Century Writings | — | — | — | — | [22](https://cloud.apaper.ai/v1/conferences/packs/c21_literature/2026.jsonl.zst) |
+| Journal | The Comics Grid: Journal of Comics Scholarship | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/comics_grid/2026.jsonl.zst) |
 
 ### Physical sciences
 
@@ -187,6 +213,8 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | PLOS Complex Systems | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
 | Journal | Nonlinear Processes in Geophysics | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
 | Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+| Journal | Quantum | — | — | — | — | [358](https://cloud.apaper.ai/v1/conferences/packs/quantum/2026.jsonl.zst) |
+| Journal | SciPost Physics Proceedings | — | — | — | — | [29](https://cloud.apaper.ai/v1/conferences/packs/scipost_physics_proc/2026.jsonl.zst) |
 
 ### Mechanical engineering
 
@@ -205,6 +233,8 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| Journal | Review of the History of Economic Thought and Methodology | — | — | — | — | [16](https://cloud.apaper.ai/v1/conferences/packs/rhetm/2026.jsonl.zst) |
+| Journal | 19: Interdisciplinary Studies in the Long Nineteenth Century | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/nineteen/2026.jsonl.zst) |
 
 ### Philosophy, ethics and religion
 
@@ -217,6 +247,63 @@ Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| Journal | The Comics Grid: Journal of Comics Scholarship | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/comics_grid/2026.jsonl.zst) |
+
+### Chemical sciences
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Atmospheric Chemistry and Physics | — | — | — | — | [870](https://cloud.apaper.ai/v1/conferences/packs/acp/2026.jsonl.zst) |
+
+### Materials engineering
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Nano-Micro Letters | — | — | — | — | [420](https://cloud.apaper.ai/v1/conferences/packs/nano_micro_letters/2026.jsonl.zst) |
+
+### Environmental biotechnology
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Bioresources and Bioprocessing | — | — | — | — | [185](https://cloud.apaper.ai/v1/conferences/packs/bioresources_bioprocessing/2026.jsonl.zst) |
+
+### Industrial biotechnology
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Bioresources and Bioprocessing | — | — | — | — | [185](https://cloud.apaper.ai/v1/conferences/packs/bioresources_bioprocessing/2026.jsonl.zst) |
+
+### Nanotechnology
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Nano-Micro Letters | — | — | — | — | [420](https://cloud.apaper.ai/v1/conferences/packs/nano_micro_letters/2026.jsonl.zst) |
+
+### Basic medicine
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | eLife | — | — | — | — | [987](https://cloud.apaper.ai/v1/conferences/packs/elife/2026.jsonl.zst) |
+
+### Psychology and cognitive sciences
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | PLOS Mental Health | — | — | — | — | [219](https://cloud.apaper.ai/v1/conferences/packs/plos_mental_health/2026.jsonl.zst) |
+
+### Economics and business
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | International Labour Review | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
+| Journal | Review of the History of Economic Thought and Methodology | — | — | — | — | [16](https://cloud.apaper.ai/v1/conferences/packs/rhetm/2026.jsonl.zst) |
+
+### Sociology
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | International Labour Review | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
+| Journal | Sociological Science | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/sociological_science/2026.jsonl.zst) |
 
 </details>
 

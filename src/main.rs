@@ -739,6 +739,7 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         "mathtt",
         "mathit",
         "mathbb",
+        "mathfrak",
         "textrm",
         "texttt",
         "textbf",
@@ -780,6 +781,25 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         output.push_str(command.strip_prefix("sqrt").unwrap_or_default());
         let argument = title_command_argument(characters, index);
         output.push_str(&normalize_title_fragment(&argument));
+        return;
+    }
+
+    if let Some(accent) = match command.as_str() {
+        "bar" | "overline" => Some('\u{0305}'),
+        "hat" => Some('\u{0302}'),
+        _ => None,
+    } {
+        let argument = title_command_argument(characters, index);
+        for character in normalize_title_fragment(&argument).chars() {
+            output.push(character);
+            if !character.is_whitespace() {
+                output.push(accent);
+            }
+        }
+        return;
+    }
+    if command == "to" {
+        output.push('→');
         return;
     }
 
@@ -833,6 +853,8 @@ fn normalize_title_command(characters: &[char], index: &mut usize, output: &mut 
         ("Pi", "Π"),
         ("pi", "π"),
         ("chi", "χ"),
+        ("kappa", "κ"),
+        ("Xi", "Ξ"),
         ("log", "log"),
         ("ln", "ln"),
     ];
@@ -1492,6 +1514,14 @@ mod tests {
         assert_eq!(
             normalize_title_markup(r"\\(\\varepsilon\\)-Optimally"),
             "ε-Optimally"
+        );
+    }
+
+    #[test]
+    fn journal_titles_render_particle_notation() {
+        assert_eq!(
+            normalize_title_markup(r"$\kappa$ and $\hat{p}$ in $p p\to b\bar{b}$"),
+            "κ and p\u{0302} in p p→ bb\u{0305}"
         );
     }
 

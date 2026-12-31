@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "manifest_version": "0.18",
+  "manifest_version": "0.19",
   "dataset": "apaper.conferences",
   "generated_at": "2026-12-31T12:00:00Z",
   "canonical_origin": "https://cloud.apaper.ai",
@@ -1969,6 +1969,96 @@
         "zh-Hans": "艺术（艺术、艺术史、表演艺术与音乐）"
       },
       "display_order": 16
+    },
+    {
+      "id": "oecd:ford:1.4",
+      "code": "1.4",
+      "name": "Chemical sciences",
+      "localized_names": {
+        "en": "Chemical sciences",
+        "zh-Hans": "化学科学"
+      },
+      "display_order": 17
+    },
+    {
+      "id": "oecd:ford:2.5",
+      "code": "2.5",
+      "name": "Materials engineering",
+      "localized_names": {
+        "en": "Materials engineering",
+        "zh-Hans": "材料工程"
+      },
+      "display_order": 18
+    },
+    {
+      "id": "oecd:ford:2.8",
+      "code": "2.8",
+      "name": "Environmental biotechnology",
+      "localized_names": {
+        "en": "Environmental biotechnology",
+        "zh-Hans": "环境生物技术"
+      },
+      "display_order": 19
+    },
+    {
+      "id": "oecd:ford:2.9",
+      "code": "2.9",
+      "name": "Industrial biotechnology",
+      "localized_names": {
+        "en": "Industrial biotechnology",
+        "zh-Hans": "工业生物技术"
+      },
+      "display_order": 20
+    },
+    {
+      "id": "oecd:ford:2.10",
+      "code": "2.10",
+      "name": "Nanotechnology",
+      "localized_names": {
+        "en": "Nanotechnology",
+        "zh-Hans": "纳米技术"
+      },
+      "display_order": 21
+    },
+    {
+      "id": "oecd:ford:3.1",
+      "code": "3.1",
+      "name": "Basic medicine",
+      "localized_names": {
+        "en": "Basic medicine",
+        "zh-Hans": "基础医学"
+      },
+      "display_order": 22
+    },
+    {
+      "id": "oecd:ford:5.1",
+      "code": "5.1",
+      "name": "Psychology and cognitive sciences",
+      "localized_names": {
+        "en": "Psychology and cognitive sciences",
+        "zh-Hans": "心理与认知科学"
+      },
+      "display_order": 23
+    },
+    {
+      "id": "oecd:ford:5.2",
+      "code": "5.2",
+      "name": "Economics and business",
+      "localized_names": {
+        "en": "Economics and business",
+        "zh-Hans": "经济学与商业"
+      },
+      "display_order": 24
+    },
+    {
+      "id": "oecd:ford:5.4",
+      "code": "5.4",
+      "name": "Sociology",
+      "localized_names": {
+        "en": "Sociology",
+        "zh-Hans": "社会学"
+      },
+      "display_order": 25
     }
   ],
   "journals": [
@@ -3093,6 +3183,1677 @@
             "duplicates": 76,
             "completeness": "snapshot_complete",
             "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Hydrology and Earth System Sciences",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1607-7938"
+        ]
+      },
+      "id": "hess",
+      "short_name": "Hydrology and Earth System Sciences",
+      "name": "Hydrology and Earth System Sciences",
+      "localized_names": {
+        "en": "Hydrology and Earth System Sciences",
+        "zh-Hans": "水文学与地球系统科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:2.7"
+      ],
+      "editions": [
+        {
+          "id": "hess:2026",
+          "year": 2026,
+          "paper_count": 357,
+          "state": "published",
+          "pack": {
+            "path": "packs/hess/2026.jsonl.zst",
+            "sha256": "0103bbf1c75d5ef45d913ff656d1e60774ed13b4e6d14094cbb4114c4d81ad8d",
+            "compressed_bytes": 258074,
+            "record_count": 357,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Opinion article",
+              "Education and communication"
+            ],
+            "discovered": 358,
+            "admitted": 357,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 358,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Ocean Science",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1812-0792"
+        ]
+      },
+      "id": "ocean_science",
+      "short_name": "Ocean Science",
+      "name": "Ocean Science",
+      "localized_names": {
+        "en": "Ocean Science",
+        "zh-Hans": "海洋科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "ocean_science:2026",
+          "year": 2026,
+          "paper_count": 184,
+          "state": "published",
+          "pack": {
+            "path": "packs/ocean_science/2026.jsonl.zst",
+            "sha256": "850e0de820159806c33ab7fe96e4097c4e3ada2155c29c69b460dd0fad436c8b",
+            "compressed_bytes": 132264,
+            "record_count": 184,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article"
+            ],
+            "discovered": 184,
+            "admitted": 184,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 184,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Atmospheric Chemistry and Physics",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1680-7324"
+        ]
+      },
+      "id": "acp",
+      "short_name": "Atmospheric Chemistry and Physics",
+      "name": "Atmospheric Chemistry and Physics",
+      "localized_names": {
+        "en": "Atmospheric Chemistry and Physics",
+        "zh-Hans": "大气化学与物理"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.4",
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "acp:2026",
+          "year": 2026,
+          "paper_count": 870,
+          "state": "published",
+          "pack": {
+            "path": "packs/acp/2026.jsonl.zst",
+            "sha256": "1000dd83857b98b968e9a6c63237c5c837dda4cc696f5997428a45869a1cce05",
+            "compressed_bytes": 560996,
+            "record_count": 870,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Measurement report",
+              "ACP Letters",
+              "Opinion article"
+            ],
+            "discovered": 872,
+            "admitted": 870,
+            "excluded": 2,
+            "unresolved": 0,
+            "duplicates": 872,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Biogeosciences",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1726-4189"
+        ]
+      },
+      "id": "bg",
+      "short_name": "Biogeosciences",
+      "name": "Biogeosciences",
+      "localized_names": {
+        "en": "Biogeosciences",
+        "zh-Hans": "生物地球科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:1.6"
+      ],
+      "editions": [
+        {
+          "id": "bg:2026",
+          "year": 2026,
+          "paper_count": 439,
+          "state": "published",
+          "pack": {
+            "path": "packs/bg/2026.jsonl.zst",
+            "sha256": "cb68e04c10c5401399e22ca14bdf8efa6b65a70f502aba7c7fcefc348355d9ac",
+            "compressed_bytes": 334516,
+            "record_count": 439,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Ideas and perspectives",
+              "Reviews and syntheses",
+              "BG Letters"
+            ],
+            "discovered": 440,
+            "admitted": 439,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 440,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Geoscientific Model Development",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1991-9603"
+        ]
+      },
+      "id": "gmd",
+      "short_name": "Geoscientific Model Development",
+      "name": "Geoscientific Model Development",
+      "localized_names": {
+        "en": "Geoscientific Model Development",
+        "zh-Hans": "地球科学模型开发"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "gmd:2026",
+          "year": 2026,
+          "paper_count": 491,
+          "state": "published",
+          "pack": {
+            "path": "packs/gmd/2026.jsonl.zst",
+            "sha256": "9387073c0653201cf9ac8b494a4aec7256bf1d9a1632632c8c3c458310e3fa84",
+            "compressed_bytes": 352755,
+            "record_count": 491,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Methods for assessment of models",
+              "Review and perspective paper"
+            ],
+            "discovered": 491,
+            "admitted": 491,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 491,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "The Cryosphere",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1994-0424"
+        ]
+      },
+      "id": "cryosphere",
+      "short_name": "The Cryosphere",
+      "name": "The Cryosphere",
+      "localized_names": {
+        "en": "The Cryosphere",
+        "zh-Hans": "冰冻圈"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "cryosphere:2026",
+          "year": 2026,
+          "paper_count": 356,
+          "state": "published",
+          "pack": {
+            "path": "packs/cryosphere/2026.jsonl.zst",
+            "sha256": "3b53bbe00ec20e6293b6b879495e38e4413c9f594a4eb5352ed4c78c42b3e00c",
+            "compressed_bytes": 243094,
+            "record_count": 356,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article"
+            ],
+            "discovered": 356,
+            "admitted": 356,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 356,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Weather and Climate Dynamics",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2698-4016"
+        ]
+      },
+      "id": "wcd",
+      "short_name": "Weather and Climate Dynamics",
+      "name": "Weather and Climate Dynamics",
+      "localized_names": {
+        "en": "Weather and Climate Dynamics",
+        "zh-Hans": "天气与气候动力学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "wcd:2026",
+          "year": 2026,
+          "paper_count": 123,
+          "state": "published",
+          "pack": {
+            "path": "packs/wcd/2026.jsonl.zst",
+            "sha256": "6ca03bde6e185d8f05ac54fcb5f419cc5c3a5287a5c98c53b39242f9ed4ce356",
+            "compressed_bytes": 87885,
+            "record_count": 123,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "WCD Ideas"
+            ],
+            "discovered": 123,
+            "admitted": 123,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 123,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Atmospheric Measurement Techniques",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1867-8548"
+        ]
+      },
+      "id": "amt",
+      "short_name": "Atmospheric Measurement Techniques",
+      "name": "Atmospheric Measurement Techniques",
+      "localized_names": {
+        "en": "Atmospheric Measurement Techniques",
+        "zh-Hans": "大气测量技术"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:2.2"
+      ],
+      "editions": [
+        {
+          "id": "amt:2026",
+          "year": 2026,
+          "paper_count": 417,
+          "state": "published",
+          "pack": {
+            "path": "packs/amt/2026.jsonl.zst",
+            "sha256": "b95aa7cc95e2708c119bff92985146fbee8bf1209bf282fa1f28a395678b0b64",
+            "compressed_bytes": 310766,
+            "record_count": 417,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article"
+            ],
+            "discovered": 419,
+            "admitted": 417,
+            "excluded": 2,
+            "unresolved": 0,
+            "duplicates": 419,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Solid Earth",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1869-9529"
+        ]
+      },
+      "id": "se",
+      "short_name": "Solid Earth",
+      "name": "Solid Earth",
+      "localized_names": {
+        "en": "Solid Earth",
+        "zh-Hans": "固体地球"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "se:2026",
+          "year": 2026,
+          "paper_count": 65,
+          "state": "published",
+          "pack": {
+            "path": "packs/se/2026.jsonl.zst",
+            "sha256": "5d8f941f3858fb23a83cc61563104b5b7f6ed19c7d3bb8a8e977ec49c4addc01",
+            "compressed_bytes": 52010,
+            "record_count": 65,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Method article",
+              "Short communication"
+            ],
+            "discovered": 65,
+            "admitted": 65,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 65,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Natural Hazards and Earth System Sciences",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1684-9981"
+        ]
+      },
+      "id": "nhess",
+      "short_name": "Natural Hazards and Earth System Sciences",
+      "name": "Natural Hazards and Earth System Sciences",
+      "localized_names": {
+        "en": "Natural Hazards and Earth System Sciences",
+        "zh-Hans": "自然灾害与地球系统科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:2.7"
+      ],
+      "editions": [
+        {
+          "id": "nhess:2026",
+          "year": 2026,
+          "paper_count": 309,
+          "state": "published",
+          "pack": {
+            "path": "packs/nhess/2026.jsonl.zst",
+            "sha256": "9106bad4b7f38cbf91a83f7da0200b7d8a47324c4d53e037b46a2448c0127c91",
+            "compressed_bytes": 211296,
+            "record_count": 309,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Technical note",
+              "Brief communication",
+              "Opinion",
+              "Perspective",
+              "Methods and protocols",
+              "Model description paper",
+              "Model evaluation paper",
+              "Development and technical paper",
+              "Model experiment description paper",
+              "Model assessment methods",
+              "Data paper",
+              "Research and development article",
+              "Debate",
+              "HESS Opinion",
+              "HESS Hydrology Letters",
+              "Special issue article",
+              "Invited perspectives"
+            ],
+            "discovered": 309,
+            "admitted": 309,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 309,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "International Labour Review",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "1564-913X"
+        ]
+      },
+      "id": "international_labour_review",
+      "short_name": "International Labour Review",
+      "name": "International Labour Review",
+      "localized_names": {
+        "en": "International Labour Review",
+        "zh-Hans": "国际劳工评论"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.2",
+        "oecd:ford:5.4"
+      ],
+      "editions": [
+        {
+          "id": "international_labour_review:2026",
+          "year": 2026,
+          "paper_count": 27,
+          "state": "published",
+          "pack": {
+            "path": "packs/international_labour_review/2026.jsonl.zst",
+            "sha256": "1103b5b34bc7c77ca129c7a2b4735eb88bac7773b7a3b30fc2fca8d8bf63979b",
+            "compressed_bytes": 12827,
+            "record_count": 27,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 35,
+            "admitted": 27,
+            "excluded": 8,
+            "unresolved": 0,
+            "duplicates": 35,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Review of the History of Economic Thought and Methodology",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "3049-9542"
+        ]
+      },
+      "id": "rhetm",
+      "short_name": "Review of the History of Economic Thought and Methodology",
+      "name": "Review of the History of Economic Thought and Methodology",
+      "localized_names": {
+        "en": "Review of the History of Economic Thought and Methodology",
+        "zh-Hans": "经济思想史与方法论评论"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.2",
+        "oecd:ford:6.1"
+      ],
+      "editions": [
+        {
+          "id": "rhetm:2026",
+          "year": 2026,
+          "paper_count": 16,
+          "state": "published",
+          "pack": {
+            "path": "packs/rhetm/2026.jsonl.zst",
+            "sha256": "e1e68f299a5aea33676b53abff3a6ee4671885542b9f3fc115ebbd61a12cc948",
+            "compressed_bytes": 9503,
+            "record_count": 16,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 35,
+            "admitted": 16,
+            "excluded": 19,
+            "unresolved": 0,
+            "duplicates": 35,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Sociological Science",
+        "publisher": "Society for Sociological Science",
+        "issns": [
+          "2330-6696"
+        ]
+      },
+      "id": "sociological_science",
+      "short_name": "Sociological Science",
+      "name": "Sociological Science",
+      "localized_names": {
+        "en": "Sociological Science",
+        "zh-Hans": "社会学科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:5.4"
+      ],
+      "editions": [
+        {
+          "id": "sociological_science:2026",
+          "year": 2026,
+          "paper_count": 52,
+          "state": "published",
+          "pack": {
+            "path": "packs/sociological_science/2026.jsonl.zst",
+            "sha256": "015e6d88720ef29af8de3aab4510dfe4295de984acd57d0435434c9c04bbfae8",
+            "compressed_bytes": 30001,
+            "record_count": 52,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "research-article",
+              "review-article"
+            ],
+            "discovered": 54,
+            "admitted": 52,
+            "excluded": 2,
+            "unresolved": 0,
+            "duplicates": 54,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "1755-1560"
+        ]
+      },
+      "id": "nineteen",
+      "short_name": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+      "name": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+      "localized_names": {
+        "en": "19: Interdisciplinary Studies in the Long Nineteenth Century",
+        "zh-Hans": "19：漫长十九世纪跨学科研究"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.1",
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "nineteen:2026",
+          "year": 2026,
+          "paper_count": 13,
+          "state": "published",
+          "pack": {
+            "path": "packs/nineteen/2026.jsonl.zst",
+            "sha256": "e67f90bf7cb7650a233e591a4cfaef0327331a93066de5d81c0bc4a9a4939356",
+            "compressed_bytes": 8639,
+            "record_count": 13,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 19,
+            "admitted": 13,
+            "excluded": 6,
+            "unresolved": 0,
+            "duplicates": 19,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Orbit: A Journal of American Literature",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "2398-6786"
+        ]
+      },
+      "id": "orbit",
+      "short_name": "Orbit: A Journal of American Literature",
+      "name": "Orbit: A Journal of American Literature",
+      "localized_names": {
+        "en": "Orbit: A Journal of American Literature",
+        "zh-Hans": "轨道：美国文学期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "orbit:2026",
+          "year": 2026,
+          "paper_count": 18,
+          "state": "published",
+          "pack": {
+            "path": "packs/orbit/2026.jsonl.zst",
+            "sha256": "3dfdcc47c23667bce658f5d8098a9997ee640bdbcfe64c008c98c34879962c2f",
+            "compressed_bytes": 7835,
+            "record_count": 18,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 22,
+            "admitted": 18,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 22,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "C21 Literature: Journal of 21st-Century Writings",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "2045-5224"
+        ]
+      },
+      "id": "c21_literature",
+      "short_name": "C21 Literature: Journal of 21st-Century Writings",
+      "name": "C21 Literature: Journal of 21st-Century Writings",
+      "localized_names": {
+        "en": "C21 Literature: Journal of 21st-Century Writings",
+        "zh-Hans": "C21 文学：二十一世纪写作期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "c21_literature:2026",
+          "year": 2026,
+          "paper_count": 22,
+          "state": "published",
+          "pack": {
+            "path": "packs/c21_literature/2026.jsonl.zst",
+            "sha256": "1aaaa95ac0383394cb28c6cd254f2430e90aab6c2e6e76dc1335f714ead57f98",
+            "compressed_bytes": 15238,
+            "record_count": 22,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 36,
+            "admitted": 22,
+            "excluded": 14,
+            "unresolved": 0,
+            "duplicates": 36,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "The Comics Grid: Journal of Comics Scholarship",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "2048-0792"
+        ]
+      },
+      "id": "comics_grid",
+      "short_name": "The Comics Grid: Journal of Comics Scholarship",
+      "name": "The Comics Grid: Journal of Comics Scholarship",
+      "localized_names": {
+        "en": "The Comics Grid: Journal of Comics Scholarship",
+        "zh-Hans": "漫画网格：漫画研究期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.2",
+        "oecd:ford:6.4"
+      ],
+      "editions": [
+        {
+          "id": "comics_grid:2026",
+          "year": 2026,
+          "paper_count": 13,
+          "state": "published",
+          "pack": {
+            "path": "packs/comics_grid/2026.jsonl.zst",
+            "sha256": "d34544cad7eb4117906ad575a16fe4f9941709c4b910f8716ffec4a6fa738a10",
+            "compressed_bytes": 7770,
+            "record_count": 13,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Original Research",
+              "Article",
+              "Review Article",
+              "Research",
+              "Interview",
+              "Research Paper",
+              "research-article",
+              "review-article",
+              "research",
+              "article",
+              "data-paper",
+              "review-essay"
+            ],
+            "discovered": 21,
+            "admitted": 13,
+            "excluded": 8,
+            "unresolved": 0,
+            "duplicates": 21,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Quantum",
+        "publisher": "Verein zur Förderung des Open Access Publizierens in den Quantenwissenschaften",
+        "issns": [
+          "2521-327X"
+        ]
+      },
+      "id": "quantum",
+      "short_name": "Quantum",
+      "name": "Quantum",
+      "localized_names": {
+        "en": "Quantum",
+        "zh-Hans": "量子"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.3"
+      ],
+      "editions": [
+        {
+          "id": "quantum:2026",
+          "year": 2026,
+          "paper_count": 358,
+          "state": "published",
+          "pack": {
+            "path": "packs/quantum/2026.jsonl.zst",
+            "sha256": "dbad88f1a28ff27c2cf56d0b435d4b1dc0d86f7a545ba29a049c43071fcfd1ed",
+            "compressed_bytes": 169267,
+            "record_count": 358,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "paper"
+            ],
+            "discovered": 358,
+            "admitted": 358,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 358,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "SciPost Physics Proceedings",
+        "publisher": "SciPost",
+        "issns": [
+          "2666-4003"
+        ]
+      },
+      "id": "scipost_physics_proc",
+      "short_name": "SciPost Physics Proceedings",
+      "name": "SciPost Physics Proceedings",
+      "localized_names": {
+        "en": "SciPost Physics Proceedings",
+        "zh-Hans": "SciPost 物理学会议论文集"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.3"
+      ],
+      "editions": [
+        {
+          "id": "scipost_physics_proc:2026",
+          "year": 2026,
+          "paper_count": 29,
+          "state": "published",
+          "pack": {
+            "path": "packs/scipost_physics_proc/2026.jsonl.zst",
+            "sha256": "7941bf651063db174ed1315a8896a7cfb830629450b5a92f6654eb33099d30cb",
+            "compressed_bytes": 9461,
+            "record_count": 29,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Proceedings article"
+            ],
+            "discovered": 30,
+            "admitted": 29,
+            "excluded": 1,
+            "unresolved": 0,
+            "duplicates": 30,
+            "completeness": "snapshot_complete",
+            "identity_basis": "SciPost publications API and publisher-deposited Crossref works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Nano-Micro Letters",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2150-5551"
+        ]
+      },
+      "id": "nano_micro_letters",
+      "short_name": "Nano-Micro Letters",
+      "name": "Nano-Micro Letters",
+      "localized_names": {
+        "en": "Nano-Micro Letters",
+        "zh-Hans": "纳微快报"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.5",
+        "oecd:ford:2.10"
+      ],
+      "editions": [
+        {
+          "id": "nano_micro_letters:2026",
+          "year": 2026,
+          "paper_count": 420,
+          "state": "published",
+          "pack": {
+            "path": "packs/nano_micro_letters/2026.jsonl.zst",
+            "sha256": "1d49b22773e2cf5c728d4adc33220fed9bfe96a8db09bc271223f91a90592ed4",
+            "compressed_bytes": 239487,
+            "record_count": 420,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "Research Article",
+              "Review Article",
+              "Article",
+              "Review",
+              "Research"
+            ],
+            "discovered": 431,
+            "admitted": 420,
+            "excluded": 11,
+            "unresolved": 0,
+            "duplicates": 431,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Progress in Earth and Planetary Science",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2197-4284"
+        ]
+      },
+      "id": "progress_earth_planetary_science",
+      "short_name": "Progress in Earth and Planetary Science",
+      "name": "Progress in Earth and Planetary Science",
+      "localized_names": {
+        "en": "Progress in Earth and Planetary Science",
+        "zh-Hans": "地球与行星科学进展"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "progress_earth_planetary_science:2026",
+          "year": 2026,
+          "paper_count": 81,
+          "state": "published",
+          "pack": {
+            "path": "packs/progress_earth_planetary_science/2026.jsonl.zst",
+            "sha256": "7a08d9e35d79819293002f852d71e556add7da80d9d53fde6f2a02ae1fb4bc0c",
+            "compressed_bytes": 63731,
+            "record_count": 81,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Methodology",
+              "Paper with full data attached"
+            ],
+            "discovered": 85,
+            "admitted": 81,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 85,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Bioresources and Bioprocessing",
+        "publisher": "Springer Nature",
+        "issns": [
+          "2197-4365"
+        ]
+      },
+      "id": "bioresources_bioprocessing",
+      "short_name": "Bioresources and Bioprocessing",
+      "name": "Bioresources and Bioprocessing",
+      "localized_names": {
+        "en": "Bioresources and Bioprocessing",
+        "zh-Hans": "生物资源与生物加工"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:2.8",
+        "oecd:ford:2.9"
+      ],
+      "editions": [
+        {
+          "id": "bioresources_bioprocessing:2026",
+          "year": 2026,
+          "paper_count": 185,
+          "state": "published",
+          "pack": {
+            "path": "packs/bioresources_bioprocessing/2026.jsonl.zst",
+            "sha256": "02945b9f2f517f58e36a3eeaf195cbf46b8d8e88068f87118956adf6673d27c9",
+            "compressed_bytes": 132446,
+            "record_count": 185,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "OriginalPaper",
+              "ReviewPaper",
+              "BriefCommunication",
+              "Research Article",
+              "Research",
+              "Original Research",
+              "Original Article",
+              "Article",
+              "Review",
+              "Review Article",
+              "Short Communication",
+              "Technical Report",
+              "Letter",
+              "Short report"
+            ],
+            "discovered": 189,
+            "admitted": 185,
+            "excluded": 4,
+            "unresolved": 0,
+            "duplicates": 189,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "eLife",
+        "publisher": "eLife Sciences Publications, Ltd",
+        "issns": [
+          "2050-084X"
+        ]
+      },
+      "id": "elife",
+      "short_name": "eLife",
+      "name": "eLife",
+      "localized_names": {
+        "en": "eLife",
+        "zh-Hans": "eLife 生命科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.6",
+        "oecd:ford:3.1"
+      ],
+      "editions": [
+        {
+          "id": "elife:2026",
+          "year": 2026,
+          "paper_count": 987,
+          "state": "published",
+          "pack": {
+            "path": "packs/elife/2026.jsonl.zst",
+            "sha256": "879b7eace49c2c859c49dff7ff35de1f570fbc8c52971682192a664d8046dfc6",
+            "compressed_bytes": 593976,
+            "record_count": 987,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "research-article",
+              "review-article",
+              "brief-report",
+              "methods-article"
+            ],
+            "discovered": 2061,
+            "admitted": 987,
+            "excluded": 1074,
+            "unresolved": 0,
+            "duplicates": 2061,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Computational Biology",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "1553-7358"
+        ]
+      },
+      "id": "plos_comp_biology",
+      "short_name": "PLOS Computational Biology",
+      "name": "PLOS Computational Biology",
+      "localized_names": {
+        "en": "PLOS Computational Biology",
+        "zh-Hans": "PLOS 计算生物学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.2",
+        "oecd:ford:1.6"
+      ],
+      "editions": [
+        {
+          "id": "plos_comp_biology:2026",
+          "year": 2026,
+          "paper_count": 882,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_comp_biology/2026.jsonl.zst",
+            "sha256": "1c92bef6a799839e119dbe28e4fcb9abba502b2c258d31cde5056f1d268cfa50",
+            "compressed_bytes": 810276,
+            "record_count": 882,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 989,
+            "admitted": 882,
+            "excluded": 107,
+            "unresolved": 0,
+            "duplicates": 978,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Pathogens",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "1553-7374"
+        ]
+      },
+      "id": "plos_pathogens",
+      "short_name": "PLOS Pathogens",
+      "name": "PLOS Pathogens",
+      "localized_names": {
+        "en": "PLOS Pathogens",
+        "zh-Hans": "PLOS 病原体"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.6",
+        "oecd:ford:3.3"
+      ],
+      "editions": [
+        {
+          "id": "plos_pathogens:2026",
+          "year": 2026,
+          "paper_count": 736,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_pathogens/2026.jsonl.zst",
+            "sha256": "75aef225670c6b49acd766f8964fc42b8f15de3c3e54eddc87e5a0cec34c9644",
+            "compressed_bytes": 676184,
+            "record_count": 736,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 891,
+            "admitted": 736,
+            "excluded": 155,
+            "unresolved": 0,
+            "duplicates": 879,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "PLOS Mental Health",
+        "publisher": "Public Library of Science",
+        "issns": [
+          "2837-8156"
+        ]
+      },
+      "id": "plos_mental_health",
+      "short_name": "PLOS Mental Health",
+      "name": "PLOS Mental Health",
+      "localized_names": {
+        "en": "PLOS Mental Health",
+        "zh-Hans": "PLOS 心理健康"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:3.3",
+        "oecd:ford:5.1"
+      ],
+      "editions": [
+        {
+          "id": "plos_mental_health:2026",
+          "year": 2026,
+          "paper_count": 219,
+          "state": "published",
+          "pack": {
+            "path": "packs/plos_mental_health/2026.jsonl.zst",
+            "sha256": "b94731dd23eef01ba7f3989e0db51e7cb0a85c227baf4448ab154f78d3addc74",
+            "compressed_bytes": 158318,
+            "record_count": 219,
+            "pack_version": "0.19"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research Article",
+              "Review",
+              "Systematic Review",
+              "Methods and Resources",
+              "Short Reports",
+              "Short Report",
+              "Clinical Trial",
+              "Registered Report",
+              "Study Protocol",
+              "Lab Protocol",
+              "Methods",
+              "Software",
+              "Research Methodology"
+            ],
+            "discovered": 265,
+            "admitted": 219,
+            "excluded": 46,
+            "unresolved": 0,
+            "duplicates": 265,
+            "completeness": "snapshot_complete",
+            "identity_basis": "PLOS publisher Solr index"
           }
         }
       ]

@@ -18,15 +18,17 @@ PUBLISHER_ARTICLE_TYPE={
     'copernicus': r'class="ms-type[^>]*>.*?class="col-auto"[^>]*>(.*?)</div>',
     'aps': r'class="[^"]*(?:article-type-label|article-tag)[^"]*"[^>]*>(.*?)</[^>]+>',
     'rsc': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
-    'iop': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
+    'iop': r'class="[^"]*wd-jnl-art-sur-title[^"]*"[^>]*>(.*?)</span>',
     'springeropen': r'<(?:li|span)[^>]*class="[^"]*c-article-identifiers__type[^"]*"[^>]*>(.*?)</(?:li|span)>',
     'olh': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
+    'quantum': r'<article[^>]+class="[^"]*\btype-(paper)\b',
+    'scholastica': None,
     'econometric_society': None,
     'diamond_oa': None,
 }
 
 
-def janeway_article_xml(parser,landing,doi,raw):
+def janeway_article_xml(parser,landing,doi,raw,excluded_sections):
     url=parser.meta.get('citation_xml_url','')
     parsed=urlsplit(url)
     if parsed.scheme!='https' or parsed.hostname!=urlsplit(landing).hostname or not re.fullmatch(r'/article/id/[0-9]+/download/xml/',parsed.path):
@@ -40,7 +42,9 @@ def janeway_article_xml(parser,landing,doi,raw):
         raise ValueError('publisher JATS DOI mismatch')
     abstract=metadata.find('abstract')
     licenses=[license.get('{http://www.w3.org/1999/xlink}href') for license in metadata.findall('./permissions/license')]
-    return article.get('article-type',''),text(''.join(abstract.itertext())) if abstract is not None else '',[url for url in licenses if url]
+    section=metadata.findtext('./article-categories/subj-group/subject')
+    native=section if section in excluded_sections else article.get('article-type','')
+    return native,text(''.join(abstract.itertext())) if abstract is not None else '',[url for url in licenses if url]
 
 
 def publisher_journal_fields(adapter,c,doi,landing,r,raw):
@@ -53,14 +57,23 @@ def publisher_journal_fields(adapter,c,doi,landing,r,raw):
     identity=identity.lower().removeprefix('https://doi.org/').removeprefix('doi:')
     if identity!=doi or '</html>' not in page.lower():
         raise ValueError('publisher article page incomplete or DOI mismatch')
+    if adapter=='olh' and parser.meta.get('dc.description','').startswith('This is an accepted article with a DOI pre-assigned that is not yet published.'):
+        return 'Accepted manuscript (unpublished)',None,'',[],''
+    if adapter=='olh' and parser.meta.get('citation_title','').casefold().startswith('[retracted]'):
+        return 'Retracted article',None,'',[],''
     native=parser.meta.get('citation_article_type') or parser.meta.get('dc.type') or ''
     selector=PUBLISHER_ARTICLE_TYPE[adapter]
     match=re.search(selector,page,re.S|re.I) if selector else None
     if match and text(match[1]):
         native=text(match[1])
-    publisher_abstract=text(parser.meta.get('citation_abstract',''))
+    publisher_abstract=text(parser.meta.get('citation_abstract') or parser.meta.get('dc.description',''))
+    if adapter=='scholastica':
+        native=parser.meta.get('dc.type.articletype','')
+        if parser.meta.get('dc.rights'):
+            parser.licenses.append(parser.meta['dc.rights'])
     if adapter=='olh' and parser.meta.get('citation_xml_url'):
-        native,publisher_abstract,licenses=janeway_article_xml(parser,landing,doi,raw)
+        native,xml_abstract,licenses=janeway_article_xml(parser,landing,doi,raw,c.get('excluded_sections',[]))
+        publisher_abstract=xml_abstract or publisher_abstract
         parser.licenses.extend(licenses)
     if not publisher_abstract and adapter in ('nature','springeropen'):
         section=re.search(r'<div[^>]+id="(?:Abs1|abstract)-content"[^>]*>(.*?)</div>',page,re.S|re.I)
@@ -77,7 +90,64 @@ def publisher_journal_fields(adapter,c,doi,landing,r,raw):
         if parsed.scheme=='https' and not parsed.username and not parsed.password and parsed.port is None and pattern and re.fullmatch(pattern,parsed.path):
             pdf=url
             break
-    return native,pdf,publisher_abstract,parser.licenses
+    article_date=parser.meta.get('citation_online_date') or parser.meta.get('dc.date.issued') or parser.meta.get('citation_publication_date','')
+    article_date=article_date.replace('/','-')
+    return native,pdf,publisher_abstract,parser.licenses,article_date
+
+
+def elife_journal_fields(doi,record,raw):
+    article_id=doi.removeprefix('10.7554/elife.')
+    if not re.fullmatch(r'[0-9]+',article_id):
+        raise ValueError('unexpected eLife article DOI')
+    prefix=f'https://cdn.elifesciences.org/articles/{article_id}/elife-{article_id}-v'
+    xml=next((link['URL'] for link in record.get('link',[]) if link.get('content-version')=='vor'
+              and re.fullmatch(re.escape(prefix)+r'[0-9]+[.]xml',link['URL'])),None)
+    if not xml:
+        raise ValueError('eLife version-of-record JATS deposit is missing')
+    try:
+        article=ElementTree.fromstring(acquire(xml,raw))
+    except ElementTree.ParseError as error:
+        raise ValueError('invalid eLife JATS') from error
+    meta=article.find('./front/article-meta')
+    if meta is None or (meta.findtext("./article-id[@pub-id-type='doi']") or '').strip().lower()!=doi:
+        raise ValueError('eLife JATS DOI mismatch')
+    abstract=meta.find('abstract')
+    licenses=[node.get('{http://www.w3.org/1999/xlink}href') for node in meta.findall('./permissions/license')]
+    pdf=xml.removesuffix('.xml')+'.pdf'
+    if not any(link['URL']==pdf and link.get('content-version')=='vor' for link in record.get('link',[])):
+        pdf=None
+    return article.get('article-type',''),pdf,text(''.join(abstract.itertext())) if abstract is not None else '',[url for url in licenses if url],xml
+
+
+def scipost_publications(c,year,cutoff,raw):
+    base='https://scipost.org/api/publications/'
+    items={}; pages=[]; total=None; previous_date='9999-12-31'
+    for offset in range(0,25000,500):
+        url=base+'?'+urlencode({'format':'json','limit':500,'offset':offset})
+        response=json.loads(acquire(url,raw)); batch=response['results']
+        if total is None:
+            total=response['count']
+        if total!=response['count'] or len(batch)!=min(500,total-offset):
+            raise ValueError('SciPost publications pagination changed or ended prematurely')
+        pages.append({'url':url,'count':len(batch),'total':total})
+        for article in batch:
+            published=article['publication_date']
+            if published>previous_date:
+                raise ValueError('SciPost publications are out of date order')
+            previous_date=published
+            if published<f'{year}-01-01':
+                return items,pages
+            if published>cutoff[:10] or article['doi_label'].split('.',1)[0]!=c['slug']:
+                continue
+            doi=article['doi'].lower()
+            if doi in items or ('10.21468/'+article['doi_label']).lower()!=doi:
+                raise ValueError('invalid or duplicate SciPost publication DOI')
+            if not re.fullmatch('/'+re.escape(c['slug'])+r'(?:[.][0-9]+){2,3}',article['url']):
+                raise ValueError('unexpected SciPost article path')
+            items[doi]=dict(article,provenance=url)
+        if offset+len(batch)==total:
+            return items,pages
+    raise ValueError('SciPost publications pagination bound exceeded')
 
 class Metadata(HTMLParser):
     def __init__(self): super().__init__(); self.meta={}; self.licenses=[]
@@ -216,16 +286,23 @@ def plos(c,year,cutoff,raw):
             items[item['id'].lower()]=item
     raise ValueError('publisher pagination bound exceeded')
 
-def normalize(doi,r,p,c,source,year,cutoff,raw):
+def normalize(doi,r,p,c,source,year,cutoff,raw,publication=None):
     adapter=c['adapter']
     online=date(r.get('published-online'));issue=date(r.get('published-print'));published=p['publication_date'][:10] if p else online or date(r.get('issued'))
-    if not published or not f'{year}-01-01'<=published<=cutoff[:10]:return None,'excluded','outside_canonical_publication_period'
+    needs_publisher_date=adapter in PUBLISHER_ARTICLE_TYPE and len(published or '')<10
+    if not needs_publisher_date and (not published or not f'{year}-01-01'<=published<=cutoff[:10]):return None,'excluded','outside_canonical_publication_period'
     if not p and r.get('created',{}).get('date-time','')>cutoff:
         return None,'excluded','first_doi_deposit_after_snapshot_cutoff'
     title=text((r.get('title') or [''])[0]);abstract=text(' '.join(p.get('abstract',[]))) if p else text(r.get('abstract',''))
     native=p['article_type'] if p else r.get('type','')
+    if not p and native in ('journal-issue','journal-volume','journal'):
+        return None,'excluded','publisher_deposit_type: '+native
     publisher_licenses=[]
+    article_provenance=[]
     landing=r.get('resource',{}).get('primary',{}).get('URL') or r['URL'];pdf=None
+    update_types=('correction','retraction','withdrawal','expression_of_concern','erratum')
+    if any(x.get('type') in update_types for x in r.get('update-to',[])) or r.get('relation',{}).get('is-retracted-by'):
+        return None,'excluded','publication_update_or_retraction_relation'
     if adapter=='cambridge':
         try:
             b=acquire(landing,raw);page=b.decode('utf-8');parser=Metadata();parser.feed(page)
@@ -240,18 +317,44 @@ def normalize(doi,r,p,c,source,year,cutoff,raw):
         pdf=f'https://journals.plos.org/{c["slug"]}/article/file?id={doi}&type=printable'
     elif adapter=='oup':
         pdf=next((a['URL'] for a in r.get('link',[]) if a.get('content-version') in ('vor',None) and a.get('content-type')=='application/pdf' and a['URL'].startswith('https://academic.oup.com/') and '/article-pdf/' in a['URL']),None)
+    elif adapter=='elife':
+        try:
+            native,pdf,publisher_abstract,publisher_licenses,xml=elife_journal_fields(doi,r,raw)
+            abstract=publisher_abstract or abstract
+            article_provenance.append(xml)
+            landing='https://elifesciences.org/articles/'+doi.removeprefix('10.7554/elife.')
+        except (RuntimeError,ValueError) as error:
+            return None,'unresolved','publisher_jats_acquisition: '+str(error)
+    elif adapter=='scipost':
+        if not publication:
+            return None,'unresolved','article_absent_from_scipost_publications'
+        native=c['types'][0]
+        published=publication['publication_date']
+        abstract=text(publication['abstract'])
+        landing='https://scipost.org'+publication['url']
+        pdf=landing+'/pdf'
+        if publication['cc_license']=='CC BY 4.0':
+            publisher_licenses=['https://creativecommons.org/licenses/by/4.0/']
+        article_provenance.append(publication['provenance'])
     elif adapter in PUBLISHER_ARTICLE_TYPE:
         try:
-            native,pdf,publisher_abstract,publisher_licenses=publisher_journal_fields(adapter,c,doi,landing,r,raw)
+            if adapter=='springeropen' and urlsplit(landing).hostname=='link.springer.com' and urlsplit(landing).path.lower()=='/'+doi:
+                landing='https://link.springer.com/article/'+doi
+            native,pdf,publisher_abstract,publisher_licenses,publisher_date=publisher_journal_fields(adapter,c,doi,landing,r,raw)
             abstract=publisher_abstract or abstract
         except (RuntimeError,UnicodeError,ValueError) as error:
             return None,'unresolved','publisher_page_acquisition: '+str(error)
     else:
         raise ValueError(f'unsupported journal adapter {adapter}')
     if native.casefold() not in {item.casefold() for item in c['types']} or re.match(r'(?i)^(correction|retraction|expression of concern|erratum|editorial|corrigendum)',title):return None,'excluded','publisher_article_type: '+native
-    if any(x.get('type') in ['correction','retraction','withdrawal','expression_of_concern','erratum'] for x in r.get('update-to',[])) or r.get('relation',{}).get('is-retracted-by'):return None,'excluded','publication_update_or_retraction_relation'
+    if needs_publisher_date:
+        if not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}',publisher_date):
+            return None,'unresolved','missing_exact_publisher_publication_date'
+        published=publisher_date
+        if not f'{year}-01-01'<=published<=cutoff[:10]:
+            return None,'excluded','outside_canonical_publication_period'
     licenses=[l['URL'].replace('http://creativecommons.org/','https://creativecommons.org/') for l in r.get('license',[]) if (date(l.get('start')) or '0000')<=cutoff[:10] and l.get('content-version','unspecified') in ('vor','unspecified')]
-    if not licenses:
+    if adapter in ('elife','scipost') or not licenses:
         licenses=[u.replace('http://creativecommons.org/','https://creativecommons.org/') for u in publisher_licenses]
     license=next((l.rstrip('/')+'/' for l in licenses if re.fullmatch(r'https://creativecommons\.org/(?:licenses/by/(?:3\.0/igo|[1-4]\.0)|publicdomain/zero/1\.0)/?',l)),None)
     if not license and p:
@@ -266,7 +369,7 @@ def normalize(doi,r,p,c,source,year,cutoff,raw):
         return None,'unresolved','missing_effective_abstract_reuse_license'
     authors=[' '.join(filter(None,[a.get('given'),a.get('family')])) or a.get('name','') for a in r.get('author',[])]
     if not abstract or not title or not authors or any(not a for a in authors):return None,'unresolved','missing_abstract_title_or_ordered_authors'
-    journal={'title':c['title'],'publisher':c['publisher'],'issns':[c['issn']], 'article_type':native,'volume':r.get('volume'),'issue':r.get('issue'),'article_number':r.get('article-number'),'pages':r.get('page'),'provenance_urls':['https://api.crossref.org/works/'+doi,landing],'online_published_at':online,'issue_published_at':issue,'license_url':license,'publication_updates':[{'doi':u['DOI'].lower(),'update_type':u['type'],'published_at':date(u.get('updated'))} for u in r.get('update-to',[])]}
+    journal={'title':c['title'],'publisher':c['publisher'],'issns':[c['issn']], 'article_type':native,'volume':r.get('volume'),'issue':r.get('issue'),'article_number':r.get('article-number'),'pages':r.get('page'),'provenance_urls':['https://api.crossref.org/works/'+doi,landing,*article_provenance],'online_published_at':online,'issue_published_at':issue,'license_url':license,'publication_updates':[{'doi':u['DOI'].lower(),'update_type':u['type'],'published_at':date(u.get('updated'))} for u in r.get('update-to',[])]}
     return {'schema_version':1,'source_kind':'journal','journal':journal,'id':doi,'venue_id':source,'edition_id':f'{source}:{year}','year':year,'title':title,'authors':authors,'abstract':abstract,'landing_url':landing,'pdf_url':pdf,'doi':doi,'categories':[],'published_at':published,'updated_at':published,'acceptance_status':'published','provenance_url':'https://api.crossref.org/works/'+doi,'metadata_channel':'publisher-crossref'+('-plos-api' if p else '-cambridge-page' if adapter=='cambridge' else '-'+adapter+'-page' if adapter in PUBLISHER_ARTICLE_TYPE else '')},'admitted','licensed_published_article'
 
 def main():
@@ -279,12 +382,15 @@ def collect(source,c,year,cutoff,output):
     output.mkdir(parents=True,exist_ok=True);raw=output/'raw';raw.mkdir(exist_ok=True)
     records,pages,dups=crossref(c,year,cutoff,raw)
     publisher,ppages=plos(c,year,cutoff,raw) if c['adapter']=='plos' else ({},[])
-    ids=sorted(set(publisher) if publisher else records);out=[];audit=[]
+    scipost,spages=scipost_publications(c,year,cutoff,raw) if c['adapter']=='scipost' else ({},[])
+    ids=sorted(set(publisher) if publisher else records.keys()|scipost.keys());out=[];audit=[]
     def one(doi):
+        if c['adapter']=='elife' and re.fullmatch(r'10[.]7554/elife[.][0-9]+[.][0-9]+',doi) and doi.rsplit('.',1)[0] in records:
+            return doi,None,'excluded','version_doi_of_enumerated_article'
         if publisher.get(doi,{}).get('article_type') not in c['types'] and publisher:
             return doi,None,'excluded','publisher_article_type: '+publisher[doi].get('article_type','unknown')
         if doi not in records:return doi,None,'unresolved','publisher_identity_absent_from_deposit'
-        record,status,reason=normalize(doi,records[doi],publisher.get(doi),c,source,year,cutoff,raw)
+        record,status,reason=normalize(doi,records[doi],publisher.get(doi),c,source,year,cutoff,raw,scipost.get(doi))
         return doi,record,status,reason
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for doi,record,status,reason in pool.map(one,ids):
@@ -298,8 +404,9 @@ def collect(source,c,year,cutoff,output):
             check = checks.get(record['id'])
             if check and check['url'] == record['pdf_url'] and check['status'] != 'verified': record['pdf_url'] = None
     counts={k:sum(x['status']==k for x in audit) for k in ['admitted','excluded','unresolved']}
-    coverage={'period_start':f'{year}-01-01','period_end':cutoff[:10],'cutoff':cutoff,'included_article_types':c['types'],'discovered':len(ids),**counts,'duplicates':dups,'completeness':'snapshot_partial' if counts['unresolved'] else 'snapshot_complete','identity_basis':'PLOS publisher Solr index' if publisher else 'publisher-deposited Crossref online/issued works'}
-    result={'source':source,'identity':c,'coverage':coverage,'identity_basis':'PLOS publisher index' if publisher else 'publisher-deposited Crossref works (not independently complete publisher archive)','duplicate_basis':'overlap between the two Crossref date-filter enumerations; packs contain unique DOI records','crossref_only_ids':sorted(set(records)-set(publisher)) if publisher else [],'pages':pages+ppages,'identities':audit,'raw_input_hashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in raw.iterdir()}}
+    basis='PLOS publisher Solr index' if publisher else 'SciPost publications API and publisher-deposited Crossref works' if scipost else 'publisher-deposited Crossref online/issued works'
+    coverage={'period_start':f'{year}-01-01','period_end':cutoff[:10],'cutoff':cutoff,'included_article_types':c['types'],'discovered':len(ids),**counts,'duplicates':dups,'completeness':'snapshot_partial' if counts['unresolved'] else 'snapshot_complete','identity_basis':basis}
+    result={'source':source,'identity':c,'coverage':coverage,'identity_basis':basis,'duplicate_basis':'overlap between the two Crossref date-filter enumerations; packs contain unique DOI records','crossref_only_ids':sorted(set(records)-set(publisher or scipost)) if (publisher or scipost) else [],'pages':pages+ppages+spages,'identities':audit,'raw_input_hashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in raw.iterdir()}}
     (output/(source+'.jsonl')).write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in out))
     (output/'reconciliation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     if not out:raise ValueError('zero admitted articles is not successful ingestion')

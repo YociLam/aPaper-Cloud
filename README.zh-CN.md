@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.3-2f6f62" alt="aPaper 0.2.3"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.18-2f6f62" alt="文献目录 0.18"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.19-2f6f62" alt="文献目录 0.19"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee 模型策略修订 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 
 ## 文献包列表
 
-目录版本： **0.18** · 更新时间（UTC）： **2026-12-31T12:00:00Z**
+目录版本： **0.19** · 更新时间（UTC）： **2026-12-31T12:00:00Z**
 
-共 56 个来源：37 个会议、19 个期刊；113 个年份条目中有 106 个数据包。按 Manifest 的 OECD 学科分类列出，跨学科来源会在多个分类中出现。
+共 82 个来源：37 个会议、45 个期刊；139 个年份条目中有 132 个数据包。按 Manifest 的 OECD 学科分类列出，跨学科来源会在多个分类中出现。
 
 <details>
 <summary><strong>查看所有来源与年度文献包</strong></summary>
@@ -87,6 +87,8 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 会议 | USENIX Security | — | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2025.jsonl.zst) (部分) | [356](https://cloud.apaper.ai/v1/conferences/packs/usenix_security/2026.jsonl.zst) (部分) |
 | 期刊 | PLOS 复杂系统 | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
 | 期刊 | PLOS 数字健康 | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
+| 期刊 | 地球科学模型开发 | — | — | — | — | [491](https://cloud.apaper.ai/v1/conferences/packs/gmd/2026.jsonl.zst) |
+| 期刊 | PLOS 计算生物学 | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
 
 ### 数学
 
@@ -105,6 +107,10 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 会议 | MLCB | — | — | — | [23](https://cloud.apaper.ai/v1/conferences/packs/mlcb/2025.jsonl.zst) | — |
 | 期刊 | PLOS 生物学 | — | — | — | — | [457](https://cloud.apaper.ai/v1/conferences/packs/plos_biology/2026.jsonl.zst) |
 | 期刊 | PLOS 遗传学 | — | — | — | — | [299](https://cloud.apaper.ai/v1/conferences/packs/plos_genetics/2026.jsonl.zst) |
+| 期刊 | 生物地球科学 | — | — | — | — | [439](https://cloud.apaper.ai/v1/conferences/packs/bg/2026.jsonl.zst) |
+| 期刊 | eLife 生命科学 | — | — | — | — | [987](https://cloud.apaper.ai/v1/conferences/packs/elife/2026.jsonl.zst) |
+| 期刊 | PLOS 计算生物学 | — | — | — | — | [882](https://cloud.apaper.ai/v1/conferences/packs/plos_comp_biology/2026.jsonl.zst) |
+| 期刊 | PLOS 病原体 | — | — | — | — | [736](https://cloud.apaper.ai/v1/conferences/packs/plos_pathogens/2026.jsonl.zst) |
 
 ### 电气工程、电子工程与信息工程
 
@@ -117,6 +123,7 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 会议 | NSDI | — | — | — | [82](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2025.jsonl.zst) (部分) | [150](https://cloud.apaper.ai/v1/conferences/packs/nsdi/2026.jsonl.zst) |
 | 会议 | USENIX ATC | — | — | — | [100](https://cloud.apaper.ai/v1/conferences/packs/usenix_atc/2025.jsonl.zst) | — |
 | 期刊 | 可穿戴技术 | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/wearable_technologies/2026.jsonl.zst) |
+| 期刊 | 大气测量技术 | — | — | — | — | [417](https://cloud.apaper.ai/v1/conferences/packs/amt/2026.jsonl.zst) |
 
 ### 医学工程
 
@@ -135,6 +142,8 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 期刊 | PLOS 全球公共卫生 | — | — | — | — | [1,014](https://cloud.apaper.ai/v1/conferences/packs/plos_global_public_health/2026.jsonl.zst) |
 | 期刊 | PLOS 被忽视的热带病 | — | — | — | — | [884](https://cloud.apaper.ai/v1/conferences/packs/plos_ntds/2026.jsonl.zst) |
 | 期刊 | PLOS 数字健康 | — | — | — | — | [494](https://cloud.apaper.ai/v1/conferences/packs/plos_digital_health/2026.jsonl.zst) |
+| 期刊 | PLOS 病原体 | — | — | — | — | [736](https://cloud.apaper.ai/v1/conferences/packs/plos_pathogens/2026.jsonl.zst) |
+| 期刊 | PLOS 心理健康 | — | — | — | — | [219](https://cloud.apaper.ai/v1/conferences/packs/plos_mental_health/2026.jsonl.zst) |
 
 ### 地球与相关环境科学
 
@@ -146,6 +155,17 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 期刊 | 地球系统动力学 | — | — | — | — | [94](https://cloud.apaper.ai/v1/conferences/packs/esd/2026.jsonl.zst) |
 | 期刊 | 地球物理非线性过程 | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
 | 期刊 | 土壤 | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
+| 期刊 | 水文学与地球系统科学 | — | — | — | — | [357](https://cloud.apaper.ai/v1/conferences/packs/hess/2026.jsonl.zst) |
+| 期刊 | 海洋科学 | — | — | — | — | [184](https://cloud.apaper.ai/v1/conferences/packs/ocean_science/2026.jsonl.zst) |
+| 期刊 | 大气化学与物理 | — | — | — | — | [870](https://cloud.apaper.ai/v1/conferences/packs/acp/2026.jsonl.zst) |
+| 期刊 | 生物地球科学 | — | — | — | — | [439](https://cloud.apaper.ai/v1/conferences/packs/bg/2026.jsonl.zst) |
+| 期刊 | 地球科学模型开发 | — | — | — | — | [491](https://cloud.apaper.ai/v1/conferences/packs/gmd/2026.jsonl.zst) |
+| 期刊 | 冰冻圈 | — | — | — | — | [356](https://cloud.apaper.ai/v1/conferences/packs/cryosphere/2026.jsonl.zst) |
+| 期刊 | 天气与气候动力学 | — | — | — | — | [123](https://cloud.apaper.ai/v1/conferences/packs/wcd/2026.jsonl.zst) |
+| 期刊 | 大气测量技术 | — | — | — | — | [417](https://cloud.apaper.ai/v1/conferences/packs/amt/2026.jsonl.zst) |
+| 期刊 | 固体地球 | — | — | — | — | [65](https://cloud.apaper.ai/v1/conferences/packs/se/2026.jsonl.zst) |
+| 期刊 | 自然灾害与地球系统科学 | — | — | — | — | [309](https://cloud.apaper.ai/v1/conferences/packs/nhess/2026.jsonl.zst) |
+| 期刊 | 地球与行星科学进展 | — | — | — | — | [81](https://cloud.apaper.ai/v1/conferences/packs/progress_earth_planetary_science/2026.jsonl.zst) |
 
 ### 临床医学
 
@@ -168,6 +188,8 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 期刊 | PLOS 水科学 | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | 期刊 | PLOS 可持续发展与转型 | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
 | 期刊 | 风能科学 | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+| 期刊 | 水文学与地球系统科学 | — | — | — | — | [357](https://cloud.apaper.ai/v1/conferences/packs/hess/2026.jsonl.zst) |
+| 期刊 | 自然灾害与地球系统科学 | — | — | — | — | [309](https://cloud.apaper.ai/v1/conferences/packs/nhess/2026.jsonl.zst) |
 
 ### 语言与文学
 
@@ -179,6 +201,10 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 会议 | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (部分) | — |
 | 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
 | 期刊 | Glossa 普通语言学期刊 | — | — | — | — | [87](https://cloud.apaper.ai/v1/conferences/packs/glossa/2026.jsonl.zst) |
+| 期刊 | 19：漫长十九世纪跨学科研究 | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/nineteen/2026.jsonl.zst) |
+| 期刊 | 轨道：美国文学期刊 | — | — | — | — | [18](https://cloud.apaper.ai/v1/conferences/packs/orbit/2026.jsonl.zst) |
+| 期刊 | C21 文学：二十一世纪写作期刊 | — | — | — | — | [22](https://cloud.apaper.ai/v1/conferences/packs/c21_literature/2026.jsonl.zst) |
+| 期刊 | 漫画网格：漫画研究期刊 | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/comics_grid/2026.jsonl.zst) |
 
 ### 物理科学
 
@@ -187,6 +213,8 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 期刊 | PLOS 复杂系统 | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
 | 期刊 | 地球物理非线性过程 | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
 | 期刊 | 风能科学 | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+| 期刊 | 量子 | — | — | — | — | [358](https://cloud.apaper.ai/v1/conferences/packs/quantum/2026.jsonl.zst) |
+| 期刊 | SciPost 物理学会议论文集 | — | — | — | — | [29](https://cloud.apaper.ai/v1/conferences/packs/scipost_physics_proc/2026.jsonl.zst) |
 
 ### 机械工程
 
@@ -205,6 +233,8 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| 期刊 | 经济思想史与方法论评论 | — | — | — | — | [16](https://cloud.apaper.ai/v1/conferences/packs/rhetm/2026.jsonl.zst) |
+| 期刊 | 19：漫长十九世纪跨学科研究 | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/nineteen/2026.jsonl.zst) |
 
 ### 哲学、伦理与宗教
 
@@ -217,6 +247,63 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| 期刊 | 漫画网格：漫画研究期刊 | — | — | — | — | [13](https://cloud.apaper.ai/v1/conferences/packs/comics_grid/2026.jsonl.zst) |
+
+### 化学科学
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 大气化学与物理 | — | — | — | — | [870](https://cloud.apaper.ai/v1/conferences/packs/acp/2026.jsonl.zst) |
+
+### 材料工程
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 纳微快报 | — | — | — | — | [420](https://cloud.apaper.ai/v1/conferences/packs/nano_micro_letters/2026.jsonl.zst) |
+
+### 环境生物技术
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 生物资源与生物加工 | — | — | — | — | [185](https://cloud.apaper.ai/v1/conferences/packs/bioresources_bioprocessing/2026.jsonl.zst) |
+
+### 工业生物技术
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 生物资源与生物加工 | — | — | — | — | [185](https://cloud.apaper.ai/v1/conferences/packs/bioresources_bioprocessing/2026.jsonl.zst) |
+
+### 纳米技术
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 纳微快报 | — | — | — | — | [420](https://cloud.apaper.ai/v1/conferences/packs/nano_micro_letters/2026.jsonl.zst) |
+
+### 基础医学
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | eLife 生命科学 | — | — | — | — | [987](https://cloud.apaper.ai/v1/conferences/packs/elife/2026.jsonl.zst) |
+
+### 心理与认知科学
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | PLOS 心理健康 | — | — | — | — | [219](https://cloud.apaper.ai/v1/conferences/packs/plos_mental_health/2026.jsonl.zst) |
+
+### 经济学与商业
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 国际劳工评论 | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
+| 期刊 | 经济思想史与方法论评论 | — | — | — | — | [16](https://cloud.apaper.ai/v1/conferences/packs/rhetm/2026.jsonl.zst) |
+
+### 社会学
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 国际劳工评论 | — | — | — | — | [27](https://cloud.apaper.ai/v1/conferences/packs/international_labour_review/2026.jsonl.zst) |
+| 期刊 | 社会学科学 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/sociological_science/2026.jsonl.zst) |
 
 </details>
 
