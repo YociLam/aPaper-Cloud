@@ -12,7 +12,7 @@
 <p align="center">A shared home for verified App update metadata, research catalogs, and model configuration.</p>
 
 <p align="center">
-  <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.3-2f6f62" alt="aPaper 0.2.3"></a>
+  <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.4-2f6f62" alt="aPaper 0.2.4"></a>
   <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.16-2f6f62" alt="Literature catalog 0.16"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee model policy revision 9"></a>
 </p>
@@ -31,7 +31,7 @@
 
 The Dogzee policy sets **GPT-6.2 Sol at Medium** in the GPT (Pro) group as the default for Paper Mentor, Research Assistant, and Knowledge Steward when they need a Dogzee model. GPT-6.2 Sol, GPT-6.2 Astra, and GPT-6.3 Astra offer `low`, `medium`, `high`, `xhigh`, and `max`. Manage your own selections in the App under **Settings → Models**.
 
-Current stable: [0.2.3 (build 1014)](https://github.com/YociLam/aPaper/releases/tag/v0.2.3-b1014) · 2026-12-30T08:03:34Z · Ad-hoc / unnotarized / sparkle-eddsa + v2-ed25519.
+Current stable: [0.2.4 (build 1015)](https://github.com/YociLam/aPaper/releases/tag/v0.2.4-b1015) · 2026-12-31T11:25:03Z · Ad-hoc / unnotarized / sparkle-eddsa + v2-ed25519.
 
 App installers are published in [aPaper Releases](https://github.com/YociLam/aPaper/releases). Verified update archives, when available, are published in this repository's [Releases](https://github.com/YociLam/aPaper-Cloud/releases). The translator and its runtime environment are bundled inside each App archive and update with the App; they are not separate Cloud downloads.
 
