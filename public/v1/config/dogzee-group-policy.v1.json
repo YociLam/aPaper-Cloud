@@ -1,13 +1,27 @@
 {
   "schemaVersion": 2,
   "policyId": "dogzee-managed-groups",
-  "revision": 10,
+  "revision": 11,
   "provider": "dogzee",
   "defaultLocale": "en",
   "complete": true,
   "allowEmptyRetirement": false,
   "keyNameTemplate": "aPaper · {canonicalName}",
   "groups": [
+    {
+      "id": "gpt-value-deal",
+      "providerGroupName": "GPT 不降智特惠",
+      "enabled": true,
+      "order": 10,
+      "displayNames": {
+        "zh-Hans": "GPT（不降智特惠）",
+        "zh-Hant": "GPT（不降智特惠）",
+        "en": "GPT (Value Deal)",
+        "ja": "GPT（特恵）",
+        "ko": "GPT(특가)"
+      },
+      "canonicalKeyName": "aPaper · GPT (Value Deal)"
+    },
     {
       "id": "gpt-professional",
       "providerGroupName": "企业专用组",
@@ -37,6 +51,20 @@
       "canonicalKeyName": "aPaper · Claude"
     },
     {
+      "id": "claude-max",
+      "providerGroupName": "claude max 满血",
+      "enabled": true,
+      "order": 35,
+      "displayNames": {
+        "zh-Hans": "Claude Max（满血）",
+        "zh-Hant": "Claude Max（滿血）",
+        "en": "Claude Max",
+        "ja": "Claude Max（フル）",
+        "ko": "Claude Max"
+      },
+      "canonicalKeyName": "aPaper · Claude Max"
+    },
+    {
       "id": "grok",
       "providerGroupName": "grok",
       "enabled": true,
@@ -51,18 +79,18 @@
       "canonicalKeyName": "aPaper · Grok"
     },
     {
-      "id": "gemini",
-      "providerGroupName": "gemini",
+      "id": "gemini-ultra",
+      "providerGroupName": "gemini ultra",
       "enabled": true,
       "order": 50,
       "displayNames": {
-        "zh-Hans": "Gemini",
-        "zh-Hant": "Gemini",
-        "en": "Gemini",
-        "ja": "Gemini",
-        "ko": "Gemini"
+        "zh-Hans": "Gemini Ultra",
+        "zh-Hant": "Gemini Ultra",
+        "en": "Gemini Ultra",
+        "ja": "Gemini Ultra",
+        "ko": "Gemini Ultra"
       },
-      "canonicalKeyName": "aPaper · Gemini"
+      "canonicalKeyName": "aPaper · Gemini Ultra"
     },
     {
       "id": "china-models",
@@ -145,6 +173,18 @@
       "low",
       "medium",
       "xhigh"
+    ],
+    "claude-legacy": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ],
+    "gemini-4-extended": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
     ]
   },
   "modelReasoningProfiles": {
@@ -177,7 +217,21 @@
     "glm-5.2": "glm-52",
     "glm-5.3": "mandatory-thinking",
     "glm-5.3-flash": "mandatory-thinking",
-    "qwen3.8-max": "qwen-38"
+    "qwen3.8-max": "qwen-38",
+    "claude-haiku-4-5": "claude-legacy",
+    "claude-haiku-5-5": "claude-extended",
+    "claude-fable-5": "claude-extended",
+    "claude-fable-5-1": "claude-extended",
+    "claude-fable-5-2": "claude-extended",
+    "claude-opus-5-6": "claude-extended",
+    "claude-sonnet-5-6": "claude-extended",
+    "gemini-4-carbon": "gemini-38",
+    "gemini-4-hydrogen": "gemini-4-extended",
+    "gemini-4-helium": "gemini-4-extended",
+    "gemini-4-neon": "gemini-4-extended",
+    "deepseek-v4.1-flash-1017": "deepseek",
+    "deepseek-v4.1-flash-1214": "deepseek",
+    "glm-5.4": "mandatory-thinking"
   },
   "agentDefaults": {
     "paper-mentor": {
@@ -193,7 +247,7 @@
     "paper-insight": {
       "groupID": "china-models",
       "modelID": "deepseek-v4.1-flash",
-      "reasoningEffort": "low"
+      "reasoningEffort": "none"
     },
     "knowledge-manager": {
       "groupID": "china-models",
@@ -203,12 +257,12 @@
     "daily-paper-intent": {
       "groupID": "china-models",
       "modelID": "deepseek-v4.1-flash",
-      "reasoningEffort": "low"
+      "reasoningEffort": "none"
     },
     "translation": {
       "groupID": "china-models",
       "modelID": "deepseek-v4.1-flash",
-      "reasoningEffort": "low"
+      "reasoningEffort": "none"
     }
   },
   "familyDefaults": {
@@ -220,7 +274,7 @@
     "research-analysis": {
       "groupID": "china-models",
       "modelID": "deepseek-v4.1-flash",
-      "reasoningEffort": "low"
+      "reasoningEffort": "none"
     },
     "knowledge-curation": {
       "groupID": "china-models",
@@ -230,7 +284,7 @@
     "translation": {
       "groupID": "china-models",
       "modelID": "deepseek-v4.1-flash",
-      "reasoningEffort": "low"
+      "reasoningEffort": "none"
     }
   }
 }
