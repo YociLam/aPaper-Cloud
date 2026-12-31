@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.4-2f6f62" alt="aPaper 0.2.4"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.17-2f6f62" alt="Literature catalog 0.17"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.18-2f6f62" alt="Literature catalog 0.18"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee model policy revision 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App installers are published in [aPaper Releases](https://github.com/YociLam/aPa
 
 ## Literature packs
 
-Catalog version: **0.17** · Updated (UTC): **2026-12-31T12:00:00Z**
+Catalog version: **0.18** · Updated (UTC): **2026-12-31T12:00:00Z**
 
-50 sources: 37 conferences and 13 journals, with 100 packs across 107 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
+56 sources: 37 conferences and 19 journals, with 106 packs across 113 annual entries. Tables follow the Manifest’s OECD disciplines; interdisciplinary sources appear in each applicable category.
 
 <details>
 <summary><strong>Browse all sources and annual literature packs</strong></summary>
@@ -143,6 +143,9 @@ Catalog version: **0.17** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Journal | PLOS Clim | — | — | — | — | [161](https://cloud.apaper.ai/v1/conferences/packs/plos_climate/2026.jsonl.zst) |
 | Journal | PLOS Water | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | Journal | PLOS Sustainability and Transformation | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
+| Journal | Earth System Dynamics | — | — | — | — | [94](https://cloud.apaper.ai/v1/conferences/packs/esd/2026.jsonl.zst) |
+| Journal | Nonlinear Processes in Geophysics | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
+| Journal | SOIL | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
 
 ### Clinical medicine
 
@@ -164,6 +167,7 @@ Catalog version: **0.17** · Updated (UTC): **2026-12-31T12:00:00Z**
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | PLOS Water | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | Journal | PLOS Sustainability and Transformation | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
+| Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
 
 ### Languages and literature
 
@@ -173,12 +177,46 @@ Catalog version: **0.17** · Updated (UTC): **2026-12-31T12:00:00Z**
 | Conference | CoNLL | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/conll/2025.jsonl.zst) | [46](https://cloud.apaper.ai/v1/conferences/packs/conll/2026.jsonl.zst) (partial) |
 | Conference | EACL | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/eacl/2024.jsonl.zst) (partial) | — | [979](https://cloud.apaper.ai/v1/conferences/packs/eacl/2026.jsonl.zst) (partial) |
 | Conference | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (partial) | — |
+| Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| Journal | Glossa: a journal of general linguistics | — | — | — | — | [87](https://cloud.apaper.ai/v1/conferences/packs/glossa/2026.jsonl.zst) |
 
 ### Physical sciences
 
 | Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Journal | PLOS Complex Systems | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
+| Journal | Nonlinear Processes in Geophysics | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
+| Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+
+### Mechanical engineering
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Wind Energy Science | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+
+### Agriculture, forestry, and fisheries
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | SOIL | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
+
+### History and archaeology
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+
+### Philosophy, ethics and religion
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+
+### Arts (arts, history of arts, performing arts, music)
+
+| Type | Source | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Journal | Open Library of Humanities | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
 
 </details>
 

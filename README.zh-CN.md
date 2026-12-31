@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/YociLam/aPaper/releases"><img src="https://img.shields.io/badge/aPaper-0.2.3-2f6f62" alt="aPaper 0.2.3"></a>
-  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.17-2f6f62" alt="文献目录 0.17"></a>
+  <a href="https://cloud.apaper.ai/v1/conferences/version.json"><img src="https://img.shields.io/badge/Literature-0.18-2f6f62" alt="文献目录 0.18"></a>
   <a href="https://cloud.apaper.ai/v1/config/dogzee-group-policy.v1.json"><img src="https://img.shields.io/badge/Dogzee%20models-9-2f6f62" alt="Dogzee 模型策略修订 9"></a>
 </p>
 
@@ -37,9 +37,9 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 
 ## 文献包列表
 
-目录版本： **0.17** · 更新时间（UTC）： **2026-12-31T12:00:00Z**
+目录版本： **0.18** · 更新时间（UTC）： **2026-12-31T12:00:00Z**
 
-共 50 个来源：37 个会议、13 个期刊；107 个年份条目中有 100 个数据包。按 Manifest 的 OECD 学科分类列出，跨学科来源会在多个分类中出现。
+共 56 个来源：37 个会议、19 个期刊；113 个年份条目中有 106 个数据包。按 Manifest 的 OECD 学科分类列出，跨学科来源会在多个分类中出现。
 
 <details>
 <summary><strong>查看所有来源与年度文献包</strong></summary>
@@ -143,6 +143,9 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 期刊 | PLOS 气候 | — | — | — | — | [161](https://cloud.apaper.ai/v1/conferences/packs/plos_climate/2026.jsonl.zst) |
 | 期刊 | PLOS 水科学 | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | 期刊 | PLOS 可持续发展与转型 | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
+| 期刊 | 地球系统动力学 | — | — | — | — | [94](https://cloud.apaper.ai/v1/conferences/packs/esd/2026.jsonl.zst) |
+| 期刊 | 地球物理非线性过程 | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
+| 期刊 | 土壤 | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
 
 ### 临床医学
 
@@ -164,6 +167,7 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 期刊 | PLOS 水科学 | — | — | — | — | [107](https://cloud.apaper.ai/v1/conferences/packs/plos_water/2026.jsonl.zst) |
 | 期刊 | PLOS 可持续发展与转型 | — | — | — | — | [46](https://cloud.apaper.ai/v1/conferences/packs/plos_sustainability/2026.jsonl.zst) |
+| 期刊 | 风能科学 | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
 
 ### 语言与文学
 
@@ -173,12 +177,46 @@ App 安装包放在 [aPaper Releases](https://github.com/YociLam/aPaper/releases
 | 会议 | CoNLL | — | — | — | [40](https://cloud.apaper.ai/v1/conferences/packs/conll/2025.jsonl.zst) | [46](https://cloud.apaper.ai/v1/conferences/packs/conll/2026.jsonl.zst) (部分) |
 | 会议 | EACL | — | — | [435](https://cloud.apaper.ai/v1/conferences/packs/eacl/2024.jsonl.zst) (部分) | — | [979](https://cloud.apaper.ai/v1/conferences/packs/eacl/2026.jsonl.zst) (部分) |
 | 会议 | NAACL | — | — | — | [1,337](https://cloud.apaper.ai/v1/conferences/packs/naacl/2025.jsonl.zst) (部分) | — |
+| 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+| 期刊 | Glossa 普通语言学期刊 | — | — | — | — | [87](https://cloud.apaper.ai/v1/conferences/packs/glossa/2026.jsonl.zst) |
 
 ### 物理科学
 
 | 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 期刊 | PLOS 复杂系统 | — | — | — | — | [45](https://cloud.apaper.ai/v1/conferences/packs/plos_complex_systems/2026.jsonl.zst) |
+| 期刊 | 地球物理非线性过程 | — | — | — | — | [33](https://cloud.apaper.ai/v1/conferences/packs/npg/2026.jsonl.zst) |
+| 期刊 | 风能科学 | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+
+### 机械工程
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 风能科学 | — | — | — | — | [198](https://cloud.apaper.ai/v1/conferences/packs/wind_energy_science/2026.jsonl.zst) |
+
+### 农业、林业与渔业
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 土壤 | — | — | — | — | [76](https://cloud.apaper.ai/v1/conferences/packs/soil/2026.jsonl.zst) |
+
+### 历史学与考古学
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+
+### 哲学、伦理与宗教
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
+
+### 艺术（艺术、艺术史、表演艺术与音乐）
+
+| 类型 | 来源 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 期刊 | 开放人文图书馆 | — | — | — | — | [52](https://cloud.apaper.ai/v1/conferences/packs/open_lib_humanities/2026.jsonl.zst) |
 
 </details>
 

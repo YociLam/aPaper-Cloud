@@ -2,19 +2,91 @@
 """Bounded publisher/Crossref journal extraction. No runtime service dependency."""
 from __future__ import annotations
 import argparse, concurrent.futures, hashlib, html, json, re, threading, time
+from xml.etree import ElementTree
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from html.parser import HTMLParser
 LIMIT=32*1024*1024
+
+# First-party page labels used when the journal's Crossref deposit has only the
+# generic journal-article type. Each configured journal also pins its PDF route.
+PUBLISHER_ARTICLE_TYPE={
+    'nature': r'<(?:li|span)[^>]*class="[^"]*c-article-identifiers__type[^"]*"[^>]*>(.*?)</(?:li|span)>',
+    'copernicus': r'class="ms-type[^>]*>.*?class="col-auto"[^>]*>(.*?)</div>',
+    'aps': r'class="[^"]*(?:article-type-label|article-tag)[^"]*"[^>]*>(.*?)</[^>]+>',
+    'rsc': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
+    'iop': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
+    'springeropen': r'<(?:li|span)[^>]*class="[^"]*c-article-identifiers__type[^"]*"[^>]*>(.*?)</(?:li|span)>',
+    'olh': r'class="[^"]*article-type[^"]*"[^>]*>(.*?)</[^>]+>',
+    'econometric_society': None,
+    'diamond_oa': None,
+}
+
+
+def janeway_article_xml(parser,landing,doi,raw):
+    url=parser.meta.get('citation_xml_url','')
+    parsed=urlsplit(url)
+    if parsed.scheme!='https' or parsed.hostname!=urlsplit(landing).hostname or not re.fullmatch(r'/article/id/[0-9]+/download/xml/',parsed.path):
+        raise ValueError('missing publisher JATS URL')
+    try:
+        article=ElementTree.fromstring(acquire(url,raw))
+    except ElementTree.ParseError as error:
+        raise ValueError('incomplete publisher JATS') from error
+    metadata=article.find('./front/article-meta')
+    if metadata is None or (metadata.findtext("./article-id[@pub-id-type='doi']") or '').strip().lower()!=doi:
+        raise ValueError('publisher JATS DOI mismatch')
+    abstract=metadata.find('abstract')
+    licenses=[license.get('{http://www.w3.org/1999/xlink}href') for license in metadata.findall('./permissions/license')]
+    return article.get('article-type',''),text(''.join(abstract.itertext())) if abstract is not None else '',[url for url in licenses if url]
+
+
+def publisher_journal_fields(adapter,c,doi,landing,r,raw):
+    if urlsplit(landing).hostname not in c['article_hosts']:
+        raise ValueError('journal article landing host differs from configured publisher')
+    page=acquire(landing,raw).decode('utf-8')
+    parser=Metadata()
+    parser.feed(page)
+    identity=parser.meta.get('citation_doi') or parser.meta.get('dc.identifier') or ''
+    identity=identity.lower().removeprefix('https://doi.org/').removeprefix('doi:')
+    if identity!=doi or '</html>' not in page.lower():
+        raise ValueError('publisher article page incomplete or DOI mismatch')
+    native=parser.meta.get('citation_article_type') or parser.meta.get('dc.type') or ''
+    selector=PUBLISHER_ARTICLE_TYPE[adapter]
+    match=re.search(selector,page,re.S|re.I) if selector else None
+    if match and text(match[1]):
+        native=text(match[1])
+    publisher_abstract=text(parser.meta.get('citation_abstract',''))
+    if adapter=='olh' and parser.meta.get('citation_xml_url'):
+        native,publisher_abstract,licenses=janeway_article_xml(parser,landing,doi,raw)
+        parser.licenses.extend(licenses)
+    if not publisher_abstract and adapter in ('nature','springeropen'):
+        section=re.search(r'<div[^>]+id="(?:Abs1|abstract)-content"[^>]*>(.*?)</div>',page,re.S|re.I)
+        if section:publisher_abstract=text(section[1])
+    if native.casefold() in ('','journal-article','text','journal article'):
+        raise ValueError('missing publisher-native article type')
+    links=[parser.meta.get('citation_pdf_url','')]
+    links.extend(link['URL'] for link in r.get('link',[]) if link.get('content-version') in ('vor','unspecified',None))
+    pdf=None
+    for candidate in filter(None,links):
+        url=urljoin(landing,candidate)
+        parsed=urlsplit(url)
+        pattern=c['pdf_paths'].get(parsed.hostname)
+        if parsed.scheme=='https' and not parsed.username and not parsed.password and parsed.port is None and pattern and re.fullmatch(pattern,parsed.path):
+            pdf=url
+            break
+    return native,pdf,publisher_abstract,parser.licenses
+
 class Metadata(HTMLParser):
-    def __init__(self): super().__init__(); self.meta={}
+    def __init__(self): super().__init__(); self.meta={}; self.licenses=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='meta' and a.get('name') and a.get('content'):
             self.meta.setdefault(a['name'].lower(),a['content'])
+        if tag in ('a','link') and 'license' in a.get('rel','').lower().split() and a.get('href'):
+            self.licenses.append(a['href'])
 CONTACT='contact@apaper.ai'
 USER_AGENT=f'aPaper-Cloud-Metadata/1.0 (mailto:{CONTACT})'
 CROSSREF_LOCK=threading.Lock()
@@ -101,6 +173,8 @@ def crossref(c,year,cutoff,raw):
         for number in range(200):
             filters=f'from-{field}:{year}-01-01,until-{field}:{cutoff[:10]},until-created-date:{cutoff[:10]}'
             query={'filter':filters,'rows':page_size,'cursor':cursor,'mailto':CONTACT}
+            if c['adapter'] not in ('cambridge','oup','plos'):
+                query['select']='DOI,title,author,abstract,URL,ISSN,container-title,publisher,resource,link,license,type,created,issued,published-online,published-print,volume,issue,article-number,page,relation,update-to,assertion'
             url='https://api.crossref.org/journals/'+c['issn']+'/works?'+urlencode(query)
             msg=json.loads(acquire(url,raw,page=number))['message'];batch=msg['items']
             if total is None:total=msg['total-results']
@@ -150,6 +224,7 @@ def normalize(doi,r,p,c,source,year,cutoff,raw):
         return None,'excluded','first_doi_deposit_after_snapshot_cutoff'
     title=text((r.get('title') or [''])[0]);abstract=text(' '.join(p.get('abstract',[]))) if p else text(r.get('abstract',''))
     native=p['article_type'] if p else r.get('type','')
+    publisher_licenses=[]
     landing=r.get('resource',{}).get('primary',{}).get('URL') or r['URL'];pdf=None
     if adapter=='cambridge':
         try:
@@ -165,11 +240,19 @@ def normalize(doi,r,p,c,source,year,cutoff,raw):
         pdf=f'https://journals.plos.org/{c["slug"]}/article/file?id={doi}&type=printable'
     elif adapter=='oup':
         pdf=next((a['URL'] for a in r.get('link',[]) if a.get('content-version') in ('vor',None) and a.get('content-type')=='application/pdf' and a['URL'].startswith('https://academic.oup.com/') and '/article-pdf/' in a['URL']),None)
+    elif adapter in PUBLISHER_ARTICLE_TYPE:
+        try:
+            native,pdf,publisher_abstract,publisher_licenses=publisher_journal_fields(adapter,c,doi,landing,r,raw)
+            abstract=publisher_abstract or abstract
+        except (RuntimeError,UnicodeError,ValueError) as error:
+            return None,'unresolved','publisher_page_acquisition: '+str(error)
     else:
         raise ValueError(f'unsupported journal adapter {adapter}')
-    if native not in c['types'] or re.match(r'(?i)^(correction|retraction|expression of concern|erratum|editorial|corrigendum)',title):return None,'excluded','publisher_article_type: '+native
+    if native.casefold() not in {item.casefold() for item in c['types']} or re.match(r'(?i)^(correction|retraction|expression of concern|erratum|editorial|corrigendum)',title):return None,'excluded','publisher_article_type: '+native
     if any(x.get('type') in ['correction','retraction','withdrawal','expression_of_concern','erratum'] for x in r.get('update-to',[])) or r.get('relation',{}).get('is-retracted-by'):return None,'excluded','publication_update_or_retraction_relation'
     licenses=[l['URL'].replace('http://creativecommons.org/','https://creativecommons.org/') for l in r.get('license',[]) if (date(l.get('start')) or '0000')<=cutoff[:10] and l.get('content-version','unspecified') in ('vor','unspecified')]
+    if not licenses:
+        licenses=[u.replace('http://creativecommons.org/','https://creativecommons.org/') for u in publisher_licenses]
     license=next((l.rstrip('/')+'/' for l in licenses if re.fullmatch(r'https://creativecommons\.org/(?:licenses/by/(?:3\.0/igo|[1-4]\.0)|publicdomain/zero/1\.0)/?',l)),None)
     if not license and p:
         try:
@@ -184,7 +267,7 @@ def normalize(doi,r,p,c,source,year,cutoff,raw):
     authors=[' '.join(filter(None,[a.get('given'),a.get('family')])) or a.get('name','') for a in r.get('author',[])]
     if not abstract or not title or not authors or any(not a for a in authors):return None,'unresolved','missing_abstract_title_or_ordered_authors'
     journal={'title':c['title'],'publisher':c['publisher'],'issns':[c['issn']], 'article_type':native,'volume':r.get('volume'),'issue':r.get('issue'),'article_number':r.get('article-number'),'pages':r.get('page'),'provenance_urls':['https://api.crossref.org/works/'+doi,landing],'online_published_at':online,'issue_published_at':issue,'license_url':license,'publication_updates':[{'doi':u['DOI'].lower(),'update_type':u['type'],'published_at':date(u.get('updated'))} for u in r.get('update-to',[])]}
-    return {'schema_version':1,'source_kind':'journal','journal':journal,'id':doi,'venue_id':source,'edition_id':f'{source}:{year}','year':year,'title':title,'authors':authors,'abstract':abstract,'landing_url':landing,'pdf_url':pdf,'doi':doi,'categories':[],'published_at':published,'updated_at':published,'acceptance_status':'published','provenance_url':'https://api.crossref.org/works/'+doi,'metadata_channel':'publisher-crossref'+('-plos-api' if p else '-cambridge-page' if adapter=='cambridge' else '')},'admitted','licensed_published_article'
+    return {'schema_version':1,'source_kind':'journal','journal':journal,'id':doi,'venue_id':source,'edition_id':f'{source}:{year}','year':year,'title':title,'authors':authors,'abstract':abstract,'landing_url':landing,'pdf_url':pdf,'doi':doi,'categories':[],'published_at':published,'updated_at':published,'acceptance_status':'published','provenance_url':'https://api.crossref.org/works/'+doi,'metadata_channel':'publisher-crossref'+('-plos-api' if p else '-cambridge-page' if adapter=='cambridge' else '-'+adapter+'-page' if adapter in PUBLISHER_ARTICLE_TYPE else '')},'admitted','licensed_published_article'
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--source',required=True);ap.add_argument('--year',type=int,required=True);ap.add_argument('--cutoff',required=True);ap.add_argument('--output',type=Path,required=True);a=ap.parse_args()

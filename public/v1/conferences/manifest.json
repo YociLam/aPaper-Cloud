@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "manifest_version": "0.17",
+  "manifest_version": "0.18",
   "dataset": "apaper.conferences",
   "generated_at": "2026-12-31T12:00:00Z",
   "canonical_origin": "https://cloud.apaper.ai",
@@ -1919,6 +1919,56 @@
         "zh-Hans": "物理科学"
       },
       "display_order": 11
+    },
+    {
+      "id": "oecd:ford:2.3",
+      "code": "2.3",
+      "name": "Mechanical engineering",
+      "localized_names": {
+        "en": "Mechanical engineering",
+        "zh-Hans": "机械工程"
+      },
+      "display_order": 12
+    },
+    {
+      "id": "oecd:ford:4.1",
+      "code": "4.1",
+      "name": "Agriculture, forestry, and fisheries",
+      "localized_names": {
+        "en": "Agriculture, forestry, and fisheries",
+        "zh-Hans": "农业、林业与渔业"
+      },
+      "display_order": 13
+    },
+    {
+      "id": "oecd:ford:6.1",
+      "code": "6.1",
+      "name": "History and archaeology",
+      "localized_names": {
+        "en": "History and archaeology",
+        "zh-Hans": "历史学与考古学"
+      },
+      "display_order": 14
+    },
+    {
+      "id": "oecd:ford:6.3",
+      "code": "6.3",
+      "name": "Philosophy, ethics and religion",
+      "localized_names": {
+        "en": "Philosophy, ethics and religion",
+        "zh-Hans": "哲学、伦理与宗教"
+      },
+      "display_order": 15
+    },
+    {
+      "id": "oecd:ford:6.4",
+      "code": "6.4",
+      "name": "Arts (arts, history of arts, performing arts, music)",
+      "localized_names": {
+        "en": "Arts (arts, history of arts, performing arts, music)",
+        "zh-Hans": "艺术（艺术、艺术史、表演艺术与音乐）"
+      },
+      "display_order": 16
     }
   ],
   "journals": [
@@ -2720,6 +2770,329 @@
             "duplicates": 531,
             "completeness": "snapshot_complete",
             "identity_basis": "PLOS publisher Solr index"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Open Library of Humanities",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "2056-6700"
+        ]
+      },
+      "id": "open_lib_humanities",
+      "short_name": "Open Library of Humanities",
+      "name": "Open Library of Humanities",
+      "localized_names": {
+        "en": "Open Library of Humanities",
+        "zh-Hans": "开放人文图书馆"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.1",
+        "oecd:ford:6.2",
+        "oecd:ford:6.3",
+        "oecd:ford:6.4"
+      ],
+      "editions": [
+        {
+          "id": "open_lib_humanities:2026",
+          "year": 2026,
+          "paper_count": 52,
+          "state": "published",
+          "pack": {
+            "path": "packs/open_lib_humanities/2026.jsonl.zst",
+            "sha256": "1f39b55a9c9f9a1958f97ffd11e834d6b22bf8b1f65d86aa156621e8189cc38f",
+            "compressed_bytes": 34214,
+            "record_count": 52,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "research-article"
+            ],
+            "discovered": 67,
+            "admitted": 52,
+            "excluded": 15,
+            "unresolved": 0,
+            "duplicates": 67,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Glossa: a journal of general linguistics",
+        "publisher": "Open Library of Humanities",
+        "issns": [
+          "2397-1835"
+        ]
+      },
+      "id": "glossa",
+      "short_name": "Glossa: a journal of general linguistics",
+      "name": "Glossa: a journal of general linguistics",
+      "localized_names": {
+        "en": "Glossa: a journal of general linguistics",
+        "zh-Hans": "Glossa 普通语言学期刊"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:6.2"
+      ],
+      "editions": [
+        {
+          "id": "glossa:2026",
+          "year": 2026,
+          "paper_count": 87,
+          "state": "published",
+          "pack": {
+            "path": "packs/glossa/2026.jsonl.zst",
+            "sha256": "1770f0c766c320d900c172ad5a826a523d078d062274e85ab49b201e91433e8e",
+            "compressed_bytes": 44579,
+            "record_count": 87,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "research-article"
+            ],
+            "discovered": 97,
+            "admitted": 87,
+            "excluded": 10,
+            "unresolved": 0,
+            "duplicates": 97,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Earth System Dynamics",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2190-4987"
+        ]
+      },
+      "id": "esd",
+      "short_name": "Earth System Dynamics",
+      "name": "Earth System Dynamics",
+      "localized_names": {
+        "en": "Earth System Dynamics",
+        "zh-Hans": "地球系统动力学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "esd:2026",
+          "year": 2026,
+          "paper_count": 94,
+          "state": "published",
+          "pack": {
+            "path": "packs/esd/2026.jsonl.zst",
+            "sha256": "74c72582117df372d3a9997248e180c5d9200a7814938d2ac6ea70d5e790d582",
+            "compressed_bytes": 68816,
+            "record_count": 94,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Perspective",
+              "ESD Letters",
+              "Review",
+              "ESD Ideas"
+            ],
+            "discovered": 94,
+            "admitted": 94,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 94,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Nonlinear Processes in Geophysics",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "1607-7946"
+        ]
+      },
+      "id": "npg",
+      "short_name": "Nonlinear Processes in Geophysics",
+      "name": "Nonlinear Processes in Geophysics",
+      "localized_names": {
+        "en": "Nonlinear Processes in Geophysics",
+        "zh-Hans": "地球物理非线性过程"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.3",
+        "oecd:ford:1.5"
+      ],
+      "editions": [
+        {
+          "id": "npg:2026",
+          "year": 2026,
+          "paper_count": 33,
+          "state": "published",
+          "pack": {
+            "path": "packs/npg/2026.jsonl.zst",
+            "sha256": "829124126ebbc13504296e5cf0bec38c2575ab67e6f9667394b4fe77a2a59f5d",
+            "compressed_bytes": 23801,
+            "record_count": 33,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article"
+            ],
+            "discovered": 33,
+            "admitted": 33,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 33,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "Wind Energy Science",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2366-7451"
+        ]
+      },
+      "id": "wind_energy_science",
+      "short_name": "Wind Energy Science",
+      "name": "Wind Energy Science",
+      "localized_names": {
+        "en": "Wind Energy Science",
+        "zh-Hans": "风能科学"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.3",
+        "oecd:ford:2.3",
+        "oecd:ford:2.7"
+      ],
+      "editions": [
+        {
+          "id": "wind_energy_science:2026",
+          "year": 2026,
+          "paper_count": 198,
+          "state": "published",
+          "pack": {
+            "path": "packs/wind_energy_science/2026.jsonl.zst",
+            "sha256": "3ea720174b48172a1a31430e0f7e66b81ad915437c9cd16e989d4e1d8f513cd5",
+            "compressed_bytes": 129002,
+            "record_count": 198,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Research article",
+              "Review article",
+              "Brief communication"
+            ],
+            "discovered": 208,
+            "admitted": 198,
+            "excluded": 10,
+            "unresolved": 0,
+            "duplicates": 208,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
+          }
+        }
+      ]
+    },
+    {
+      "source_kind": "journal",
+      "journal": {
+        "title": "SOIL",
+        "publisher": "Copernicus Publications",
+        "issns": [
+          "2199-398X"
+        ]
+      },
+      "id": "soil",
+      "short_name": "SOIL",
+      "name": "SOIL",
+      "localized_names": {
+        "en": "SOIL",
+        "zh-Hans": "土壤"
+      },
+      "cadence": "annual",
+      "discipline_ids": [
+        "oecd:ford:1.5",
+        "oecd:ford:4.1"
+      ],
+      "editions": [
+        {
+          "id": "soil:2026",
+          "year": 2026,
+          "paper_count": 76,
+          "state": "published",
+          "pack": {
+            "path": "packs/soil/2026.jsonl.zst",
+            "sha256": "57844b97a6205a9df977364632f18e62f159fdff8015dd3e71fd9aa476af1795",
+            "compressed_bytes": 63700,
+            "record_count": 76,
+            "pack_version": "0.18"
+          },
+          "coverage": {
+            "period_start": "2026-01-01",
+            "period_end": "2026-12-31",
+            "cutoff": "2026-12-31T12:00:00Z",
+            "included_article_types": [
+              "Original research article",
+              "Short communication",
+              "Forum article",
+              "Review article",
+              "SOIL Letters"
+            ],
+            "discovered": 76,
+            "admitted": 76,
+            "excluded": 0,
+            "unresolved": 0,
+            "duplicates": 76,
+            "completeness": "snapshot_complete",
+            "identity_basis": "publisher-deposited Crossref online/issued works"
           }
         }
       ]

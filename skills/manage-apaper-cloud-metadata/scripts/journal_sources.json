@@ -337,5 +337,155 @@
       "oecd:ford:3.3"
     ],
     "slug": "digitalhealth"
+  },
+  "open_lib_humanities": {
+    "adapter": "olh",
+    "title": "Open Library of Humanities",
+    "short": "Open Library of Humanities",
+    "zh": "开放人文图书馆",
+    "issn": "2056-6700",
+    "publisher": "Open Library of Humanities",
+    "scope": "https://olh.openlibhums.org/",
+    "types": [
+      "research-article"
+    ],
+    "disciplines": [
+      "oecd:ford:6.1",
+      "oecd:ford:6.2",
+      "oecd:ford:6.3",
+      "oecd:ford:6.4"
+    ],
+    "slug": "olh.openlibhums.org",
+    "article_hosts": [
+      "olh.openlibhums.org"
+    ],
+    "pdf_paths": {
+      "olh.openlibhums.org": "/article/id/[0-9]+/download/pdf/"
+    }
+  },
+  "glossa": {
+    "adapter": "olh",
+    "title": "Glossa: a journal of general linguistics",
+    "short": "Glossa: a journal of general linguistics",
+    "zh": "Glossa 普通语言学期刊",
+    "issn": "2397-1835",
+    "publisher": "Open Library of Humanities",
+    "scope": "https://www.glossa-journal.org/",
+    "types": [
+      "research-article"
+    ],
+    "disciplines": [
+      "oecd:ford:6.2"
+    ],
+    "slug": "www.glossa-journal.org",
+    "article_hosts": [
+      "www.glossa-journal.org",
+      "glossa-journal.org"
+    ],
+    "pdf_paths": {
+      "www.glossa-journal.org": "/article/id/[0-9]+/download/pdf/"
+    }
+  },
+  "esd": {
+    "adapter": "copernicus",
+    "title": "Earth System Dynamics",
+    "short": "Earth System Dynamics",
+    "zh": "地球系统动力学",
+    "issn": "2190-4987",
+    "publisher": "Copernicus Publications",
+    "scope": "https://esd.copernicus.org/",
+    "types": [
+      "Research article",
+      "Perspective",
+      "ESD Letters",
+      "Review",
+      "ESD Ideas"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5"
+    ],
+    "slug": "esd.copernicus.org",
+    "article_hosts": [
+      "esd.copernicus.org"
+    ],
+    "pdf_paths": {
+      "esd.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/esd-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "npg": {
+    "adapter": "copernicus",
+    "title": "Nonlinear Processes in Geophysics",
+    "short": "Nonlinear Processes in Geophysics",
+    "zh": "地球物理非线性过程",
+    "issn": "1607-7946",
+    "publisher": "Copernicus Publications",
+    "scope": "https://npg.copernicus.org/",
+    "types": [
+      "Research article"
+    ],
+    "disciplines": [
+      "oecd:ford:1.3",
+      "oecd:ford:1.5"
+    ],
+    "slug": "npg.copernicus.org",
+    "article_hosts": [
+      "npg.copernicus.org"
+    ],
+    "pdf_paths": {
+      "npg.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/npg-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "wind_energy_science": {
+    "adapter": "copernicus",
+    "title": "Wind Energy Science",
+    "short": "Wind Energy Science",
+    "zh": "风能科学",
+    "issn": "2366-7451",
+    "publisher": "Copernicus Publications",
+    "scope": "https://wes.copernicus.org/",
+    "types": [
+      "Research article",
+      "Review article",
+      "Brief communication"
+    ],
+    "disciplines": [
+      "oecd:ford:1.3",
+      "oecd:ford:2.3",
+      "oecd:ford:2.7"
+    ],
+    "slug": "wes.copernicus.org",
+    "article_hosts": [
+      "wes.copernicus.org"
+    ],
+    "pdf_paths": {
+      "wes.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/wes-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
+  },
+  "soil": {
+    "adapter": "copernicus",
+    "title": "SOIL",
+    "short": "SOIL",
+    "zh": "土壤",
+    "issn": "2199-398X",
+    "publisher": "Copernicus Publications",
+    "scope": "https://soil.copernicus.org/",
+    "types": [
+      "Original research article",
+      "Short communication",
+      "Forum article",
+      "Review article",
+      "SOIL Letters"
+    ],
+    "disciplines": [
+      "oecd:ford:1.5",
+      "oecd:ford:4.1"
+    ],
+    "slug": "soil.copernicus.org",
+    "article_hosts": [
+      "soil.copernicus.org"
+    ],
+    "pdf_paths": {
+      "soil.copernicus.org": "/articles/[0-9]+/[0-9]+/[0-9]{4}/soil-[0-9]+-[0-9]+-[0-9]{4}[.]pdf"
+    }
   }
 }
